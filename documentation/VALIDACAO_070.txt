@@ -1,0 +1,17 @@
+Dawn: Yokai Mysteries — 0.7.0 — Etapa 8.2
+Base: versão 0.6.5 aprovada pelo usuário (8/8 testes, 144 FPS).
+
+Novos recursos:
+- makoto_model.tscn e steve_model.tscn, modelos estáticos editáveis; 40 malhas OBJ novas.
+- Makoto: roupa casual e avental. Steve: roupa casual e traje de trabalho civil.
+- Inspeção pelo menu principal ou F3; vistas, zoom, alternância de traje e exibição conjunta.
+- Prancha conceitual e renderização das malhas em docs/reference.
+
+Validação estática: 229 referências externas de cenas e respectivos caminhos conferidos;
+IDs de recursos, nomes duplicados e hierarquia dos novos arquivos conferidos.
+Dos 223 arquivos da base, 217 não foram alterados. As seis alterações são
+configuração de versão, menu, rota de inspeção e dois textos de HUD.
+Não foi possível executar Godot no ambiente de desenvolvimento.
+A renderização externa mostra a geometria real, mas não substitui a renderização da Godot.
+Modelos ainda sem rigging, animações, expressões animadas, colisão própria ou integração narrativa.
+A Makoto provisória permanece na sequência de despertar. Café da manhã ainda bloqueado.

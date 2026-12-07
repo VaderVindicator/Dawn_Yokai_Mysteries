@@ -1,0 +1,22 @@
+Dawn: Yokai Mysteries — 0.7.5 / Etapa 8.6
+Base: 0.7.4 aprovada pelo jogador (20/20 testes; 144 FPS informados).
+
+Escopo:
+- Após a oitava fala original, Steve executa o levantar aprovado, recua da mesa e caminha até a porta principal. O adaptador sentado é removido da lista de atualização antes do ciclo de caminhada para não sobrescrever a pose. A cadeira retorna à posição de repouso e o colisor acompanha seus deslocamentos.
+- Reutilização da porta compartilhada: pivô no batente esquerdo, abertura para fora, gesto estilizado do braço direito e fechamento após a saída. A barreira física do jogador permanece ativa. Steve é um ator dirigido sem controlador de física; não é criada colisão residual de espera.
+- Câmera abre para acompanhar o percurso e retorna à mesa; sem fade global na despedida. Dissolução do personagem em patamar visual temporário de 1,76 x 1,36; não há rua nem cenário exterior jogável. O patamar não tem colisão e é ocultado ao fechar a porta.
+- Flag steve_departed após fechar a porta; breakfast_completed continua sendo marcada apenas após Dawn terminar o café. Ao recriar o térreo depois do café, apenas Makoto é instanciada, e os pratos são restaurados em estado de café consumido. Nova partida limpa o estado da sessão.
+- Arquivos do cenário, modelos, roupas, adaptador de poses, rigging e dados narrativos preservados byte a byte. A saída de Dawn permanece bloqueada até 8.7.
+
+Verificações executadas:
+- docs/tools/validate_departure_075.py: 554 amostras do percurso (depois do recuo inicial); 202 amostras do deslocamento da cadeira; 0,540 de distância mínima horizontal às caixas no percurso interno, 0,650 no vão aberto; raio de referência 0,53. Recuo inicial verificado separadamente com profundidade do tronco 0,21. Dez regiões de interação conectadas. Ordem do código, diálogos e preservação de arquivos conferidos.
+- docs/tools/validate_revision_074.py: 214 referências únicas, 22 tabelas de cenas, 222 aproximações da mesa, 10 marcadores, 3003 amostras de pose. O teste histórico de conectividade inclui ainda o colisor antigo como cenário conservador.
+- docs/tools/validate_breakfast_072.py: 214 referências, 21 recursos da cena de laboratório, 5005 amostras analíticas.
+
+Limitações:
+Não há executável Godot neste ambiente. Sem compilação GDScript, simulação física em tempo real, renderização ou medição de FPS nesta entrega. As caixas de colisão em planta e envelopes simplificados não garantem ausência de clipping de todas as malhas animadas. O gesto de alcance não usa IK de contato com a maçaneta. O recuo e a caminhada utilizam o ciclo esquelético aprovado; a velocidade é estilizada e pode precisar de ajuste para reduzir deslizamento de pés. A dissolução usa transparência de malhas (Forward+); o ator também é ocultado e removido ao final. Não foi criado cenário exterior nem salvamento em disco.
+
+Teste local:
+Extraia o ZIP em nova pasta, importe project.godot, F5. Inicie nova partida e chegue ao café. Avance até a despedida de Dawn. Observe cadeira, recuo, caminhada pelo lado do sofá, giro, gesto, porta, travessia e saída. Confirme que não há saltos, que a porta fecha, Makoto permanece, as duas últimas falas acontecem, Dawn termina e recupera controle. Verifique passagem na entrada sem o antigo colisor de Steve. Suba e desça as escadas; Steve deve continuar ausente e o diálogo não se repetir. Confirme que Dawn não pode sair ainda. Inicie nova partida; Steve deve reaparecer no início do café. Confira F2/F3/F4, depurador e FPS.
+
+Comparação binária: 283 de 292 arquivos intactos; 9 modificados; 3 novos; nenhum removido.

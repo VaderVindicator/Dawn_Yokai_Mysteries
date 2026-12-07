@@ -1,0 +1,536 @@
+[gd_scene load_steps=67 format=3]
+
+[ext_resource type="Script" path="res://scripts/player/family_skeletal_model.gd" id="FamilyRig"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/dawn/meshes/face_soft.obj" id="dawn_face_soft"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/dawn/meshes/hair_cap.obj" id="dawn_hair_cap"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/dawn/meshes/Leftwhite.obj" id="dawn_Leftwhite"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/dawn/meshes/Leftiris.obj" id="dawn_Leftiris"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/dawn/meshes/Leftpupil.obj" id="dawn_Leftpupil"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/dawn/meshes/Leftspark.obj" id="dawn_Leftspark"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/dawn/meshes/Leftspark2.obj" id="dawn_Leftspark2"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/dawn/meshes/Leftlash.obj" id="dawn_Leftlash"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/dawn/meshes/Leftbrow.obj" id="dawn_Leftbrow"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/dawn/meshes/Rightwhite.obj" id="dawn_Rightwhite"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/dawn/meshes/Rightiris.obj" id="dawn_Rightiris"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/dawn/meshes/Rightpupil.obj" id="dawn_Rightpupil"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/dawn/meshes/Rightspark.obj" id="dawn_Rightspark"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/dawn/meshes/Rightspark2.obj" id="dawn_Rightspark2"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/dawn/meshes/Rightlash.obj" id="dawn_Rightlash"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/dawn/meshes/Rightbrow.obj" id="dawn_Rightbrow"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/dawn/meshes/smile_curve.obj" id="dawn_smile_curve"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/family/meshes/makoto_back.obj" id="family_makoto_back"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/family/meshes/makoto_sweep.obj" id="family_makoto_sweep"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/family/meshes/makoto_sweep_right.obj" id="family_makoto_sweep_right"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/family/meshes/makoto_tail.obj" id="family_makoto_tail"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/family/meshes/makoto_tail_lock0.obj" id="family_makoto_tail_lock0"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/family/meshes/makoto_tail_lock1.obj" id="family_makoto_tail_lock1"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/family/meshes/makoto_tail_lock2.obj" id="family_makoto_tail_lock2"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/family/meshes/makoto_pants_hip.obj" id="family_makoto_pants_hip"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/family/meshes/makoto_leg-1.obj" id="family_makoto_leg-1"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/family/meshes/makoto_shoe-1.obj" id="family_makoto_shoe-1"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/family/meshes/makoto_forearm-1_074.obj" id="family_makoto_forearm-1"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/family/meshes/makoto_sleeve-1.obj" id="family_makoto_sleeve-1"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/family/meshes/makoto_leg1.obj" id="family_makoto_leg1"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/family/meshes/makoto_shoe1.obj" id="family_makoto_shoe1"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/family/meshes/makoto_forearm1_074.obj" id="family_makoto_forearm1"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/family/meshes/makoto_sleeve1.obj" id="family_makoto_sleeve1"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/family/meshes/makoto_shirt.obj" id="family_makoto_shirt"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/family/meshes/makoto_belt_074.obj" id="family_makoto_belt"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/family/meshes/makoto_apron.obj" id="family_makoto_apron"]
+
+[sub_resource type="StandardMaterial3D" id="Mat_skin"]
+albedo_color = Color(0.937255, 0.768627, 0.647059, 1)
+roughness = 0.82
+
+[sub_resource type="StandardMaterial3D" id="Mat_skin_s"]
+albedo_color = Color(0.937255, 0.737255, 0.596078, 1)
+roughness = 0.82
+
+[sub_resource type="StandardMaterial3D" id="Mat_white"]
+albedo_color = Color(1.000000, 0.956863, 0.894118, 1)
+roughness = 0.82
+
+[sub_resource type="StandardMaterial3D" id="Mat_iris"]
+albedo_color = Color(0.196078, 0.152941, 0.137255, 1)
+roughness = 0.82
+
+[sub_resource type="StandardMaterial3D" id="Mat_brown"]
+albedo_color = Color(0.501961, 0.313725, 0.219608, 1)
+roughness = 0.82
+
+[sub_resource type="StandardMaterial3D" id="Mat_pupil"]
+albedo_color = Color(0.160784, 0.109804, 0.101961, 1)
+roughness = 0.82
+
+[sub_resource type="StandardMaterial3D" id="Mat_mouth"]
+albedo_color = Color(0.650980, 0.400000, 0.333333, 1)
+roughness = 0.82
+
+[sub_resource type="StandardMaterial3D" id="Mat_blackhair"]
+albedo_color = Color(0.188235, 0.156863, 0.164706, 1)
+roughness = 0.82
+
+[sub_resource type="StandardMaterial3D" id="Mat_blacklock"]
+albedo_color = Color(0.239216, 0.200000, 0.200000, 1)
+roughness = 0.82
+
+[sub_resource type="StandardMaterial3D" id="Mat_redhair"]
+albedo_color = Color(0.647059, 0.298039, 0.149020, 1)
+roughness = 0.82
+
+[sub_resource type="StandardMaterial3D" id="Mat_redlight"]
+albedo_color = Color(0.749020, 0.403922, 0.203922, 1)
+roughness = 0.82
+
+[sub_resource type="StandardMaterial3D" id="Mat_beard"]
+albedo_color = Color(0.568627, 0.239216, 0.133333, 1)
+roughness = 0.82
+cull_mode = 2
+
+[sub_resource type="StandardMaterial3D" id="Mat_sage"]
+albedo_color = Color(0.545098, 0.600000, 0.407843, 1)
+roughness = 0.82
+
+[sub_resource type="StandardMaterial3D" id="Mat_sagedark"]
+albedo_color = Color(0.423529, 0.486275, 0.317647, 1)
+roughness = 0.82
+
+[sub_resource type="StandardMaterial3D" id="Mat_cream"]
+albedo_color = Color(0.839216, 0.725490, 0.580392, 1)
+roughness = 0.82
+
+[sub_resource type="StandardMaterial3D" id="Mat_belt"]
+albedo_color = Color(0.376471, 0.274510, 0.196078, 1)
+roughness = 0.82
+
+[sub_resource type="StandardMaterial3D" id="Mat_gold"]
+albedo_color = Color(0.815686, 0.670588, 0.380392, 1)
+roughness = 0.82
+
+[sub_resource type="StandardMaterial3D" id="Mat_blue"]
+albedo_color = Color(0.321569, 0.411765, 0.556863, 1)
+roughness = 0.82
+
+[sub_resource type="StandardMaterial3D" id="Mat_bluedark"]
+albedo_color = Color(0.254902, 0.337255, 0.462745, 1)
+roughness = 0.82
+
+[sub_resource type="StandardMaterial3D" id="Mat_darkpants"]
+albedo_color = Color(0.270588, 0.231373, 0.227451, 1)
+roughness = 0.82
+
+[sub_resource type="StandardMaterial3D" id="Mat_shoe"]
+albedo_color = Color(0.376471, 0.262745, 0.192157, 1)
+roughness = 0.82
+
+[sub_resource type="StandardMaterial3D" id="Mat_sole"]
+albedo_color = Color(0.250980, 0.200000, 0.176471, 1)
+roughness = 0.82
+
+[sub_resource type="StandardMaterial3D" id="Mat_apron"]
+albedo_color = Color(0.941176, 0.843137, 0.678431, 1)
+roughness = 0.82
+
+[sub_resource type="StandardMaterial3D" id="Mat_maroon"]
+albedo_color = Color(0.458824, 0.231373, 0.250980, 1)
+roughness = 0.82
+
+[sub_resource type="StandardMaterial3D" id="Mat_suit"]
+albedo_color = Color(0.282353, 0.215686, 0.192157, 1)
+roughness = 0.82
+
+[sub_resource type="StandardMaterial3D" id="Mat_shirt"]
+albedo_color = Color(0.913725, 0.894118, 0.847059, 1)
+roughness = 0.82
+
+[sub_resource type="StandardMaterial3D" id="Mat_tie"]
+albedo_color = Color(0.274510, 0.337255, 0.474510, 1)
+roughness = 0.82
+
+[sub_resource type="SphereMesh" id="Sphere"]
+radius = 0.5
+height = 1.0
+radial_segments = 40
+rings = 24
+
+[sub_resource type="BoxMesh" id="Box"]
+size = Vector3(1, 1, 1)
+
+[node name="Makoto" type="Node3D"]
+script = ExtResource("FamilyRig")
+is_makoto = true
+
+[node name="Head" type="Node3D" parent="."]
+position = Vector3(0, 1.62, 0)
+scale = Vector3(1.00, 1.03, 1.00)
+
+[node name="Face" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("dawn_face_soft")
+material_override = SubResource("Mat_skin")
+
+[node name="HairCap" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("dawn_hair_cap")
+material_override = SubResource("Mat_blackhair")
+
+[node name="Leftwhite" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("dawn_Leftwhite")
+material_override = SubResource("Mat_white")
+
+[node name="Leftiris" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("dawn_Leftiris")
+material_override = SubResource("Mat_iris")
+
+[node name="Leftpupil" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("dawn_Leftpupil")
+material_override = SubResource("Mat_pupil")
+
+[node name="Leftspark" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("dawn_Leftspark")
+material_override = SubResource("Mat_white")
+
+[node name="Leftspark2" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("dawn_Leftspark2")
+material_override = SubResource("Mat_white")
+
+[node name="Leftlash" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("dawn_Leftlash")
+material_override = SubResource("Mat_blackhair")
+
+[node name="Leftbrow" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("dawn_Leftbrow")
+material_override = SubResource("Mat_blackhair")
+
+[node name="LeftEar" type="MeshInstance3D" parent="Head"]
+position = Vector3(-0.31, -0.075, 0.02)
+scale = Vector3(0.13, 0.19, 0.12)
+mesh = SubResource("Sphere")
+material_override = SubResource("Mat_skin")
+
+[node name="LeftEarring" type="MeshInstance3D" parent="Head"]
+position = Vector3(-0.34, -0.16, 0.06)
+scale = Vector3(0.038, 0.065, 0.04)
+mesh = SubResource("Sphere")
+material_override = SubResource("Mat_gold")
+
+[node name="Rightwhite" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("dawn_Rightwhite")
+material_override = SubResource("Mat_white")
+
+[node name="Rightiris" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("dawn_Rightiris")
+material_override = SubResource("Mat_iris")
+
+[node name="Rightpupil" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("dawn_Rightpupil")
+material_override = SubResource("Mat_pupil")
+
+[node name="Rightspark" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("dawn_Rightspark")
+material_override = SubResource("Mat_white")
+
+[node name="Rightspark2" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("dawn_Rightspark2")
+material_override = SubResource("Mat_white")
+
+[node name="Rightlash" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("dawn_Rightlash")
+material_override = SubResource("Mat_blackhair")
+
+[node name="Rightbrow" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("dawn_Rightbrow")
+material_override = SubResource("Mat_blackhair")
+
+[node name="RightEar" type="MeshInstance3D" parent="Head"]
+position = Vector3(0.31, -0.075, 0.02)
+scale = Vector3(0.13, 0.19, 0.12)
+mesh = SubResource("Sphere")
+material_override = SubResource("Mat_skin")
+
+[node name="RightEarring" type="MeshInstance3D" parent="Head"]
+position = Vector3(0.34, -0.16, 0.06)
+scale = Vector3(0.038, 0.065, 0.04)
+mesh = SubResource("Sphere")
+material_override = SubResource("Mat_gold")
+
+[node name="Nose" type="MeshInstance3D" parent="Head"]
+position = Vector3(0, -0.077, 0.352)
+scale = Vector3(0.055, 0.055, 0.055)
+mesh = SubResource("Sphere")
+material_override = SubResource("Mat_skin")
+
+[node name="Smile" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("dawn_smile_curve")
+material_override = SubResource("Mat_mouth")
+
+[node name="back" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("family_makoto_back")
+material_override = SubResource("Mat_blackhair")
+
+[node name="sweep" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("family_makoto_sweep")
+material_override = SubResource("Mat_blackhair")
+
+[node name="sweep_right" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("family_makoto_sweep_right")
+material_override = SubResource("Mat_blackhair")
+
+[node name="tail" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("family_makoto_tail")
+material_override = SubResource("Mat_blackhair")
+
+[node name="tail_lock0" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("family_makoto_tail_lock0")
+material_override = SubResource("Mat_blacklock")
+
+[node name="tail_lock1" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("family_makoto_tail_lock1")
+material_override = SubResource("Mat_blacklock")
+
+[node name="tail_lock2" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("family_makoto_tail_lock2")
+material_override = SubResource("Mat_blacklock")
+
+[node name="HairTie" type="MeshInstance3D" parent="Head"]
+position = Vector3(0, 0.08, -0.35)
+scale = Vector3(0.15, 0.105, 0.15)
+mesh = SubResource("Sphere")
+material_override = SubResource("Mat_maroon")
+
+[node name="Neck" type="MeshInstance3D" parent="."]
+position = Vector3(0, 1.345, 0)
+scale = Vector3(0.19, 0.22, 0.19)
+mesh = SubResource("Sphere")
+material_override = SubResource("Mat_skin")
+
+[node name="CasualTop" type="Node3D" parent="."]
+
+[node name="WorkTop" type="Node3D" parent="."]
+visible = false
+
+[node name="PantsHip" type="MeshInstance3D" parent="."]
+mesh = ExtResource("family_makoto_pants_hip")
+material_override = SubResource("Mat_cream")
+
+[node name="LegL" type="MeshInstance3D" parent="."]
+mesh = ExtResource("family_makoto_leg-1")
+material_override = SubResource("Mat_cream")
+
+[node name="ShoeL" type="MeshInstance3D" parent="."]
+mesh = ExtResource("family_makoto_shoe-1")
+material_override = SubResource("Mat_shoe")
+
+[node name="ArmL" type="MeshInstance3D" parent="CasualTop"]
+mesh = ExtResource("family_makoto_forearm-1")
+material_override = SubResource("Mat_skin")
+
+[node name="ArmL" type="MeshInstance3D" parent="WorkTop"]
+mesh = ExtResource("family_makoto_forearm-1")
+material_override = SubResource("Mat_skin")
+
+[node name="HandL" type="MeshInstance3D" parent="."]
+position = Vector3(-0.33325, 0.78, 0.015)
+scale = Vector3(0.13, 0.17, 0.13)
+mesh = SubResource("Sphere")
+material_override = SubResource("Mat_skin")
+
+[node name="SleeveL" type="MeshInstance3D" parent="CasualTop"]
+mesh = ExtResource("family_makoto_sleeve-1")
+material_override = SubResource("Mat_sage")
+
+[node name="SleeveL" type="MeshInstance3D" parent="WorkTop"]
+mesh = ExtResource("family_makoto_sleeve-1")
+material_override = SubResource("Mat_sage")
+
+[node name="LegR" type="MeshInstance3D" parent="."]
+mesh = ExtResource("family_makoto_leg1")
+material_override = SubResource("Mat_cream")
+
+[node name="ShoeR" type="MeshInstance3D" parent="."]
+mesh = ExtResource("family_makoto_shoe1")
+material_override = SubResource("Mat_shoe")
+
+[node name="ArmR" type="MeshInstance3D" parent="CasualTop"]
+mesh = ExtResource("family_makoto_forearm1")
+material_override = SubResource("Mat_skin")
+
+[node name="ArmR" type="MeshInstance3D" parent="WorkTop"]
+mesh = ExtResource("family_makoto_forearm1")
+material_override = SubResource("Mat_skin")
+
+[node name="HandR" type="MeshInstance3D" parent="."]
+position = Vector3(0.33325, 0.78, 0.015)
+scale = Vector3(0.13, 0.17, 0.13)
+mesh = SubResource("Sphere")
+material_override = SubResource("Mat_skin")
+
+[node name="SleeveR" type="MeshInstance3D" parent="CasualTop"]
+mesh = ExtResource("family_makoto_sleeve1")
+material_override = SubResource("Mat_sage")
+
+[node name="SleeveR" type="MeshInstance3D" parent="WorkTop"]
+mesh = ExtResource("family_makoto_sleeve1")
+material_override = SubResource("Mat_sage")
+
+[node name="Shirt" type="MeshInstance3D" parent="CasualTop"]
+mesh = ExtResource("family_makoto_shirt")
+material_override = SubResource("Mat_sage")
+
+[node name="Belt" type="MeshInstance3D" parent="CasualTop"]
+mesh = ExtResource("family_makoto_belt")
+material_override = SubResource("Mat_belt")
+
+[node name="Buckle" type="MeshInstance3D" parent="CasualTop"]
+position = Vector3(0, 0.845, 0.172)
+scale = Vector3(0.075, 0.052, 0.025)
+mesh = SubResource("Box")
+material_override = SubResource("Mat_gold")
+
+[node name="Collar-1" type="MeshInstance3D" parent="CasualTop"]
+position = Vector3(-0.072, 1.29, 0.114)
+scale = Vector3(0.075, 0.15, 0.027)
+rotation_degrees = Vector3(0, 0, -30)
+mesh = SubResource("Box")
+material_override = SubResource("Mat_sagedark")
+
+[node name="Collar1" type="MeshInstance3D" parent="CasualTop"]
+position = Vector3(0.072, 1.29, 0.114)
+scale = Vector3(0.075, 0.15, 0.027)
+rotation_degrees = Vector3(0, 0, 30)
+mesh = SubResource("Box")
+material_override = SubResource("Mat_sagedark")
+
+[node name="Button0" type="MeshInstance3D" parent="CasualTop"]
+position = Vector3(0, 1.18, 0.151)
+scale = Vector3(0.025, 0.025, 0.018)
+mesh = SubResource("Sphere")
+material_override = SubResource("Mat_gold")
+
+[node name="Button1" type="MeshInstance3D" parent="CasualTop"]
+position = Vector3(0, 1.085, 0.151)
+scale = Vector3(0.025, 0.025, 0.018)
+mesh = SubResource("Sphere")
+material_override = SubResource("Mat_gold")
+
+[node name="Button2" type="MeshInstance3D" parent="CasualTop"]
+position = Vector3(0, 0.99, 0.151)
+scale = Vector3(0.025, 0.025, 0.018)
+mesh = SubResource("Sphere")
+material_override = SubResource("Mat_gold")
+
+[node name="Shirt" type="MeshInstance3D" parent="WorkTop"]
+mesh = ExtResource("family_makoto_shirt")
+material_override = SubResource("Mat_sage")
+
+[node name="Belt" type="MeshInstance3D" parent="WorkTop"]
+mesh = ExtResource("family_makoto_belt")
+material_override = SubResource("Mat_belt")
+
+[node name="Buckle" type="MeshInstance3D" parent="WorkTop"]
+position = Vector3(0, 0.845, 0.172)
+scale = Vector3(0.075, 0.052, 0.025)
+mesh = SubResource("Box")
+material_override = SubResource("Mat_gold")
+
+[node name="Collar-1" type="MeshInstance3D" parent="WorkTop"]
+position = Vector3(-0.072, 1.29, 0.114)
+scale = Vector3(0.075, 0.15, 0.027)
+rotation_degrees = Vector3(0, 0, -30)
+mesh = SubResource("Box")
+material_override = SubResource("Mat_sagedark")
+
+[node name="Collar1" type="MeshInstance3D" parent="WorkTop"]
+position = Vector3(0.072, 1.29, 0.114)
+scale = Vector3(0.075, 0.15, 0.027)
+rotation_degrees = Vector3(0, 0, 30)
+mesh = SubResource("Box")
+material_override = SubResource("Mat_sagedark")
+
+[node name="Button0" type="MeshInstance3D" parent="WorkTop"]
+position = Vector3(0, 1.18, 0.151)
+scale = Vector3(0.025, 0.025, 0.018)
+mesh = SubResource("Sphere")
+material_override = SubResource("Mat_gold")
+
+[node name="Button1" type="MeshInstance3D" parent="WorkTop"]
+position = Vector3(0, 1.085, 0.151)
+scale = Vector3(0.025, 0.025, 0.018)
+mesh = SubResource("Sphere")
+material_override = SubResource("Mat_gold")
+
+[node name="Button2" type="MeshInstance3D" parent="WorkTop"]
+position = Vector3(0, 0.99, 0.151)
+scale = Vector3(0.025, 0.025, 0.018)
+mesh = SubResource("Sphere")
+material_override = SubResource("Mat_gold")
+
+[node name="Apron" type="MeshInstance3D" parent="WorkTop"]
+mesh = ExtResource("family_makoto_apron")
+material_override = SubResource("Mat_apron")
+
+[node name="ApronStrap-1" type="MeshInstance3D" parent="WorkTop"]
+position = Vector3(-0.099, 1.245, 0.113)
+scale = Vector3(0.035, 0.21, 0.026)
+rotation_degrees = Vector3(0, 0, -9)
+mesh = SubResource("Box")
+material_override = SubResource("Mat_apron")
+
+[node name="ApronStrap1" type="MeshInstance3D" parent="WorkTop"]
+position = Vector3(0.099, 1.245, 0.113)
+scale = Vector3(0.035, 0.21, 0.026)
+rotation_degrees = Vector3(0, 0, 9)
+mesh = SubResource("Box")
+material_override = SubResource("Mat_apron")
+
+[node name="ApronWaist" type="MeshInstance3D" parent="WorkTop"]
+position = Vector3(0, 0.86, 0.14)
+scale = Vector3(0.46, 0.045, 0.09)
+mesh = SubResource("Box")
+material_override = SubResource("Mat_maroon")
+
+[node name="ApronPocket" type="MeshInstance3D" parent="WorkTop"]
+position = Vector3(0.09, 0.73, 0.19)
+scale = Vector3(0.13, 0.12, 0.02)
+mesh = SubResource("Box")
+material_override = SubResource("Mat_cream")
+
+[node name="Necklace" type="MeshInstance3D" parent="CasualTop"]
+position = Vector3(0, 1.32, 0.13)
+scale = Vector3(0.042, 0.06, 0.026)
+mesh = SubResource("Sphere")
+material_override = SubResource("Mat_gold")

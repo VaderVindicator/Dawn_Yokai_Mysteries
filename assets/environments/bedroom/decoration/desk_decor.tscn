@@ -1,0 +1,126 @@
+[gd_scene load_steps=13 format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/environments/bedroom/meshes_031/bevel_37.obj" id="E48"]
+
+[sub_resource type="StandardMaterial3D" id="N234"]
+albedo_color = Color(0.941176, 0.847059, 0.721569, 1)
+roughness = 0.84
+
+[sub_resource type="StandardMaterial3D" id="N236"]
+albedo_color = Color(0.458824, 0.576471, 0.419608, 1)
+roughness = 0.84
+
+[sub_resource type="StandardMaterial3D" id="N238"]
+albedo_color = Color(0.270588, 0.341176, 0.458824, 1)
+roughness = 0.84
+
+[sub_resource type="StandardMaterial3D" id="N239"]
+albedo_color = Color(0.843137, 0.682353, 0.364706, 1)
+roughness = 0.84
+
+[sub_resource type="StandardMaterial3D" id="N240"]
+albedo_color = Color(0.788235, 0.52549, 0.607843, 1)
+roughness = 0.84
+
+[sub_resource type="CylinderMesh" id="N257"]
+top_radius = 0.095
+bottom_radius = 0.073
+height = 0.2
+radial_segments = 16
+rings = 1
+
+[sub_resource type="CylinderMesh" id="N258"]
+top_radius = 0.012
+bottom_radius = 0.012
+height = 0.28
+radial_segments = 16
+rings = 1
+
+[sub_resource type="CylinderMesh" id="N259"]
+top_radius = 0.012
+bottom_radius = 0.012
+height = 0.28
+radial_segments = 16
+rings = 1
+
+[sub_resource type="CylinderMesh" id="N260"]
+top_radius = 0.012
+bottom_radius = 0.012
+height = 0.28
+radial_segments = 16
+rings = 1
+
+[sub_resource type="CylinderMesh" id="N261"]
+top_radius = 0.012
+bottom_radius = 0.012
+height = 0.28
+radial_segments = 16
+rings = 1
+
+[sub_resource type="CylinderMesh" id="N262"]
+top_radius = 0.012
+bottom_radius = 0.012
+height = 0.28
+radial_segments = 16
+rings = 1
+
+[node name="Decor" type="Node3D"]
+
+[node name="Notebook0" type="MeshInstance3D" parent="."]
+position = Vector3(-1.13, 0.91, 0.03)
+mesh = ExtResource("E48")
+material_override = SubResource("N234")
+cast_shadow = 0
+
+[node name="Notebook1" type="MeshInstance3D" parent="."]
+position = Vector3(-1.13, 0.947, 0.03)
+mesh = ExtResource("E48")
+material_override = SubResource("N240")
+cast_shadow = 0
+
+[node name="Notebook2" type="MeshInstance3D" parent="."]
+position = Vector3(-1.13, 0.984, 0.03)
+mesh = ExtResource("E48")
+material_override = SubResource("N238")
+cast_shadow = 0
+
+[node name="Notebook3" type="MeshInstance3D" parent="."]
+position = Vector3(-1.13, 1.021, 0.03)
+mesh = ExtResource("E48")
+material_override = SubResource("N236")
+cast_shadow = 0
+
+[node name="PencilCup" type="MeshInstance3D" parent="."]
+position = Vector3(-0.58, 1, 0.06)
+mesh = SubResource("N257")
+material_override = SubResource("N234")
+
+[node name="Pencil0" type="MeshInstance3D" parent="."]
+position = Vector3(-0.6142, 1.13, 0.06)
+mesh = SubResource("N258")
+material_override = SubResource("N240")
+rotation_degrees = Vector3(0, 0, -14)
+
+[node name="Pencil1" type="MeshInstance3D" parent="."]
+position = Vector3(-0.5762, 1.137, 0.06)
+mesh = SubResource("N259")
+material_override = SubResource("N239")
+rotation_degrees = Vector3(0, 0, -7)
+
+[node name="Pencil2" type="MeshInstance3D" parent="."]
+position = Vector3(-0.5382, 1.144, 0.06)
+mesh = SubResource("N260")
+material_override = SubResource("N238")
+rotation_degrees = Vector3(0, 0, 0)
+
+[node name="Pencil3" type="MeshInstance3D" parent="."]
+position = Vector3(-0.6142, 1.151, 0.095)
+mesh = SubResource("N261")
+material_override = SubResource("N240")
+rotation_degrees = Vector3(0, 0, 7)
+
+[node name="Pencil4" type="MeshInstance3D" parent="."]
+position = Vector3(-0.5762, 1.158, 0.095)
+mesh = SubResource("N262")
+material_override = SubResource("N239")
+rotation_degrees = Vector3(0, 0, 14)

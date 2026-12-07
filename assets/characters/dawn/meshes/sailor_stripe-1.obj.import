@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://2trdto12s3jq"
+path="res://.godot/imported/sailor_stripe-1.obj-6e31a7fa8d8a115d30ea3cfa69570425.mesh"
+
+[deps]
+
+files=["res://.godot/imported/sailor_stripe-1.obj-6e31a7fa8d8a115d30ea3cfa69570425.mesh"]
+
+source_file="res://assets/characters/dawn/meshes/sailor_stripe-1.obj"
+dest_files=["res://.godot/imported/sailor_stripe-1.obj-6e31a7fa8d8a115d30ea3cfa69570425.mesh", "res://.godot/imported/sailor_stripe-1.obj-6e31a7fa8d8a115d30ea3cfa69570425.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

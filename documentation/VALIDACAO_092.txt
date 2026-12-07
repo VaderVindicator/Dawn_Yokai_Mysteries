@@ -1,0 +1,18 @@
+481/492 arquivos anteriores idênticos; 11 modificados; 6 novos; zero excluídos. 341 recursos protegidos idênticos.
+10 telas; 15 ligações explícitas; 7 rotas de laboratório e 5 atalhos; tema e fundo 1920x1080 verificados.
+Contraste de paleta #f5f0fa/#292237: 13.59:1
+Contraste de paleta #f5f0fa/#604a79: 6.80:1
+Contraste de paleta #c9bddb/#181322: 10.20:1
+Contraste de paleta #f0d5a2/#181322: 12.76:1
+24 combinações do modelo lógico de rotas (não execução da Godot).
+3961 instantes nos 12 planos de 66 s, sem intervalos na linha do tempo.
+Ganho da história -4.0 a -1.0 dB; pico analítico -15.05 dBFS, sem saturação digital.
+352 referências de arquivos; 29 tabelas de recursos de cenas. 481/492 arquivos anteriores intactos; 11 alterados; 0 excluídos.
+PASS docs/tools/validate_house_exit_077.py
+PASS docs/tools/validate_departure_075.py
+PASS docs/tools/validate_revision_074.py
+PASS docs/tools/validate_breakfast_072.py
+PASS documentation/tools/validate_gait_053.py
+PASS documentation/tools/validate_skirt_054.py
+6/6 regressões offline; a checagem histórica da rota de reinício foi adaptada. Godot não executada; não mede renderização, FPS, uso de memória, sincronismo real nem tempo de carregamento.
+Auditoria 10.2 concluída. Não executa a Godot; validação de interação, foco, layout e FPS depende do motor.

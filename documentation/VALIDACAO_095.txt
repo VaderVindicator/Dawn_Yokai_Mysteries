@@ -1,0 +1,15 @@
+496/509 arquivos anteriores intactos; 13 modificados; 352 protegidos idênticos; 0 excluídos.
+5 retratos PNG de 256×256 e 1 SVG válidos; fontes 3D anteriores intactas.
+37 falas/comentários originais analisados; 1110 combinações lógicas de revelação, pausa e avanço (não execução do motor).
+24 combinações do modelo lógico de rotas (não execução da Godot).
+3961 instantes nos 12 planos de 66 s, sem intervalos na linha do tempo.
+Ganho da história -4.0 a -1.0 dB; pico analítico -15.05 dBFS, sem saturação digital.
+363 referências de arquivos; 29 tabelas de recursos de cenas. 496/509 arquivos anteriores intactos; 13 alterados; 0 excluídos.
+PASS docs/tools/validate_house_exit_077.py
+PASS docs/tools/validate_departure_075.py
+PASS docs/tools/validate_revision_074.py
+PASS docs/tools/validate_breakfast_072.py
+PASS documentation/tools/validate_gait_053.py
+PASS documentation/tools/validate_skirt_054.py
+6/6 regressões offline; a checagem histórica da rota de reinício foi adaptada. Godot não executada; não mede renderização, FPS, uso de memória, sincronismo real nem tempo de carregamento.
+Auditoria 10.5 concluída. Godot não executada; sem medição de layout, input ou FPS real.

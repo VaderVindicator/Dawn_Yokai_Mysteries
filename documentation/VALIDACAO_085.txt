@@ -1,0 +1,11 @@
+Validação offline — 0.8.5 / Etapa 9.5
+Godot não executada. Enquadramento e alcance são aproximações matemáticas.
+2281 instantes da linha do tempo; 782 amostras de enquadramento aproximado; 202 soluções analíticas de alcance (erro máximo 1.11e-16; extensão máxima 94.9%); WAV 38 s com 25 s iniciais idênticos; 282 referências existentes.
+380/392 arquivos intactos; 12 modificados; 6 novos (inclui documentação e este relatório); 0 excluídos.
+PASS docs/tools/validate_house_exit_077.py
+PASS docs/tools/validate_departure_075.py
+PASS docs/tools/validate_revision_074.py
+PASS docs/tools/validate_breakfast_072.py
+PASS documentation/tools/validate_gait_053.py
+PASS documentation/tools/validate_skirt_054.py
+6/6 regressões offline. Não testa compilação Godot, contato visual, deformações, renderização, som percebido ou FPS.

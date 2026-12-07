@@ -1,0 +1,16 @@
+Dawn: Yokai Mysteries — 0.8.3 / Etapa 9.4.3
+Auditoria offline; não é teste de execução da Godot.
+
+Morphs: 1,713,600 amostras de vértices em transições pareadas; menor folga analítica 0.005000.
+1001 amostras da flexão; tornozelos fixos e altura compensada.
+29,162 vértices OBJ corporais: pesos analíticos normalizados.
+281 referências internas existentes; 374/385 anteriores intactos, 11 modificados, 0 excluídos.
+PASS docs/tools/validate_house_exit_077.py
+PASS docs/tools/validate_departure_075.py
+PASS docs/tools/validate_revision_074.py
+PASS docs/tools/validate_breakfast_072.py
+PASS documentation/tools/validate_gait_053.py
+PASS documentation/tools/validate_skirt_054.py
+6/6 regressões estáticas. Godot não executada.
+
+Decisões: esqueleto e morphs construídos em runtime; cabeça rígida ligada ao osso; 4 expressões e piscada; poses isoladas, não ciclos completos. Os arquivos OBJ e TSCN do modelo original permanecem idênticos.

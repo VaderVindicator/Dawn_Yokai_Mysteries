@@ -1,0 +1,82 @@
+[gd_scene load_steps=12 format=3]
+
+[sub_resource type="StandardMaterial3D" id="N234"]
+albedo_color = Color(0.941176, 0.847059, 0.721569, 1)
+roughness = 0.84
+
+[sub_resource type="StandardMaterial3D" id="N236"]
+albedo_color = Color(0.458824, 0.576471, 0.419608, 1)
+roughness = 0.84
+
+[sub_resource type="StandardMaterial3D" id="N238"]
+albedo_color = Color(0.270588, 0.341176, 0.458824, 1)
+roughness = 0.84
+
+[sub_resource type="StandardMaterial3D" id="N240"]
+albedo_color = Color(0.788235, 0.52549, 0.607843, 1)
+roughness = 0.84
+
+[sub_resource type="BoxMesh" id="N266"]
+size = Vector3(0.09, 0.2, 0.24)
+
+[sub_resource type="BoxMesh" id="N267"]
+size = Vector3(0.09, 0.26, 0.24)
+
+[sub_resource type="BoxMesh" id="N268"]
+size = Vector3(0.09, 0.32, 0.24)
+
+[sub_resource type="BoxMesh" id="N269"]
+size = Vector3(0.09, 0.2, 0.24)
+
+[sub_resource type="BoxMesh" id="N270"]
+size = Vector3(0.09, 0.26, 0.24)
+
+[sub_resource type="BoxMesh" id="N271"]
+size = Vector3(0.09, 0.32, 0.24)
+
+[sub_resource type="BoxMesh" id="N272"]
+size = Vector3(0.09, 0.2, 0.24)
+
+[node name="Decor" type="Node3D"]
+
+[node name="Book0" type="MeshInstance3D" parent="."]
+position = Vector3(-0.35, 0.79, -0.05)
+mesh = SubResource("N266")
+material_override = SubResource("N240")
+cast_shadow = 0
+
+[node name="Book1" type="MeshInstance3D" parent="."]
+position = Vector3(-0.245, 0.82, -0.05)
+mesh = SubResource("N267")
+material_override = SubResource("N234")
+cast_shadow = 0
+
+[node name="Book2" type="MeshInstance3D" parent="."]
+position = Vector3(-0.14, 0.85, -0.05)
+mesh = SubResource("N268")
+material_override = SubResource("N236")
+cast_shadow = 0
+
+[node name="Book3" type="MeshInstance3D" parent="."]
+position = Vector3(-0.035, 0.79, -0.05)
+mesh = SubResource("N269")
+material_override = SubResource("N238")
+cast_shadow = 0
+
+[node name="Book4" type="MeshInstance3D" parent="."]
+position = Vector3(0.07, 0.82, -0.05)
+mesh = SubResource("N270")
+material_override = SubResource("N240")
+cast_shadow = 0
+
+[node name="Book5" type="MeshInstance3D" parent="."]
+position = Vector3(0.175, 0.85, -0.05)
+mesh = SubResource("N271")
+material_override = SubResource("N234")
+cast_shadow = 0
+
+[node name="Book6" type="MeshInstance3D" parent="."]
+position = Vector3(0.28, 0.79, -0.05)
+mesh = SubResource("N272")
+material_override = SubResource("N236")
+cast_shadow = 0

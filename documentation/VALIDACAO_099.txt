@@ -1,0 +1,17 @@
+526/542 arquivos intactos; 16 alterados; 374 protegidos; 0 excluídos.
+65536 combinações de flags/roupa/local; 324 estados consistentes serializados no modelo Python.
+8 verificações de envelope/backup em arquivos temporários (modelo Python).
+375 referências internas; 29 tabelas de recursos de cena.
+docs/tools/validate_house_exit_077.py FAIL
+Traceback (most recent call last):
+  File "/tmp/dawn099/Dawn_Yokai_Mysteries/docs/tools/validate_house_exit_077.py", line 41, in <module>
+    assert math.dist(wait,(-2.45-.79,5))>1.20
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+
+docs/tools/validate_departure_075.py PASS
+docs/tools/validate_revision_074.py PASS
+docs/tools/validate_breakfast_072.py PASS
+documentation/tools/validate_gait_053.py PASS
+documentation/tools/validate_skirt_054.py PASS
+Godot não executada. Modelo independente não substitui os testes de execução.

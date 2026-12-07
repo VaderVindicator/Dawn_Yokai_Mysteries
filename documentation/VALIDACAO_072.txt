@@ -1,0 +1,9 @@
+Dawn: Yokai Mysteries — 0.7.2 — Etapa 8.4
+Base: 0.7.1 aprovada pelo usuário (19/19; 144 FPS).
+Novo laboratório do café da manhã, F4 no menu (também botão e F6 na cena).
+- Sentar/levantar: poses interpoladas, deslocamento visual das cadeiras, flexão de quadril e joelho; pés adultos mantêm altura neutra por equação. Dawn, menor, fica com pés suspensos no assento atual.
+- Comer: alcançar torrada, aproximar da boca, simular mordida por redução de escala, devolver ao prato. Beber: pegar caneca, elevar/inclinar, devolver. Conversar: gesto de mão e cabeça sem diálogo.
+- Seleção individual/coletiva; câmera orbital/zoom, 100/50/25%, pausa, quadro a quadro, reinício e roupas de Dawn.
+- Malhas e rigging aprovados preservados; não há manipulação individual de dedos, física de cadeira/alimentos, chewing facial, colisões reais ou caminhada até a cadeira nesta cena de inspeção. Os contatos mão/objeto/boca e a saia sentada requerem validação visual. Os objetos de mesa do laboratório foram reposicionados para alcance; os da história são intactos.
+- Nenhuma mudança nos diálogos, objetivos, progresso da sessão, personagens da narrativa, residência ou locomoção. A sequência do café na história é a próxima subetapa.
+- Não há Godot no ambiente de desenvolvimento: validação estática e numérica, sem compilação ou teste visual/FPS. Execute os testes locais antes da integração narrativa.

@@ -1,0 +1,80 @@
+{
+  "characters": [
+    {
+      "id": "dawn",
+      "name": "Dawn Yokishara",
+      "age": 16,
+      "heritage": [
+        "japonesa",
+        "irlandesa"
+      ],
+      "height_m": 1.67,
+      "weight_kg": 50,
+      "skin": "branca",
+      "hair": "pretos longos com pontas ruivas",
+      "eyes": "castanhos",
+      "body_reference": "Komi Shouko (referência de proporções originais, adaptar para chibi)",
+      "interests": [
+        "natação",
+        "videogames",
+        "mangás e romances"
+      ],
+      "parents": [
+        "makoto",
+        "steve"
+      ],
+      "romantic_interest": "jun"
+    },
+    {
+      "id": "makoto",
+      "name": "Makoto Yokishara",
+      "heritage": [
+        "japonesa"
+      ],
+      "height_m": 1.75,
+      "weight_kg": 60,
+      "skin": "branca",
+      "hair": "pretos longos, rabo de cavalo",
+      "eyes": "pretos",
+      "body_reference": "Akemi Aizawa (referência de proporções originais, adaptar para chibi)",
+      "occupation": "possui uma loja"
+    },
+    {
+      "id": "steve",
+      "name": "Steve Yokishara",
+      "heritage": [
+        "irlandesa"
+      ],
+      "naturalization": "Inglaterra",
+      "height_m": 1.7,
+      "weight_kg": 75,
+      "skin": "branca",
+      "hair": "ruivos",
+      "beard": "ruiva",
+      "eyes": "castanhos",
+      "body": "homem na casa dos 40 anos, levemente acima do peso e forte por treinamento policial",
+      "occupation": "policial"
+    },
+    {
+      "id": "jun",
+      "name": "Jun Song",
+      "role": "paixão romântica da escola de Dawn",
+      "appearance": {
+        "skin": "clara",
+        "hair": "preto, liso, franja lateral",
+        "eyes": "castanho-escuros",
+        "body": "esguio, levemente atlético",
+        "nightmare_eyes": "roxos luminosos"
+      },
+      "age": 17,
+      "height_m": 1.76,
+      "weight_kg": 65,
+      "nationality": null,
+      "concept_status": "aprovado na Etapa 9.4.1",
+      "outfits": [
+        "casual",
+        "school"
+      ]
+    }
+  ]
+}

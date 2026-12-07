@@ -1,0 +1,16 @@
+1501 instantes da linha do tempo; 361 amostras de trajetória e enquadramento da piscina; WAV 25 s com os 5 s iniciais idênticos; 221 referências existentes.
+302/313 arquivos intactos; 11 modificados; 6 novos; 0 excluídos. Parque, malhas, narrativa e código funcional residencial preservados.
+Não testa compilação, renderização, contato com objetos, som percebido ou FPS.
+--- docs/tools/validate_house_exit_077.py
+32 flag combinations (8 bedroom allowed; 1 house allowed); 203 exit interaction grid positions connected; 134 crossing samples; minimum open passage clearance 0.650; 10 connected markers; 221 resource refs; 24 scene resource tables. OK (static only).
+--- docs/tools/validate_departure_075.py
+554 walk samples; 202 chair sweep samples; minimum interior clearance 0.540; open threshold clearance 0.650; 10 connected markers; original dialogue and core assets preserved. OK (static only).
+--- docs/tools/validate_revision_074.py
+221 unique resource refs; 24 scene resource tables; 222 table approach samples connected; max 5 smoothed segments; 10 marker regions connected; 3003 pose samples. OK (static only).
+--- docs/tools/validate_breakfast_072.py
+221 unique resource references; 21 scene resources; 5005 analytic samples. OK (static only).
+--- documentation/tools/validate_gait_053.py
+poses 15120 max_error 1.0117721694907227e-15 support_err 5.134781488891349e-16 max_knee_deg 100.35750572723688 refs 221 missing []
+--- documentation/tools/validate_skirt_054.py
+rest (outside, expansion) (np.float64(-0.009655136257758767), np.float64(0.0))
+poses 3000 worst signed penetration -0.01337385218197465 max radial expansion 0.20831984425586933 outside samples 0 sample count 4962262

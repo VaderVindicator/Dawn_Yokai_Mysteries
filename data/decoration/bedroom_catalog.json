@@ -1,0 +1,72 @@
+{
+  "version": "0.3.3",
+  "policy": "Decoração provisória; adicionar apenas após definição artística. Não é inventário do jogador.",
+  "modules": [
+    {
+      "scene": "wall_decor.tscn",
+      "node": "WallDecor",
+      "label": "Pôsteres e relógio",
+      "nodes": 21
+    },
+    {
+      "scene": "bed_decor.tscn",
+      "node": "Bed/Decor",
+      "label": "Livro sobre a cama",
+      "nodes": 3
+    },
+    {
+      "scene": "wardrobe_decor.tscn",
+      "node": "Wardrobe/Decor",
+      "label": "Caixa sobre o armário",
+      "nodes": 3
+    },
+    {
+      "scene": "desk_decor.tscn",
+      "node": "Desk/Decor",
+      "label": "Cadernos e porta-lápis",
+      "nodes": 11
+    },
+    {
+      "scene": "low_rack_decor.tscn",
+      "node": "LowRack/Decor",
+      "label": "Livros da estante baixa",
+      "nodes": 8
+    },
+    {
+      "scene": "bookshelf_decor.tscn",
+      "node": "Bookshelf/Decor",
+      "label": "Planta decorativa",
+      "nodes": 9
+    }
+  ],
+  "other_existing_decor": [
+    {
+      "node": "Bookshelf/TrophyBase e peças Trophy*",
+      "theme": "natação"
+    },
+    {
+      "node": "Bookshelf/Book_* e SpineStripe_*",
+      "theme": "livros e mangás"
+    },
+    {
+      "node": "Bookshelf/Collectible*",
+      "theme": "colecionável provisório"
+    },
+    {
+      "node": "Desk/MonitorDisplay",
+      "theme": "computador de 2010"
+    }
+  ],
+  "protected_nodes": [
+    "Nightstand/PhoneItem",
+    "Nightstand/KeysItem",
+    "Wardrobe/BackpackItem"
+  ],
+  "future": [
+    "pôsteres e quadros definitivos",
+    "capas de mangás e romances",
+    "jogos e colecionáveis",
+    "fotografias",
+    "medalhas e acessórios de natação"
+  ]
+}

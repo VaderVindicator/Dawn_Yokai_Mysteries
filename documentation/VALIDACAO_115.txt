@@ -1,0 +1,17 @@
+569/580 arquivos-base idênticos; 11 modificados, 413 recursos/scripts protegidos; nenhum excluído.
+Presets, identidade, cenas e código de laboratórios: apenas versão alterada; empacotador verifica nova versão.
+12/12 testes sintéticos de integridade passaram. Nenhum EXE real executado.
+docs/tools/validate_house_exit_077.py FAIL
+Traceback (most recent call last):
+  File "/tmp/dawn114/Dawn_Yokai_Mysteries/docs/tools/validate_house_exit_077.py", line 41, in <module>
+    assert math.dist(wait,(-2.45-.79,5))>1.20
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+
+docs/tools/validate_departure_075.py PASS
+docs/tools/validate_revision_074.py PASS
+docs/tools/validate_breakfast_072.py PASS
+documentation/tools/validate_gait_053.py PASS
+documentation/tools/validate_skirt_054.py PASS
+Godot e PowerShell indisponíveis; exportação e execução local pendentes. Formulário offline não mede hardware automaticamente.
+JavaScript: sintaxe conferida pelo Node.js; interface não executada em navegador.

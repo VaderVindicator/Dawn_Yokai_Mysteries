@@ -1,0 +1,15 @@
+Dawn: Yokai Mysteries — 0.8.4 / Etapa 9.4.4
+Base 0.8.3 aprovada pelo jogador: 24/24 testes, 144 FPS.
+Auditoria offline; não é teste de execução da Godot.
+
+7007 instantes / 14014 soluções de tornozelo; erro máximo 9.462e-09; 7/7 endpoints de pernas coincidem.
+281 referências internas; 378/389 arquivos anteriores intactos; 11 modificados; 0 excluídos.
+PASS docs/tools/validate_house_exit_077.py
+PASS docs/tools/validate_departure_075.py
+PASS docs/tools/validate_revision_074.py
+PASS docs/tools/validate_breakfast_072.py
+PASS documentation/tools/validate_gait_053.py
+PASS documentation/tools/validate_skirt_054.py
+6/6 regressões offline. Godot não executada; não há teste visual, de compilação, clipping ou FPS.
+
+Decisões: clipes procedurais amostrados pelo tempo, posição fixa, seleção reinicia clipe, expressão facial independente. Sem contato com Dawn, sem lip sync ou física de roupas. Nenhuma alteração nas malhas, cena original ou sistema facial de Jun.

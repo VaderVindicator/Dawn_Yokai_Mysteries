@@ -1,0 +1,7 @@
+512/522 arquivos intactos; 10 alterados; 370 protegidos; 0 excluídos.
+42 combinações analíticas de área útil/resolução.
+180 combinações do modelo de confirmação (não execução do motor).
+367 referências internas resolvidas.
+Godot não executada. Teste local necessário.
+Auditoria anterior de integração: 24 estados lógicos de rota, 3961 instantes, PCM de 66 s preservado.
+Regressões históricas executadas na base e na nova versão: 5/6 passaram em cada uma. validate_departure_075.py, validate_revision_074.py, validate_breakfast_072.py, validate_gait_053.py, validate_skirt_054.py: PASS. validate_house_exit_077.py: FAIL em ambas (linha 41, math.dist(wait,(-2.45-.79,5))>1.20). Trajetórias da revisão aprovada preservadas. Nenhuma alegação de correção dessa asserção.

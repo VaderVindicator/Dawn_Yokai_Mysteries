@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://4gfa0gd1dx6b"
+path="res://.godot/imported/Leftlash_tip1.obj-5090e6b59b743e8e909dd6c0134a6354.mesh"
+
+[deps]
+
+files=["res://.godot/imported/Leftlash_tip1.obj-5090e6b59b743e8e909dd6c0134a6354.mesh"]
+
+source_file="res://assets/characters/dawn/meshes/Leftlash_tip1.obj"
+dest_files=["res://.godot/imported/Leftlash_tip1.obj-5090e6b59b743e8e909dd6c0134a6354.mesh", "res://.godot/imported/Leftlash_tip1.obj-5090e6b59b743e8e909dd6c0134a6354.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

@@ -1,0 +1,18 @@
+Dawn: Yokai Mysteries — revisão 0.6.4 / Etapa 7
+Base exclusiva: 0.6.3.
+Porta principal deslocada para x=-2,45, com moldura, tapete e marcador.
+Piso: 126 -> 84 peças cerâmicas (42 removidas), mesma modulação.
+Passa-pratos: divisória verde com tampo de madeira, altura total 1,06 unidade, sem viga superior para preservar a câmera isométrica. Comprimento da base 4,30 unidades. Passagem aberta ao norte.
+Mesa: centro (-0,50; 1,95), em madeira, com 4 cadeiras e todos os alimentos/objetos originais; tamanho inalterado.
+Folgas geométricas aproximadas: 1,63 unidade entre cadeira e passa-pratos e 1,63 entre cadeira frontal e parede de entrada; diâmetro de proteção de Dawn 1,20 unidade.
+Corredor, escada, malhas, animações e demais móveis preservados.
+
+hallway clear markers: 5
+living_kitchen clear markers: 10
+Upper routes connected; stair width and inclination checked.
+Lower routes connected: 10 markers; 6066 grid cells
+Resource references: 179 ; scenes: 18 ; all JSON parsed.
+Static checks passed; engine execution, stairs contacts, camera, rendering and FPS remain untested.
+
+Arquivos anteriores preservados byte a byte: 211; alterados: 8. Hierarquia e recursos das duas cenas conferidos; 2 portas, 4 cadeiras, 3 pratos preservados.
+Limitações: não executado na Godot; aparência visual, física em movimento, câmera e FPS ainda requerem validação local.

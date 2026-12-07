@@ -1,0 +1,30 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/textures/bedroom/poster_frame_go.png" id="1"]
+
+[sub_resource type="StandardMaterial3D" id="FrameMaterial"]
+albedo_color = Color(0.38, 0.24, 0.16, 1)
+
+[sub_resource type="BoxMesh" id="FrameMesh"]
+size = Vector3(0.50, 0.70, 0.035)
+
+[sub_resource type="StandardMaterial3D" id="ArtMaterial"]
+resource_local_to_scene = true
+albedo_texture = ExtResource("1")
+roughness = 1.0
+
+[sub_resource type="QuadMesh" id="ArtMesh"]
+size = Vector2(0.46, 0.66)
+
+[node name="PosterTemplate" type="Node3D"]
+
+[node name="Frame" type="MeshInstance3D" parent="."]
+mesh = SubResource("FrameMesh")
+material_override = SubResource("FrameMaterial")
+cast_shadow = 0
+
+[node name="Art" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0, 0.019)
+mesh = SubResource("ArtMesh")
+material_override = SubResource("ArtMaterial")
+cast_shadow = 0

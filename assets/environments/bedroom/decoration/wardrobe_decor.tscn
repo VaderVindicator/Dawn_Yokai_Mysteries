@@ -1,0 +1,25 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/environments/bedroom/meshes_031/bevel_22.obj" id="E33"]
+
+[ext_resource type="ArrayMesh" path="res://assets/environments/bedroom/meshes_031/bevel_23.obj" id="E34"]
+
+[sub_resource type="StandardMaterial3D" id="N234"]
+albedo_color = Color(0.941176, 0.847059, 0.721569, 1)
+roughness = 0.84
+
+[sub_resource type="StandardMaterial3D" id="N240"]
+albedo_color = Color(0.788235, 0.52549, 0.607843, 1)
+roughness = 0.84
+
+[node name="Decor" type="Node3D"]
+
+[node name="StorageBox" type="MeshInstance3D" parent="."]
+position = Vector3(-0.22, 2.36, 0)
+mesh = ExtResource("E33")
+material_override = SubResource("N234")
+
+[node name="Lid" type="MeshInstance3D" parent="."]
+position = Vector3(-0.22, 2.51, 0)
+mesh = ExtResource("E34")
+material_override = SubResource("N240")

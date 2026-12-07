@@ -1,0 +1,1412 @@
+[gd_scene load_steps=39 format=3]
+
+[ext_resource type="Script" path="res://scripts/cinematics/summer_preview.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/characters/dawn_final_model.tscn" id="2"]
+[ext_resource type="AudioStream" path="res://assets/audio/cinematics/summer_01.wav" id="3"]
+
+[sub_resource type="StandardMaterial3D" id="mat_grass"]
+albedo_color = Color(0.59216, 0.72157, 0.47059, 1)
+roughness = 0.92
+
+[sub_resource type="StandardMaterial3D" id="mat_path"]
+albedo_color = Color(0.84706, 0.74902, 0.57255, 1)
+roughness = 0.92
+
+[sub_resource type="StandardMaterial3D" id="mat_edge"]
+albedo_color = Color(0.74902, 0.67451, 0.51373, 1)
+roughness = 0.92
+
+[sub_resource type="StandardMaterial3D" id="mat_bark"]
+albedo_color = Color(0.47059, 0.31765, 0.24314, 1)
+roughness = 0.92
+
+[sub_resource type="StandardMaterial3D" id="mat_leaf1"]
+albedo_color = Color(0.43529, 0.61176, 0.38431, 1)
+roughness = 0.92
+
+[sub_resource type="StandardMaterial3D" id="mat_leaf2"]
+albedo_color = Color(0.54118, 0.71765, 0.43137, 1)
+roughness = 0.92
+
+[sub_resource type="StandardMaterial3D" id="mat_leaf3"]
+albedo_color = Color(0.66275, 0.78039, 0.48235, 1)
+roughness = 0.92
+
+[sub_resource type="StandardMaterial3D" id="mat_wood"]
+albedo_color = Color(0.65882, 0.45882, 0.30588, 1)
+roughness = 0.92
+
+[sub_resource type="StandardMaterial3D" id="mat_metal"]
+albedo_color = Color(0.31373, 0.36863, 0.33333, 1)
+roughness = 0.92
+
+[sub_resource type="StandardMaterial3D" id="mat_stone"]
+albedo_color = Color(0.6902, 0.72157, 0.64706, 1)
+roughness = 0.92
+
+[sub_resource type="StandardMaterial3D" id="mat_pink"]
+albedo_color = Color(0.92157, 0.61961, 0.69804, 1)
+roughness = 0.92
+
+[sub_resource type="StandardMaterial3D" id="mat_cream"]
+albedo_color = Color(1.0, 0.9451, 0.78039, 1)
+roughness = 0.92
+
+[sub_resource type="StandardMaterial3D" id="mat_yellow"]
+albedo_color = Color(0.95294, 0.81961, 0.47843, 1)
+roughness = 0.92
+
+[sub_resource type="StandardMaterial3D" id="mat_water"]
+albedo_color = Color(0.47843, 0.71373, 0.78824, 1)
+roughness = 0.92
+
+[sub_resource type="StandardMaterial3D" id="mat_hill"]
+albedo_color = Color(0.63922, 0.74118, 0.51373, 1)
+roughness = 0.92
+
+[sub_resource type="StandardMaterial3D" id="mat_cloud"]
+albedo_color = Color(1.0, 0.97255, 0.90196, 1)
+roughness = 0.92
+
+[sub_resource type="BoxMesh" id="box_grass"]
+material = SubResource("mat_grass")
+size = Vector3(1, 1, 1)
+
+[sub_resource type="BoxMesh" id="box_path"]
+material = SubResource("mat_path")
+size = Vector3(1, 1, 1)
+
+[sub_resource type="BoxMesh" id="box_edge"]
+material = SubResource("mat_edge")
+size = Vector3(1, 1, 1)
+
+[sub_resource type="CylinderMesh" id="cylinder_bark"]
+material = SubResource("mat_bark")
+top_radius = 0.5
+bottom_radius = 0.5
+height = 1.0
+radial_segments = 12
+
+[sub_resource type="SphereMesh" id="sphere_leaf1"]
+material = SubResource("mat_leaf1")
+radius = 0.5
+height = 1.0
+radial_segments = 12
+rings = 8
+
+[sub_resource type="CylinderMesh" id="cylinder_leaf1"]
+material = SubResource("mat_leaf1")
+top_radius = 0.5
+bottom_radius = 0.5
+height = 1.0
+radial_segments = 12
+
+[sub_resource type="SphereMesh" id="sphere_leaf2"]
+material = SubResource("mat_leaf2")
+radius = 0.5
+height = 1.0
+radial_segments = 12
+rings = 8
+
+[sub_resource type="SphereMesh" id="sphere_leaf3"]
+material = SubResource("mat_leaf3")
+radius = 0.5
+height = 1.0
+radial_segments = 12
+rings = 8
+
+[sub_resource type="BoxMesh" id="box_wood"]
+material = SubResource("mat_wood")
+size = Vector3(1, 1, 1)
+
+[sub_resource type="BoxMesh" id="box_metal"]
+material = SubResource("mat_metal")
+size = Vector3(1, 1, 1)
+
+[sub_resource type="CylinderMesh" id="cylinder_metal"]
+material = SubResource("mat_metal")
+top_radius = 0.5
+bottom_radius = 0.5
+height = 1.0
+radial_segments = 12
+
+[sub_resource type="CylinderMesh" id="cylinder_stone"]
+material = SubResource("mat_stone")
+top_radius = 0.5
+bottom_radius = 0.5
+height = 1.0
+radial_segments = 12
+
+[sub_resource type="SphereMesh" id="sphere_pink"]
+material = SubResource("mat_pink")
+radius = 0.5
+height = 1.0
+radial_segments = 12
+rings = 8
+
+[sub_resource type="SphereMesh" id="sphere_cream"]
+material = SubResource("mat_cream")
+radius = 0.5
+height = 1.0
+radial_segments = 12
+rings = 8
+
+[sub_resource type="SphereMesh" id="sphere_yellow"]
+material = SubResource("mat_yellow")
+radius = 0.5
+height = 1.0
+radial_segments = 12
+rings = 8
+
+[sub_resource type="CylinderMesh" id="cylinder_water"]
+material = SubResource("mat_water")
+top_radius = 0.5
+bottom_radius = 0.5
+height = 1.0
+radial_segments = 12
+
+[sub_resource type="SphereMesh" id="sphere_hill"]
+material = SubResource("mat_hill")
+radius = 0.5
+height = 1.0
+radial_segments = 12
+rings = 8
+
+[sub_resource type="SphereMesh" id="sphere_cloud"]
+material = SubResource("mat_cloud")
+radius = 0.5
+height = 1.0
+radial_segments = 12
+rings = 8
+
+[sub_resource type="Environment" id="SummerEnvironment"]
+background_mode = 1
+background_color = Color(0.69, 0.84, 0.93, 1)
+ambient_light_source = 2
+ambient_light_color = Color(1, 0.95, 0.83, 1)
+ambient_light_energy = 0.78
+
+[node name="SummerPreview" type="Node3D"]
+script = ExtResource("1")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("SummerEnvironment")
+
+[node name="Sun" type="DirectionalLight3D" parent="."]
+rotation = Vector3(-0.94, -0.62, 0)
+light_color = Color(1, 0.91, 0.76, 1)
+light_energy = 1.15
+shadow_enabled = true
+
+[node name="Park" type="Node3D" parent="."]
+
+[node name="Dawn" parent="." instance=ExtResource("2")]
+position = Vector3(0, 0, -2.875)
+
+[node name="Camera3D" type="Camera3D" parent="."]
+projection = 1
+size = 5.7
+current = true
+near = 0.05
+far = 75.0
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("3")
+volume_db = -7.0
+
+[node name="Interface" type="CanvasLayer" parent="."]
+layer = 10
+
+[node name="Ground" type="MeshInstance3D" parent="Park"]
+position = Vector3(0.00000, -0.16000, 0.00000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(48.00000, 0.30000, 48.00000)
+mesh = SubResource("box_grass")
+
+[node name="Path" type="MeshInstance3D" parent="Park"]
+position = Vector3(0.00000, -0.02500, 0.00000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(2.85000, 0.05000, 27.00000)
+mesh = SubResource("box_path")
+
+[node name="PathBorder0" type="MeshInstance3D" parent="Park"]
+position = Vector3(-1.48000, -0.01900, 0.00000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.12000, 0.03500, 27.00000)
+mesh = SubResource("box_edge")
+
+[node name="PathBorder2" type="MeshInstance3D" parent="Park"]
+position = Vector3(1.48000, -0.01900, 0.00000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.12000, 0.03500, 27.00000)
+mesh = SubResource("box_edge")
+
+[node name="PondBorder" type="MeshInstance3D" parent="Park"]
+position = Vector3(-5.80000, -0.01000, 2.00000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(6.30000, 0.14000, 8.30000)
+mesh = SubResource("cylinder_stone")
+
+[node name="Pond" type="MeshInstance3D" parent="Park"]
+position = Vector3(-5.80000, 0.06100, 2.00000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(5.95000, 0.03500, 7.95000)
+mesh = SubResource("cylinder_water")
+
+[node name="PondRipple0" type="MeshInstance3D" parent="Park"]
+position = Vector3(-6.75974, 0.08800, 2.25144)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.65000, 0.01200, 0.04000)
+mesh = SubResource("sphere_cloud")
+
+[node name="PondRipple1" type="MeshInstance3D" parent="Park"]
+position = Vector3(-4.92585, 0.08800, 4.75157)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.65000, 0.01200, 0.04000)
+mesh = SubResource("sphere_cloud")
+
+[node name="PondRipple2" type="MeshInstance3D" parent="Park"]
+position = Vector3(-6.34987, 0.08800, 2.19675)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.65000, 0.01200, 0.04000)
+mesh = SubResource("sphere_cloud")
+
+[node name="PondRipple3" type="MeshInstance3D" parent="Park"]
+position = Vector3(-6.32617, 0.08800, 2.30054)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.65000, 0.01200, 0.04000)
+mesh = SubResource("sphere_cloud")
+
+[node name="PondRipple4" type="MeshInstance3D" parent="Park"]
+position = Vector3(-4.36566, 0.08800, 4.95684)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.65000, 0.01200, 0.04000)
+mesh = SubResource("sphere_cloud")
+
+[node name="PondRipple5" type="MeshInstance3D" parent="Park"]
+position = Vector3(-4.00013, 0.08800, 4.62985)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.65000, 0.01200, 0.04000)
+mesh = SubResource("sphere_cloud")
+
+[node name="PondRipple6" type="MeshInstance3D" parent="Park"]
+position = Vector3(-7.67156, 0.08800, 0.44780)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.65000, 0.01200, 0.04000)
+mesh = SubResource("sphere_cloud")
+
+[node name="Tree0Trunk" type="MeshInstance3D" parent="Park"]
+position = Vector3(-3.30000, 1.42571, -7.00000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.32000, 2.85142, 0.32000)
+mesh = SubResource("cylinder_bark")
+
+[node name="Tree0Crown0" type="MeshInstance3D" parent="Park"]
+position = Vector3(-3.30000, 2.85142, -7.00000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(2.00000, 1.80000, 2.00000)
+mesh = SubResource("sphere_leaf1")
+
+[node name="Tree0Crown1" type="MeshInstance3D" parent="Park"]
+position = Vector3(-3.95000, 2.67142, -6.90000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.56000, 1.40400, 1.56000)
+mesh = SubResource("sphere_leaf2")
+
+[node name="Tree0Crown2" type="MeshInstance3D" parent="Park"]
+position = Vector3(-2.68000, 2.73142, -6.76000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.64000, 1.47600, 1.64000)
+mesh = SubResource("sphere_leaf3")
+
+[node name="Tree0Crown3" type="MeshInstance3D" parent="Park"]
+position = Vector3(-3.20000, 3.07142, -7.62000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.40000, 1.26000, 1.40000)
+mesh = SubResource("sphere_leaf1")
+
+[node name="Tree1Trunk" type="MeshInstance3D" parent="Park"]
+position = Vector3(-4.70000, 1.25329, -3.80000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.32000, 2.50658, 0.32000)
+mesh = SubResource("cylinder_bark")
+
+[node name="Tree1Crown0" type="MeshInstance3D" parent="Park"]
+position = Vector3(-4.70000, 2.50658, -3.80000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(2.00000, 1.80000, 2.00000)
+mesh = SubResource("sphere_leaf1")
+
+[node name="Tree1Crown1" type="MeshInstance3D" parent="Park"]
+position = Vector3(-5.35000, 2.32658, -3.70000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.56000, 1.40400, 1.56000)
+mesh = SubResource("sphere_leaf2")
+
+[node name="Tree1Crown2" type="MeshInstance3D" parent="Park"]
+position = Vector3(-4.08000, 2.38658, -3.56000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.64000, 1.47600, 1.64000)
+mesh = SubResource("sphere_leaf3")
+
+[node name="Tree1Crown3" type="MeshInstance3D" parent="Park"]
+position = Vector3(-4.60000, 2.72658, -4.42000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.40000, 1.26000, 1.40000)
+mesh = SubResource("sphere_leaf1")
+
+[node name="Tree2Trunk" type="MeshInstance3D" parent="Park"]
+position = Vector3(-4.00000, 1.06513, 7.70000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.32000, 2.13027, 0.32000)
+mesh = SubResource("cylinder_bark")
+
+[node name="Tree2Crown0" type="MeshInstance3D" parent="Park"]
+position = Vector3(-4.00000, 2.13027, 7.70000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(2.00000, 1.80000, 2.00000)
+mesh = SubResource("sphere_leaf1")
+
+[node name="Tree2Crown1" type="MeshInstance3D" parent="Park"]
+position = Vector3(-4.65000, 1.95027, 7.80000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.56000, 1.40400, 1.56000)
+mesh = SubResource("sphere_leaf2")
+
+[node name="Tree2Crown2" type="MeshInstance3D" parent="Park"]
+position = Vector3(-3.38000, 2.01027, 7.94000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.64000, 1.47600, 1.64000)
+mesh = SubResource("sphere_leaf3")
+
+[node name="Tree2Crown3" type="MeshInstance3D" parent="Park"]
+position = Vector3(-3.90000, 2.35027, 7.08000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.40000, 1.26000, 1.40000)
+mesh = SubResource("sphere_leaf1")
+
+[node name="Tree3Trunk" type="MeshInstance3D" parent="Park"]
+position = Vector3(-7.70000, 1.27957, -6.50000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.32000, 2.55914, 0.32000)
+mesh = SubResource("cylinder_bark")
+
+[node name="Tree3Crown0" type="MeshInstance3D" parent="Park"]
+position = Vector3(-7.70000, 2.55914, -6.50000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(2.00000, 1.80000, 2.00000)
+mesh = SubResource("sphere_leaf1")
+
+[node name="Tree3Crown1" type="MeshInstance3D" parent="Park"]
+position = Vector3(-8.35000, 2.37914, -6.40000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.56000, 1.40400, 1.56000)
+mesh = SubResource("sphere_leaf2")
+
+[node name="Tree3Crown2" type="MeshInstance3D" parent="Park"]
+position = Vector3(-7.08000, 2.43914, -6.26000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.64000, 1.47600, 1.64000)
+mesh = SubResource("sphere_leaf3")
+
+[node name="Tree3Crown3" type="MeshInstance3D" parent="Park"]
+position = Vector3(-7.60000, 2.77914, -7.12000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.40000, 1.26000, 1.40000)
+mesh = SubResource("sphere_leaf1")
+
+[node name="Tree4Trunk" type="MeshInstance3D" parent="Park"]
+position = Vector3(-8.30000, 1.42095, 5.50000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.32000, 2.84190, 0.32000)
+mesh = SubResource("cylinder_bark")
+
+[node name="Tree4Crown0" type="MeshInstance3D" parent="Park"]
+position = Vector3(-8.30000, 2.84190, 5.50000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(2.00000, 1.80000, 2.00000)
+mesh = SubResource("sphere_leaf1")
+
+[node name="Tree4Crown1" type="MeshInstance3D" parent="Park"]
+position = Vector3(-8.95000, 2.66190, 5.60000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.56000, 1.40400, 1.56000)
+mesh = SubResource("sphere_leaf2")
+
+[node name="Tree4Crown2" type="MeshInstance3D" parent="Park"]
+position = Vector3(-7.68000, 2.72190, 5.74000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.64000, 1.47600, 1.64000)
+mesh = SubResource("sphere_leaf3")
+
+[node name="Tree4Crown3" type="MeshInstance3D" parent="Park"]
+position = Vector3(-8.20000, 3.06190, 4.88000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.40000, 1.26000, 1.40000)
+mesh = SubResource("sphere_leaf1")
+
+[node name="Tree5Trunk" type="MeshInstance3D" parent="Park"]
+position = Vector3(-9.50000, 1.10406, 10.80000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.32000, 2.20812, 0.32000)
+mesh = SubResource("cylinder_bark")
+
+[node name="Tree5Crown0" type="MeshInstance3D" parent="Park"]
+position = Vector3(-9.50000, 2.20812, 10.80000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(2.00000, 1.80000, 2.00000)
+mesh = SubResource("sphere_leaf1")
+
+[node name="Tree5Crown1" type="MeshInstance3D" parent="Park"]
+position = Vector3(-10.15000, 2.02812, 10.90000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.56000, 1.40400, 1.56000)
+mesh = SubResource("sphere_leaf2")
+
+[node name="Tree5Crown2" type="MeshInstance3D" parent="Park"]
+position = Vector3(-8.88000, 2.08812, 11.04000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.64000, 1.47600, 1.64000)
+mesh = SubResource("sphere_leaf3")
+
+[node name="Tree5Crown3" type="MeshInstance3D" parent="Park"]
+position = Vector3(-9.40000, 2.42812, 10.18000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.40000, 1.26000, 1.40000)
+mesh = SubResource("sphere_leaf1")
+
+[node name="Tree6Trunk" type="MeshInstance3D" parent="Park"]
+position = Vector3(3.90000, 1.15900, -7.40000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.32000, 2.31801, 0.32000)
+mesh = SubResource("cylinder_bark")
+
+[node name="Tree6Crown0" type="MeshInstance3D" parent="Park"]
+position = Vector3(3.90000, 2.31801, -7.40000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(2.00000, 1.80000, 2.00000)
+mesh = SubResource("sphere_leaf1")
+
+[node name="Tree6Crown1" type="MeshInstance3D" parent="Park"]
+position = Vector3(3.25000, 2.13801, -7.30000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.56000, 1.40400, 1.56000)
+mesh = SubResource("sphere_leaf2")
+
+[node name="Tree6Crown2" type="MeshInstance3D" parent="Park"]
+position = Vector3(4.52000, 2.19801, -7.16000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.64000, 1.47600, 1.64000)
+mesh = SubResource("sphere_leaf3")
+
+[node name="Tree6Crown3" type="MeshInstance3D" parent="Park"]
+position = Vector3(4.00000, 2.53801, -8.02000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.40000, 1.26000, 1.40000)
+mesh = SubResource("sphere_leaf1")
+
+[node name="Tree7Trunk" type="MeshInstance3D" parent="Park"]
+position = Vector3(5.30000, 1.07786, -3.80000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.32000, 2.15572, 0.32000)
+mesh = SubResource("cylinder_bark")
+
+[node name="Tree7Crown0" type="MeshInstance3D" parent="Park"]
+position = Vector3(5.30000, 2.15572, -3.80000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(2.00000, 1.80000, 2.00000)
+mesh = SubResource("sphere_leaf1")
+
+[node name="Tree7Crown1" type="MeshInstance3D" parent="Park"]
+position = Vector3(4.65000, 1.97572, -3.70000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.56000, 1.40400, 1.56000)
+mesh = SubResource("sphere_leaf2")
+
+[node name="Tree7Crown2" type="MeshInstance3D" parent="Park"]
+position = Vector3(5.92000, 2.03572, -3.56000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.64000, 1.47600, 1.64000)
+mesh = SubResource("sphere_leaf3")
+
+[node name="Tree7Crown3" type="MeshInstance3D" parent="Park"]
+position = Vector3(5.40000, 2.37572, -4.42000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.40000, 1.26000, 1.40000)
+mesh = SubResource("sphere_leaf1")
+
+[node name="Tree8Trunk" type="MeshInstance3D" parent="Park"]
+position = Vector3(5.80000, 1.43966, 7.90000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.32000, 2.87932, 0.32000)
+mesh = SubResource("cylinder_bark")
+
+[node name="Tree8Crown0" type="MeshInstance3D" parent="Park"]
+position = Vector3(5.80000, 2.87932, 7.90000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(2.00000, 1.80000, 2.00000)
+mesh = SubResource("sphere_leaf1")
+
+[node name="Tree8Crown1" type="MeshInstance3D" parent="Park"]
+position = Vector3(5.15000, 2.69932, 8.00000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.56000, 1.40400, 1.56000)
+mesh = SubResource("sphere_leaf2")
+
+[node name="Tree8Crown2" type="MeshInstance3D" parent="Park"]
+position = Vector3(6.42000, 2.75932, 8.14000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.64000, 1.47600, 1.64000)
+mesh = SubResource("sphere_leaf3")
+
+[node name="Tree8Crown3" type="MeshInstance3D" parent="Park"]
+position = Vector3(5.90000, 3.09932, 7.28000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.40000, 1.26000, 1.40000)
+mesh = SubResource("sphere_leaf1")
+
+[node name="Tree9Trunk" type="MeshInstance3D" parent="Park"]
+position = Vector3(9.40000, 1.09176, -1.00000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.32000, 2.18353, 0.32000)
+mesh = SubResource("cylinder_bark")
+
+[node name="Tree9Crown0" type="MeshInstance3D" parent="Park"]
+position = Vector3(9.40000, 2.18353, -1.00000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(2.00000, 1.80000, 2.00000)
+mesh = SubResource("sphere_leaf1")
+
+[node name="Tree9Crown1" type="MeshInstance3D" parent="Park"]
+position = Vector3(8.75000, 2.00353, -0.90000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.56000, 1.40400, 1.56000)
+mesh = SubResource("sphere_leaf2")
+
+[node name="Tree9Crown2" type="MeshInstance3D" parent="Park"]
+position = Vector3(10.02000, 2.06353, -0.76000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.64000, 1.47600, 1.64000)
+mesh = SubResource("sphere_leaf3")
+
+[node name="Tree9Crown3" type="MeshInstance3D" parent="Park"]
+position = Vector3(9.50000, 2.40353, -1.62000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.40000, 1.26000, 1.40000)
+mesh = SubResource("sphere_leaf1")
+
+[node name="Tree10Trunk" type="MeshInstance3D" parent="Park"]
+position = Vector3(10.30000, 1.11632, 9.20000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.32000, 2.23265, 0.32000)
+mesh = SubResource("cylinder_bark")
+
+[node name="Tree10Crown0" type="MeshInstance3D" parent="Park"]
+position = Vector3(10.30000, 2.23265, 9.20000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(2.00000, 1.80000, 2.00000)
+mesh = SubResource("sphere_leaf1")
+
+[node name="Tree10Crown1" type="MeshInstance3D" parent="Park"]
+position = Vector3(9.65000, 2.05265, 9.30000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.56000, 1.40400, 1.56000)
+mesh = SubResource("sphere_leaf2")
+
+[node name="Tree10Crown2" type="MeshInstance3D" parent="Park"]
+position = Vector3(10.92000, 2.11265, 9.44000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.64000, 1.47600, 1.64000)
+mesh = SubResource("sphere_leaf3")
+
+[node name="Tree10Crown3" type="MeshInstance3D" parent="Park"]
+position = Vector3(10.40000, 2.45265, 8.58000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.40000, 1.26000, 1.40000)
+mesh = SubResource("sphere_leaf1")
+
+[node name="Tree11Trunk" type="MeshInstance3D" parent="Park"]
+position = Vector3(-13.00000, 1.03557, 0.00000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.32000, 2.07114, 0.32000)
+mesh = SubResource("cylinder_bark")
+
+[node name="Tree11Crown0" type="MeshInstance3D" parent="Park"]
+position = Vector3(-13.00000, 2.07114, 0.00000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(2.00000, 1.80000, 2.00000)
+mesh = SubResource("sphere_leaf1")
+
+[node name="Tree11Crown1" type="MeshInstance3D" parent="Park"]
+position = Vector3(-13.65000, 1.89114, 0.10000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.56000, 1.40400, 1.56000)
+mesh = SubResource("sphere_leaf2")
+
+[node name="Tree11Crown2" type="MeshInstance3D" parent="Park"]
+position = Vector3(-12.38000, 1.95114, 0.24000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.64000, 1.47600, 1.64000)
+mesh = SubResource("sphere_leaf3")
+
+[node name="Tree11Crown3" type="MeshInstance3D" parent="Park"]
+position = Vector3(-12.90000, 2.29114, -0.62000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.40000, 1.26000, 1.40000)
+mesh = SubResource("sphere_leaf1")
+
+[node name="Tree12Trunk" type="MeshInstance3D" parent="Park"]
+position = Vector3(-13.00000, 1.04565, -10.00000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.32000, 2.09131, 0.32000)
+mesh = SubResource("cylinder_bark")
+
+[node name="Tree12Crown0" type="MeshInstance3D" parent="Park"]
+position = Vector3(-13.00000, 2.09131, -10.00000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(2.00000, 1.80000, 2.00000)
+mesh = SubResource("sphere_leaf1")
+
+[node name="Tree12Crown1" type="MeshInstance3D" parent="Park"]
+position = Vector3(-13.65000, 1.91131, -9.90000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.56000, 1.40400, 1.56000)
+mesh = SubResource("sphere_leaf2")
+
+[node name="Tree12Crown2" type="MeshInstance3D" parent="Park"]
+position = Vector3(-12.38000, 1.97131, -9.76000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.64000, 1.47600, 1.64000)
+mesh = SubResource("sphere_leaf3")
+
+[node name="Tree12Crown3" type="MeshInstance3D" parent="Park"]
+position = Vector3(-12.90000, 2.31131, -10.62000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.40000, 1.26000, 1.40000)
+mesh = SubResource("sphere_leaf1")
+
+[node name="Tree13Trunk" type="MeshInstance3D" parent="Park"]
+position = Vector3(4.50000, 1.00714, -12.00000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.32000, 2.01428, 0.32000)
+mesh = SubResource("cylinder_bark")
+
+[node name="Tree13Crown0" type="MeshInstance3D" parent="Park"]
+position = Vector3(4.50000, 2.01428, -12.00000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(2.00000, 1.80000, 2.00000)
+mesh = SubResource("sphere_leaf1")
+
+[node name="Tree13Crown1" type="MeshInstance3D" parent="Park"]
+position = Vector3(3.85000, 1.83428, -11.90000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.56000, 1.40400, 1.56000)
+mesh = SubResource("sphere_leaf2")
+
+[node name="Tree13Crown2" type="MeshInstance3D" parent="Park"]
+position = Vector3(5.12000, 1.89428, -11.76000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.64000, 1.47600, 1.64000)
+mesh = SubResource("sphere_leaf3")
+
+[node name="Tree13Crown3" type="MeshInstance3D" parent="Park"]
+position = Vector3(4.60000, 2.23428, -12.62000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.40000, 1.26000, 1.40000)
+mesh = SubResource("sphere_leaf1")
+
+[node name="Tree14Trunk" type="MeshInstance3D" parent="Park"]
+position = Vector3(0.00000, 1.00179, -14.00000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.32000, 2.00358, 0.32000)
+mesh = SubResource("cylinder_bark")
+
+[node name="Tree14Crown0" type="MeshInstance3D" parent="Park"]
+position = Vector3(0.00000, 2.00358, -14.00000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(2.00000, 1.80000, 2.00000)
+mesh = SubResource("sphere_leaf1")
+
+[node name="Tree14Crown1" type="MeshInstance3D" parent="Park"]
+position = Vector3(-0.65000, 1.82358, -13.90000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.56000, 1.40400, 1.56000)
+mesh = SubResource("sphere_leaf2")
+
+[node name="Tree14Crown2" type="MeshInstance3D" parent="Park"]
+position = Vector3(0.62000, 1.88358, -13.76000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.64000, 1.47600, 1.64000)
+mesh = SubResource("sphere_leaf3")
+
+[node name="Tree14Crown3" type="MeshInstance3D" parent="Park"]
+position = Vector3(0.10000, 2.22358, -14.62000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.40000, 1.26000, 1.40000)
+mesh = SubResource("sphere_leaf1")
+
+[node name="Tree15Trunk" type="MeshInstance3D" parent="Park"]
+position = Vector3(-5.00000, 1.23734, -14.00000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.32000, 2.47468, 0.32000)
+mesh = SubResource("cylinder_bark")
+
+[node name="Tree15Crown0" type="MeshInstance3D" parent="Park"]
+position = Vector3(-5.00000, 2.47468, -14.00000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(2.00000, 1.80000, 2.00000)
+mesh = SubResource("sphere_leaf1")
+
+[node name="Tree15Crown1" type="MeshInstance3D" parent="Park"]
+position = Vector3(-5.65000, 2.29468, -13.90000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.56000, 1.40400, 1.56000)
+mesh = SubResource("sphere_leaf2")
+
+[node name="Tree15Crown2" type="MeshInstance3D" parent="Park"]
+position = Vector3(-4.38000, 2.35468, -13.76000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.64000, 1.47600, 1.64000)
+mesh = SubResource("sphere_leaf3")
+
+[node name="Tree15Crown3" type="MeshInstance3D" parent="Park"]
+position = Vector3(-4.90000, 2.69468, -14.62000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.40000, 1.26000, 1.40000)
+mesh = SubResource("sphere_leaf1")
+
+[node name="Tree16Trunk" type="MeshInstance3D" parent="Park"]
+position = Vector3(12.00000, 1.13398, -9.00000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.32000, 2.26796, 0.32000)
+mesh = SubResource("cylinder_bark")
+
+[node name="Tree16Crown0" type="MeshInstance3D" parent="Park"]
+position = Vector3(12.00000, 2.26796, -9.00000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(2.00000, 1.80000, 2.00000)
+mesh = SubResource("sphere_leaf1")
+
+[node name="Tree16Crown1" type="MeshInstance3D" parent="Park"]
+position = Vector3(11.35000, 2.08796, -8.90000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.56000, 1.40400, 1.56000)
+mesh = SubResource("sphere_leaf2")
+
+[node name="Tree16Crown2" type="MeshInstance3D" parent="Park"]
+position = Vector3(12.62000, 2.14796, -8.76000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.64000, 1.47600, 1.64000)
+mesh = SubResource("sphere_leaf3")
+
+[node name="Tree16Crown3" type="MeshInstance3D" parent="Park"]
+position = Vector3(12.10000, 2.48796, -9.62000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(1.40000, 1.26000, 1.40000)
+mesh = SubResource("sphere_leaf1")
+
+[node name="Bench0Seat" type="MeshInstance3D" parent="Park"]
+position = Vector3(-2.30000, 0.52000, -5.40000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.46000, 0.10000, 1.35000)
+mesh = SubResource("box_wood")
+
+[node name="Bench0Back" type="MeshInstance3D" parent="Park"]
+position = Vector3(-2.55000, 0.87000, -5.40000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.10000, 0.35000, 1.35000)
+mesh = SubResource("box_wood")
+
+[node name="Bench0Leg0" type="MeshInstance3D" parent="Park"]
+position = Vector3(-2.30000, 0.25000, -5.89000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.31000, 0.48000, 0.12000)
+mesh = SubResource("box_metal")
+
+[node name="Bench0Support0" type="MeshInstance3D" parent="Park"]
+position = Vector3(-2.54000, 0.65000, -5.89000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.08000, 0.68000, 0.08000)
+mesh = SubResource("box_metal")
+
+[node name="Bench0Leg1" type="MeshInstance3D" parent="Park"]
+position = Vector3(-2.30000, 0.25000, -4.91000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.31000, 0.48000, 0.12000)
+mesh = SubResource("box_metal")
+
+[node name="Bench0Support1" type="MeshInstance3D" parent="Park"]
+position = Vector3(-2.54000, 0.65000, -4.91000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.08000, 0.68000, 0.08000)
+mesh = SubResource("box_metal")
+
+[node name="Bench1Seat" type="MeshInstance3D" parent="Park"]
+position = Vector3(-2.30000, 0.52000, 5.40000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.46000, 0.10000, 1.35000)
+mesh = SubResource("box_wood")
+
+[node name="Bench1Back" type="MeshInstance3D" parent="Park"]
+position = Vector3(-2.55000, 0.87000, 5.40000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.10000, 0.35000, 1.35000)
+mesh = SubResource("box_wood")
+
+[node name="Bench1Leg0" type="MeshInstance3D" parent="Park"]
+position = Vector3(-2.30000, 0.25000, 4.91000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.31000, 0.48000, 0.12000)
+mesh = SubResource("box_metal")
+
+[node name="Bench1Support0" type="MeshInstance3D" parent="Park"]
+position = Vector3(-2.54000, 0.65000, 4.91000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.08000, 0.68000, 0.08000)
+mesh = SubResource("box_metal")
+
+[node name="Bench1Leg1" type="MeshInstance3D" parent="Park"]
+position = Vector3(-2.30000, 0.25000, 5.89000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.31000, 0.48000, 0.12000)
+mesh = SubResource("box_metal")
+
+[node name="Bench1Support1" type="MeshInstance3D" parent="Park"]
+position = Vector3(-2.54000, 0.65000, 5.89000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.08000, 0.68000, 0.08000)
+mesh = SubResource("box_metal")
+
+[node name="Lamp0Pole" type="MeshInstance3D" parent="Park"]
+position = Vector3(-2.15000, 1.03000, -8.00000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.08000, 2.06000, 0.08000)
+mesh = SubResource("cylinder_metal")
+
+[node name="Lamp0Globe" type="MeshInstance3D" parent="Park"]
+position = Vector3(-2.15000, 2.15000, -8.00000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.29000, 0.35000, 0.29000)
+mesh = SubResource("sphere_cream")
+
+[node name="Lamp0Cap" type="MeshInstance3D" parent="Park"]
+position = Vector3(-2.15000, 2.33000, -8.00000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.34000, 0.10000, 0.34000)
+mesh = SubResource("cylinder_metal")
+
+[node name="Lamp1Pole" type="MeshInstance3D" parent="Park"]
+position = Vector3(-2.15000, 1.03000, 1.00000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.08000, 2.06000, 0.08000)
+mesh = SubResource("cylinder_metal")
+
+[node name="Lamp1Globe" type="MeshInstance3D" parent="Park"]
+position = Vector3(-2.15000, 2.15000, 1.00000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.29000, 0.35000, 0.29000)
+mesh = SubResource("sphere_cream")
+
+[node name="Lamp1Cap" type="MeshInstance3D" parent="Park"]
+position = Vector3(-2.15000, 2.33000, 1.00000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.34000, 0.10000, 0.34000)
+mesh = SubResource("cylinder_metal")
+
+[node name="Lamp2Pole" type="MeshInstance3D" parent="Park"]
+position = Vector3(-2.15000, 1.03000, 9.00000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.08000, 2.06000, 0.08000)
+mesh = SubResource("cylinder_metal")
+
+[node name="Lamp2Globe" type="MeshInstance3D" parent="Park"]
+position = Vector3(-2.15000, 2.15000, 9.00000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.29000, 0.35000, 0.29000)
+mesh = SubResource("sphere_cream")
+
+[node name="Lamp2Cap" type="MeshInstance3D" parent="Park"]
+position = Vector3(-2.15000, 2.33000, 9.00000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.34000, 0.10000, 0.34000)
+mesh = SubResource("cylinder_metal")
+
+[node name="Flower0Stem" type="MeshInstance3D" parent="Park"]
+position = Vector3(-1.84135, 0.11000, 1.58526)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.03600, 0.22000, 0.03600)
+mesh = SubResource("cylinder_leaf1")
+
+[node name="Flower0Bloom" type="MeshInstance3D" parent="Park"]
+position = Vector3(-1.84135, 0.26000, 1.58526)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.15000, 0.10500, 0.15000)
+mesh = SubResource("sphere_pink")
+
+[node name="Flower1Stem" type="MeshInstance3D" parent="Park"]
+position = Vector3(1.82389, 0.11000, 4.83005)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.03600, 0.22000, 0.03600)
+mesh = SubResource("cylinder_leaf1")
+
+[node name="Flower1Bloom" type="MeshInstance3D" parent="Park"]
+position = Vector3(1.82389, 0.26000, 4.83005)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.15000, 0.10500, 0.15000)
+mesh = SubResource("sphere_cream")
+
+[node name="Flower2Stem" type="MeshInstance3D" parent="Park"]
+position = Vector3(-1.80034, 0.11000, -0.05945)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.03600, 0.22000, 0.03600)
+mesh = SubResource("cylinder_leaf1")
+
+[node name="Flower2Bloom" type="MeshInstance3D" parent="Park"]
+position = Vector3(-1.80034, 0.26000, -0.05945)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.15000, 0.10500, 0.15000)
+mesh = SubResource("sphere_yellow")
+
+[node name="Flower3Stem" type="MeshInstance3D" parent="Park"]
+position = Vector3(1.84197, 0.11000, 4.81290)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.03600, 0.22000, 0.03600)
+mesh = SubResource("cylinder_leaf1")
+
+[node name="Flower3Bloom" type="MeshInstance3D" parent="Park"]
+position = Vector3(1.84197, 0.26000, 4.81290)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.15000, 0.10500, 0.15000)
+mesh = SubResource("sphere_pink")
+
+[node name="Flower4Stem" type="MeshInstance3D" parent="Park"]
+position = Vector3(-1.86886, 0.11000, -4.44511)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.03600, 0.22000, 0.03600)
+mesh = SubResource("cylinder_leaf1")
+
+[node name="Flower4Bloom" type="MeshInstance3D" parent="Park"]
+position = Vector3(-1.86886, 0.26000, -4.44511)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.15000, 0.10500, 0.15000)
+mesh = SubResource("sphere_cream")
+
+[node name="Flower5Stem" type="MeshInstance3D" parent="Park"]
+position = Vector3(2.02694, 0.11000, 5.61609)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.03600, 0.22000, 0.03600)
+mesh = SubResource("cylinder_leaf1")
+
+[node name="Flower5Bloom" type="MeshInstance3D" parent="Park"]
+position = Vector3(2.02694, 0.26000, 5.61609)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.15000, 0.10500, 0.15000)
+mesh = SubResource("sphere_yellow")
+
+[node name="Flower6Stem" type="MeshInstance3D" parent="Park"]
+position = Vector3(-1.83435, 0.11000, 3.49343)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.03600, 0.22000, 0.03600)
+mesh = SubResource("cylinder_leaf1")
+
+[node name="Flower6Bloom" type="MeshInstance3D" parent="Park"]
+position = Vector3(-1.83435, 0.26000, 3.49343)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.15000, 0.10500, 0.15000)
+mesh = SubResource("sphere_pink")
+
+[node name="Flower7Stem" type="MeshInstance3D" parent="Park"]
+position = Vector3(1.88619, 0.11000, -9.18356)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.03600, 0.22000, 0.03600)
+mesh = SubResource("cylinder_leaf1")
+
+[node name="Flower7Bloom" type="MeshInstance3D" parent="Park"]
+position = Vector3(1.88619, 0.26000, -9.18356)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.15000, 0.10500, 0.15000)
+mesh = SubResource("sphere_cream")
+
+[node name="Flower8Stem" type="MeshInstance3D" parent="Park"]
+position = Vector3(-1.78992, 0.11000, 3.12653)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.03600, 0.22000, 0.03600)
+mesh = SubResource("cylinder_leaf1")
+
+[node name="Flower8Bloom" type="MeshInstance3D" parent="Park"]
+position = Vector3(-1.78992, 0.26000, 3.12653)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.15000, 0.10500, 0.15000)
+mesh = SubResource("sphere_yellow")
+
+[node name="Flower9Stem" type="MeshInstance3D" parent="Park"]
+position = Vector3(1.72380, 0.11000, -9.22293)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.03600, 0.22000, 0.03600)
+mesh = SubResource("cylinder_leaf1")
+
+[node name="Flower9Bloom" type="MeshInstance3D" parent="Park"]
+position = Vector3(1.72380, 0.26000, -9.22293)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.15000, 0.10500, 0.15000)
+mesh = SubResource("sphere_pink")
+
+[node name="Flower10Stem" type="MeshInstance3D" parent="Park"]
+position = Vector3(-1.80818, 0.11000, -0.38488)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.03600, 0.22000, 0.03600)
+mesh = SubResource("cylinder_leaf1")
+
+[node name="Flower10Bloom" type="MeshInstance3D" parent="Park"]
+position = Vector3(-1.80818, 0.26000, -0.38488)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.15000, 0.10500, 0.15000)
+mesh = SubResource("sphere_cream")
+
+[node name="Flower11Stem" type="MeshInstance3D" parent="Park"]
+position = Vector3(1.72080, 0.11000, 9.57197)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.03600, 0.22000, 0.03600)
+mesh = SubResource("cylinder_leaf1")
+
+[node name="Flower11Bloom" type="MeshInstance3D" parent="Park"]
+position = Vector3(1.72080, 0.26000, 9.57197)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.15000, 0.10500, 0.15000)
+mesh = SubResource("sphere_yellow")
+
+[node name="Flower12Stem" type="MeshInstance3D" parent="Park"]
+position = Vector3(-2.04643, 0.11000, 5.55387)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.03600, 0.22000, 0.03600)
+mesh = SubResource("cylinder_leaf1")
+
+[node name="Flower12Bloom" type="MeshInstance3D" parent="Park"]
+position = Vector3(-2.04643, 0.26000, 5.55387)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.15000, 0.10500, 0.15000)
+mesh = SubResource("sphere_pink")
+
+[node name="Flower13Stem" type="MeshInstance3D" parent="Park"]
+position = Vector3(2.00211, 0.11000, 8.22170)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.03600, 0.22000, 0.03600)
+mesh = SubResource("cylinder_leaf1")
+
+[node name="Flower13Bloom" type="MeshInstance3D" parent="Park"]
+position = Vector3(2.00211, 0.26000, 8.22170)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.15000, 0.10500, 0.15000)
+mesh = SubResource("sphere_cream")
+
+[node name="Flower14Stem" type="MeshInstance3D" parent="Park"]
+position = Vector3(-1.99930, 0.11000, -1.61117)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.03600, 0.22000, 0.03600)
+mesh = SubResource("cylinder_leaf1")
+
+[node name="Flower14Bloom" type="MeshInstance3D" parent="Park"]
+position = Vector3(-1.99930, 0.26000, -1.61117)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.15000, 0.10500, 0.15000)
+mesh = SubResource("sphere_yellow")
+
+[node name="Flower15Stem" type="MeshInstance3D" parent="Park"]
+position = Vector3(1.77207, 0.11000, -1.26443)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.03600, 0.22000, 0.03600)
+mesh = SubResource("cylinder_leaf1")
+
+[node name="Flower15Bloom" type="MeshInstance3D" parent="Park"]
+position = Vector3(1.77207, 0.26000, -1.26443)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.15000, 0.10500, 0.15000)
+mesh = SubResource("sphere_pink")
+
+[node name="Flower16Stem" type="MeshInstance3D" parent="Park"]
+position = Vector3(-1.93287, 0.11000, 6.83190)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.03600, 0.22000, 0.03600)
+mesh = SubResource("cylinder_leaf1")
+
+[node name="Flower16Bloom" type="MeshInstance3D" parent="Park"]
+position = Vector3(-1.93287, 0.26000, 6.83190)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.15000, 0.10500, 0.15000)
+mesh = SubResource("sphere_cream")
+
+[node name="Flower17Stem" type="MeshInstance3D" parent="Park"]
+position = Vector3(1.97104, 0.11000, -8.54030)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.03600, 0.22000, 0.03600)
+mesh = SubResource("cylinder_leaf1")
+
+[node name="Flower17Bloom" type="MeshInstance3D" parent="Park"]
+position = Vector3(1.97104, 0.26000, -8.54030)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.15000, 0.10500, 0.15000)
+mesh = SubResource("sphere_yellow")
+
+[node name="Flower18Stem" type="MeshInstance3D" parent="Park"]
+position = Vector3(-1.76977, 0.11000, -2.07025)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.03600, 0.22000, 0.03600)
+mesh = SubResource("cylinder_leaf1")
+
+[node name="Flower18Bloom" type="MeshInstance3D" parent="Park"]
+position = Vector3(-1.76977, 0.26000, -2.07025)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.15000, 0.10500, 0.15000)
+mesh = SubResource("sphere_pink")
+
+[node name="Flower19Stem" type="MeshInstance3D" parent="Park"]
+position = Vector3(1.80569, 0.11000, -3.20539)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.03600, 0.22000, 0.03600)
+mesh = SubResource("cylinder_leaf1")
+
+[node name="Flower19Bloom" type="MeshInstance3D" parent="Park"]
+position = Vector3(1.80569, 0.26000, -3.20539)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.15000, 0.10500, 0.15000)
+mesh = SubResource("sphere_cream")
+
+[node name="Flower20Stem" type="MeshInstance3D" parent="Park"]
+position = Vector3(-1.98047, 0.11000, 0.65162)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.03600, 0.22000, 0.03600)
+mesh = SubResource("cylinder_leaf1")
+
+[node name="Flower20Bloom" type="MeshInstance3D" parent="Park"]
+position = Vector3(-1.98047, 0.26000, 0.65162)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.15000, 0.10500, 0.15000)
+mesh = SubResource("sphere_yellow")
+
+[node name="Flower21Stem" type="MeshInstance3D" parent="Park"]
+position = Vector3(1.93373, 0.11000, 9.91551)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.03600, 0.22000, 0.03600)
+mesh = SubResource("cylinder_leaf1")
+
+[node name="Flower21Bloom" type="MeshInstance3D" parent="Park"]
+position = Vector3(1.93373, 0.26000, 9.91551)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.15000, 0.10500, 0.15000)
+mesh = SubResource("sphere_pink")
+
+[node name="Flower22Stem" type="MeshInstance3D" parent="Park"]
+position = Vector3(-1.87251, 0.11000, 1.67536)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.03600, 0.22000, 0.03600)
+mesh = SubResource("cylinder_leaf1")
+
+[node name="Flower22Bloom" type="MeshInstance3D" parent="Park"]
+position = Vector3(-1.87251, 0.26000, 1.67536)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.15000, 0.10500, 0.15000)
+mesh = SubResource("sphere_cream")
+
+[node name="Flower23Stem" type="MeshInstance3D" parent="Park"]
+position = Vector3(2.04637, 0.11000, 1.31269)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.03600, 0.22000, 0.03600)
+mesh = SubResource("cylinder_leaf1")
+
+[node name="Flower23Bloom" type="MeshInstance3D" parent="Park"]
+position = Vector3(2.04637, 0.26000, 1.31269)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.15000, 0.10500, 0.15000)
+mesh = SubResource("sphere_yellow")
+
+[node name="Flower24Stem" type="MeshInstance3D" parent="Park"]
+position = Vector3(-1.98677, 0.11000, 5.34841)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.03600, 0.22000, 0.03600)
+mesh = SubResource("cylinder_leaf1")
+
+[node name="Flower24Bloom" type="MeshInstance3D" parent="Park"]
+position = Vector3(-1.98677, 0.26000, 5.34841)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.15000, 0.10500, 0.15000)
+mesh = SubResource("sphere_pink")
+
+[node name="Flower25Stem" type="MeshInstance3D" parent="Park"]
+position = Vector3(1.86181, 0.11000, -4.43264)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.03600, 0.22000, 0.03600)
+mesh = SubResource("cylinder_leaf1")
+
+[node name="Flower25Bloom" type="MeshInstance3D" parent="Park"]
+position = Vector3(1.86181, 0.26000, -4.43264)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.15000, 0.10500, 0.15000)
+mesh = SubResource("sphere_cream")
+
+[node name="Flower26Stem" type="MeshInstance3D" parent="Park"]
+position = Vector3(-1.90724, 0.11000, -4.15093)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.03600, 0.22000, 0.03600)
+mesh = SubResource("cylinder_leaf1")
+
+[node name="Flower26Bloom" type="MeshInstance3D" parent="Park"]
+position = Vector3(-1.90724, 0.26000, -4.15093)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.15000, 0.10500, 0.15000)
+mesh = SubResource("sphere_yellow")
+
+[node name="Flower27Stem" type="MeshInstance3D" parent="Park"]
+position = Vector3(1.84754, 0.11000, -9.80615)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.03600, 0.22000, 0.03600)
+mesh = SubResource("cylinder_leaf1")
+
+[node name="Flower27Bloom" type="MeshInstance3D" parent="Park"]
+position = Vector3(1.84754, 0.26000, -9.80615)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.15000, 0.10500, 0.15000)
+mesh = SubResource("sphere_pink")
+
+[node name="Flower28Stem" type="MeshInstance3D" parent="Park"]
+position = Vector3(-2.04062, 0.11000, 9.06520)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.03600, 0.22000, 0.03600)
+mesh = SubResource("cylinder_leaf1")
+
+[node name="Flower28Bloom" type="MeshInstance3D" parent="Park"]
+position = Vector3(-2.04062, 0.26000, 9.06520)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.15000, 0.10500, 0.15000)
+mesh = SubResource("sphere_cream")
+
+[node name="Flower29Stem" type="MeshInstance3D" parent="Park"]
+position = Vector3(1.74368, 0.11000, -5.86890)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.03600, 0.22000, 0.03600)
+mesh = SubResource("cylinder_leaf1")
+
+[node name="Flower29Bloom" type="MeshInstance3D" parent="Park"]
+position = Vector3(1.74368, 0.26000, -5.86890)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.15000, 0.10500, 0.15000)
+mesh = SubResource("sphere_yellow")
+
+[node name="Flower30Stem" type="MeshInstance3D" parent="Park"]
+position = Vector3(-1.81219, 0.11000, -3.57748)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.03600, 0.22000, 0.03600)
+mesh = SubResource("cylinder_leaf1")
+
+[node name="Flower30Bloom" type="MeshInstance3D" parent="Park"]
+position = Vector3(-1.81219, 0.26000, -3.57748)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.15000, 0.10500, 0.15000)
+mesh = SubResource("sphere_pink")
+
+[node name="Flower31Stem" type="MeshInstance3D" parent="Park"]
+position = Vector3(1.81736, 0.11000, -2.99014)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.03600, 0.22000, 0.03600)
+mesh = SubResource("cylinder_leaf1")
+
+[node name="Flower31Bloom" type="MeshInstance3D" parent="Park"]
+position = Vector3(1.81736, 0.26000, -2.99014)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.15000, 0.10500, 0.15000)
+mesh = SubResource("sphere_cream")
+
+[node name="Flower32Stem" type="MeshInstance3D" parent="Park"]
+position = Vector3(-1.91646, 0.11000, -6.70844)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.03600, 0.22000, 0.03600)
+mesh = SubResource("cylinder_leaf1")
+
+[node name="Flower32Bloom" type="MeshInstance3D" parent="Park"]
+position = Vector3(-1.91646, 0.26000, -6.70844)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.15000, 0.10500, 0.15000)
+mesh = SubResource("sphere_yellow")
+
+[node name="Flower33Stem" type="MeshInstance3D" parent="Park"]
+position = Vector3(1.75977, 0.11000, 4.28098)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.03600, 0.22000, 0.03600)
+mesh = SubResource("cylinder_leaf1")
+
+[node name="Flower33Bloom" type="MeshInstance3D" parent="Park"]
+position = Vector3(1.75977, 0.26000, 4.28098)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.15000, 0.10500, 0.15000)
+mesh = SubResource("sphere_pink")
+
+[node name="Flower34Stem" type="MeshInstance3D" parent="Park"]
+position = Vector3(-1.78141, 0.11000, 5.84198)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.03600, 0.22000, 0.03600)
+mesh = SubResource("cylinder_leaf1")
+
+[node name="Flower34Bloom" type="MeshInstance3D" parent="Park"]
+position = Vector3(-1.78141, 0.26000, 5.84198)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.15000, 0.10500, 0.15000)
+mesh = SubResource("sphere_cream")
+
+[node name="Flower35Stem" type="MeshInstance3D" parent="Park"]
+position = Vector3(1.77724, 0.11000, 9.68531)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.03600, 0.22000, 0.03600)
+mesh = SubResource("cylinder_leaf1")
+
+[node name="Flower35Bloom" type="MeshInstance3D" parent="Park"]
+position = Vector3(1.77724, 0.26000, 9.68531)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.15000, 0.10500, 0.15000)
+mesh = SubResource("sphere_yellow")
+
+[node name="Hill0" type="MeshInstance3D" parent="Park"]
+position = Vector3(-15.00000, -0.70000, -18.55771)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(8.00000, 4.10000, 6.00000)
+mesh = SubResource("sphere_hill")
+
+[node name="Hill1" type="MeshInstance3D" parent="Park"]
+position = Vector3(-11.00000, -0.70000, -17.12999)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(8.00000, 4.10000, 6.00000)
+mesh = SubResource("sphere_hill")
+
+[node name="Hill2" type="MeshInstance3D" parent="Park"]
+position = Vector3(-7.00000, -0.70000, -15.56646)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(8.00000, 4.10000, 6.00000)
+mesh = SubResource("sphere_hill")
+
+[node name="Hill3" type="MeshInstance3D" parent="Park"]
+position = Vector3(-3.00000, -0.70000, -15.71627)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(8.00000, 4.10000, 6.00000)
+mesh = SubResource("sphere_hill")
+
+[node name="Hill4" type="MeshInstance3D" parent="Park"]
+position = Vector3(1.00000, -0.70000, -15.86122)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(8.00000, 4.10000, 6.00000)
+mesh = SubResource("sphere_hill")
+
+[node name="Hill5" type="MeshInstance3D" parent="Park"]
+position = Vector3(5.00000, -0.70000, -16.17993)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(8.00000, 4.10000, 6.00000)
+mesh = SubResource("sphere_hill")
+
+[node name="Hill6" type="MeshInstance3D" parent="Park"]
+position = Vector3(9.00000, -0.70000, -15.28496)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(8.00000, 4.10000, 6.00000)
+mesh = SubResource("sphere_hill")
+
+[node name="Hill7" type="MeshInstance3D" parent="Park"]
+position = Vector3(13.00000, -0.70000, -18.25378)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(8.00000, 4.10000, 6.00000)
+mesh = SubResource("sphere_hill")

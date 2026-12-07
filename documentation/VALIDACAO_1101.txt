@@ -1,0 +1,16 @@
+544/553 arquivos anteriores idênticos; 9 modificados; nenhum excluído.
+Verificações de atalhos, botões, exportação, caminhos, retry, métricas e formato CSV: OK (estáticas).
+376 referências res:// verificadas.
+Godot indisponível; validação de execução pendente.
+docs/tools/validate_house_exit_077.py: FAIL
+Traceback (most recent call last):
+  File "/mnt/data/work1101/Dawn_Yokai_Mysteries/docs/tools/validate_house_exit_077.py", line 41, in <module>
+    assert math.dist(wait,(-2.45-.79,5))>1.20
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+
+docs/tools/validate_departure_075.py: PASS
+docs/tools/validate_revision_074.py: PASS
+docs/tools/validate_breakfast_072.py: PASS
+documentation/tools/validate_gait_053.py: PASS
+documentation/tools/validate_skirt_054.py: PASS

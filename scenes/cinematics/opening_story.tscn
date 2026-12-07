@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/cinematics/summer_preview.tscn" id="1"]
+
+[node name="OpeningStory" instance=ExtResource("1")]
+story_mode = true

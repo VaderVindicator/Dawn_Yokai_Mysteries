@@ -1,0 +1,13 @@
+Dawn: Yokai Mysteries — revisão 0.6.5 / Etapa 7
+Base: 0.6.4.
+Mesa: centro (-0,50; 1,95) -> (0,70; 1,95). Todas as cadeiras, alimentos e marcador Table movidos 1,20 unidade em X, sem alterações de escala ou altura.
+Folga geométrica em X entre sofá e cadeira oeste: 1,27 unidade; entre cadeira leste e tampo: 0,43 unidade (não transitável); entre cadeira frontal e parede: 1,63 unidade. Diâmetro de proteção de Dawn: 1,20 unidade.
+hallway clear markers: 5
+living_kitchen clear markers: 10
+Upper routes connected; stair width and inclination checked.
+Lower routes connected: 10 markers; 6102 grid cells
+Resource references: 179 ; scenes: 18 ; all JSON parsed.
+Static checks passed; engine execution, stairs contacts, camera, rendering and FPS remain untested.
+
+Verificação: 52 nós deslocados; demais propriedades da cena preservadas.
+Não executado na Godot. Erros do depurador relatados sem mensagem específica: diagnóstico pendente.

@@ -1,0 +1,108 @@
+[gd_scene load_steps=12 format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/environments/bedroom/meshes_031/bevel_17.obj" id="E26"]
+
+[sub_resource type="StandardMaterial3D" id="R002"]
+albedo_color = Color(0.776471, 0.545098, 0.356863, 1)
+roughness = 0.87
+
+[sub_resource type="StandardMaterial3D" id="R004"]
+albedo_color = Color(0.596078, 0.364706, 0.231373, 1)
+roughness = 0.87
+
+[sub_resource type="StandardMaterial3D" id="R017"]
+albedo_color = Color(0.74902, 0.76471, 0.78824, 1)
+roughness = 0.47
+metallic = 0.25
+
+[sub_resource type="StandardMaterial3D" id="R018"]
+albedo_color = Color(0.90196, 0.74902, 0.42353, 1)
+roughness = 0.47
+metallic = 0.25
+
+[sub_resource type="BoxMesh" id="R212"]
+size = Vector3(0.09, 2.34, 0.32)
+
+[sub_resource type="BoxMesh" id="R213"]
+size = Vector3(1.76, 0.12, 0.32)
+
+[sub_resource type="BoxMesh" id="R214"]
+size = Vector3(1.24, 0.78, 0.035)
+
+[sub_resource type="BoxMesh" id="R215"]
+size = Vector3(1.24, 0.81, 0.035)
+
+[sub_resource type="BoxMesh" id="R216"]
+size = Vector3(0.09, 0.16, 0.04)
+
+[sub_resource type="CylinderMesh" id="R217"]
+top_radius = 0.042
+bottom_radius = 0.042
+height = 0.1
+radial_segments = 16
+rings = 1
+
+[node name="BedroomDoorVisual" type="Node3D"]
+
+[node name="DoorLeaf" type="MeshInstance3D" parent="."]
+position = Vector3(0, 1.12, 0)
+scale = Vector3(1.52, 1, 1)
+mesh = ExtResource("E26")
+material_override = SubResource("R002")
+
+[node name="Jamb-0_55" type="MeshInstance3D" parent="."]
+position = Vector3(-0.845, 1.17, 0)
+mesh = SubResource("R212")
+material_override = SubResource("R004")
+
+[node name="Jamb0_55" type="MeshInstance3D" parent="."]
+position = Vector3(0.845, 1.17, 0)
+mesh = SubResource("R212")
+material_override = SubResource("R004")
+
+[node name="Header" type="MeshInstance3D" parent="."]
+position = Vector3(0, 2.32, 0)
+mesh = SubResource("R213")
+material_override = SubResource("R004")
+
+[node name="InsetTop" type="MeshInstance3D" parent="."]
+position = Vector3(0, 1.63, 0.077)
+mesh = SubResource("R214")
+material_override = SubResource("R004")
+
+[node name="InsetTopBack" type="MeshInstance3D" parent="."]
+position = Vector3(0, 1.63, -0.077)
+mesh = SubResource("R214")
+material_override = SubResource("R004")
+
+[node name="InsetBottom" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.6, 0.077)
+mesh = SubResource("R215")
+material_override = SubResource("R004")
+
+[node name="InsetBottomBack" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.6, -0.077)
+mesh = SubResource("R215")
+material_override = SubResource("R004")
+
+[node name="HandlePlate" type="MeshInstance3D" parent="."]
+position = Vector3(0.61, 1.05, 0.1)
+mesh = SubResource("R216")
+material_override = SubResource("R017")
+
+[node name="HandlePlateBack" type="MeshInstance3D" parent="."]
+position = Vector3(0.61, 1.05, -0.1)
+mesh = SubResource("R216")
+material_override = SubResource("R017")
+
+[node name="Knob" type="MeshInstance3D" parent="."]
+position = Vector3(0.61, 1.05, 0.16)
+mesh = SubResource("R217")
+material_override = SubResource("R018")
+rotation_degrees = Vector3(90, 0, 0)
+
+[node name="KnobBack" type="MeshInstance3D" parent="."]
+position = Vector3(0.61, 1.05, -0.16)
+mesh = SubResource("R217")
+material_override = SubResource("R018")
+rotation_degrees = Vector3(90, 0, 0)

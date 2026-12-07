@@ -1,0 +1,54 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://scripts/player/family_model_preview.gd" id="Script"]
+[ext_resource type="PackedScene" path="res://scenes/characters/makoto_model.tscn" id="Makoto"]
+[ext_resource type="PackedScene" path="res://scenes/characters/steve_model.tscn" id="Steve"]
+
+[sub_resource type="Environment" id="Environment"]
+background_mode = 1
+background_color = Color(0.32, 0.29, 0.31, 1)
+ambient_light_source = 2
+ambient_light_color = Color(1, 0.95, 0.91, 1)
+ambient_light_energy = 0.8
+
+[sub_resource type="StandardMaterial3D" id="FloorMat"]
+albedo_color = Color(0.52, 0.46, 0.43, 1)
+roughness = 0.9
+
+[sub_resource type="BoxMesh" id="Floor"]
+material = SubResource("FloorMat")
+size = Vector3(9, 0.04, 9)
+
+[node name="FamilyModelPreview" type="Node3D"]
+script = ExtResource("Script")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment")
+
+[node name="Makoto" parent="." instance=ExtResource("Makoto")]
+
+[node name="Steve" parent="." instance=ExtResource("Steve")]
+visible = false
+
+[node name="Camera3D" type="Camera3D" parent="."]
+position = Vector3(0, 1.13, 4)
+projection = 1
+size = 2.6
+current = true
+
+[node name="Floor" type="MeshInstance3D" parent="."]
+position = Vector3(0, -0.02, 0)
+mesh = SubResource("Floor")
+
+[node name="KeyLight" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-40, -35, 0)
+light_color = Color(1, 0.94, 0.86, 1)
+light_energy = 1.2
+shadow_enabled = true
+
+[node name="FillLight" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-25, 145, 0)
+light_color = Color(0.83, 0.88, 1, 1)
+light_energy = 0.65
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]

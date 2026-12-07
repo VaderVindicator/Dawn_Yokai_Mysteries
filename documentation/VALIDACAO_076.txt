@@ -1,0 +1,27 @@
+Dawn: Yokai Mysteries — 0.7.6 / Etapa 8.7
+Base: 0.7.5 aprovada (23/23 testes; 144 FPS informados pelo jogador).
+
+Escopo:
+- Saída condicionada a dressed, backpack_collected e breakfast_completed. Celular e chaves opcionais. A porta física permanece fechada para a movimentação manual; a interação apresenta pendências ou “Sair para a escola”.
+- HUD e diário incluem Sair de casa. A conclusão é registrada somente após a travessia; não há salvamento persistente.
+- Reutilização da mesma instância controlável de Dawn, caminhada e busca de percurso aprovadas, pivô e patamar temporário da saída de Steve. Bloqueio de controles durante a coreografia. A colisão de Dawn é suspensa somente na travessia dirigida; em caso de erro retornam colisões, câmera, posição, controles e flag de conclusão.
+- Tela de conclusão “A caminho da escola”, com resumo dos objetivos e itens opcionais, retorno ao menu e nova partida. Não significa fim do capítulo 01, chegada à escola ou exterior jogável. A abertura e gesto da maçaneta reutilizam as animações existentes; a porta é fechada durante o fade.
+- Diálogos originais, modelos, roupas, rigging, cenas anteriores da residência, café, saída de Steve e laboratórios preservados.
+
+Verificações executadas:
+- docs/tools/validate_house_exit_076.py: 32 combinações teóricas dos cinco flags (4 permitem sair); 203 posições de aproximação da porta na malha de 0,1 conectadas; 134 amostras da travessia com folga mínima 0,650 para raio de referência 0,60; 10 marcadores conectados; 216 referências únicas; 23 tabelas de recursos de cenas. Ordem do fluxo, referências, integridade de dados e preservação binária de recursos fundamentais conferidas.
+- docs/tools/validate_departure_075.py: 554 amostras de percurso, 202 da cadeira, 10 marcadores.
+- docs/tools/validate_revision_074.py: 222 aproximações da mesa, 3003 amostras de poses.
+- docs/tools/validate_breakfast_072.py: 5005 amostras analíticas.
+
+Limitações: verificações estáticas, analíticas e geométricas, não testes de execução. Godot não instalada neste ambiente. Não há confirmação de compilação, renderização, contato visual das mãos, colisões em tempo real ou FPS. As folgas simplificadas não garantem ausência de interseções de malhas. A tela final e o patamar são decisões provisórias de integração, pois o roteiro no projeto não define um próximo mapa. Não foram adicionadas falas ao diálogo original do café. A mensagem de objetivos pendentes é um novo texto funcional.
+
+Teste local:
+1. Extraia em nova pasta, importe project.godot e execute F5; confira 0.7.6.
+2. No quarto, confira bloqueio sem uniforme e mochila. Vista uniforme e pegue mochila, deixe celular e chaves sem coletar. Desça e tente sair antes do café: deve aparecer mensagem de pendência, sem abrir a porta.
+3. Complete o café, confirme saída de Steve, últimas falas, controle recuperado. Confira diário e prompt de saída. Suba/desça se desejar; objetivo permanece concluído, Steve ausente.
+4. Pressione E na porta. Observe caminhada, gesto, abertura, travessia e fade. Tente E repetido ou movimento: sequência não deve duplicar nem liberar controle externo.
+5. Confira tela de conclusão: quatro objetivos marcados, celular e chaves não coletados. Volte ao menu e inicie nova partida. Repita com itens opcionais coletados (e outro uniforme), confira resumo e botão de nova partida.
+6. Confira F2/F3/F4, depurador e FPS. Não considere os testes locais aprovados sem executá-los.
+
+Comparação binária: 282 de 295 arquivos intactos; 13 modificados; 4 novos; nenhum removido.

@@ -1,0 +1,54 @@
+{
+  "wakeup": [
+    {
+      "speaker": "Makoto",
+      "text": "Dawn, Dawn, DAWN YOKISHARA! Levanta logo, senão você vai se atrasar para a escola!"
+    },
+    {
+      "speaker": "Dawn",
+      "text": "Já vou!"
+    }
+  ],
+  "breakfast": [
+    {
+      "speaker": "Dawn",
+      "text": "Bom dia!"
+    },
+    {
+      "speaker": "Steve",
+      "text": "Bom dia, minha filha! Pronta para o último dia de aula antes das férias de verão?"
+    },
+    {
+      "speaker": "Dawn",
+      "text": "Sim, pai! Estou ansiosa para terminar as últimas tarefas da escola e aproveitar as férias de verão ao máximo."
+    },
+    {
+      "speaker": "Makoto",
+      "text": "Não se esqueça, mocinha: nestas férias, você vai me ajudar na loja. Não vá achando que vai ficar só se divertindo e jogando videogame até tarde!"
+    },
+    {
+      "speaker": "Dawn",
+      "text": "Eu lembro, mãe."
+    },
+    {
+      "speaker": "Steve",
+      "text": "Bom, eu vou indo trabalhar, porque estão me esperando na delegacia para investigar alguns casos estranhos que estão acontecendo no distrito central. Tchau, minha querida! E tchau, minha filha. Boa aula!"
+    },
+    {
+      "speaker": "Makoto",
+      "text": "Tchau, querido."
+    },
+    {
+      "speaker": "Dawn",
+      "text": "Tchau, pai!"
+    },
+    {
+      "speaker": "Makoto",
+      "text": "Termine de tomar café e de se arrumar, Dawn, senão você vai se atrasar para a aula."
+    },
+    {
+      "speaker": "Dawn",
+      "text": "Já estou terminando!"
+    }
+  ]
+}

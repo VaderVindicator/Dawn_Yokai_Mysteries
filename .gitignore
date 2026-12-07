@@ -1,0 +1,30 @@
+
+# Dawn: Yokai Mysteries
+# Godot Engine 4
+
+# Cache e arquivos gerados pelo editor
+.godot/
+.import/
+
+# Exportacoes e distribuicoes
+export/
+build/
+distribution/
+
+# Credenciais e configuracoes sensiveis
+export_credentials.cfg
+.env
+.env.*
+!.env.example
+
+# Arquivos temporarios
+*.tmp
+*.log
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Preservar os arquivos .uid gerados pelo Godot
+

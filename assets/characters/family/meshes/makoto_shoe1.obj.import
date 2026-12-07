@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://hskkvwy7ygcb"
+path="res://.godot/imported/makoto_shoe1.obj-206a90c904da3230014dc8dfa93629da.mesh"
+
+[deps]
+
+files=["res://.godot/imported/makoto_shoe1.obj-206a90c904da3230014dc8dfa93629da.mesh"]
+
+source_file="res://assets/characters/family/meshes/makoto_shoe1.obj"
+dest_files=["res://.godot/imported/makoto_shoe1.obj-206a90c904da3230014dc8dfa93629da.mesh", "res://.godot/imported/makoto_shoe1.obj-206a90c904da3230014dc8dfa93629da.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

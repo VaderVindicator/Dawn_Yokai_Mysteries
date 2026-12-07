@@ -1,0 +1,20 @@
+555/565 arquivos-base idênticos, 10 modificados; nenhum excluído.
+409 recursos/scripts de jogo protegidos idênticos.
+Identidade do projeto, schema e configurações preservados.
+Dois presets Windows x64, JSON bruto, PCK separado, ícone e versão conferidos.
+378 referências internas; 29 tabelas de recursos de cena verificadas.
+356 dependências fortes conferidas contra os filtros públicos; dados JSON e recursos compartilhados incluídos.
+ICO: 7 resoluções, de 16 a 256 px, cabeçalhos válidos.
+docs/tools/validate_house_exit_077.py FAIL
+Traceback (most recent call last):
+  File "/tmp/dawn113/Dawn_Yokai_Mysteries/docs/tools/validate_house_exit_077.py", line 41, in <module>
+    assert math.dist(wait,(-2.45-.79,5))>1.20
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+
+docs/tools/validate_departure_075.py PASS
+docs/tools/validate_revision_074.py PASS
+docs/tools/validate_breakfast_072.py PASS
+documentation/tools/validate_gait_053.py PASS
+documentation/tools/validate_skirt_054.py PASS
+Auditoria estática. Godot/PowerShell indisponíveis; exportação, compilação e execução não verificadas.

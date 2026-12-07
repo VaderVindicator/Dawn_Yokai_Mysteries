@@ -1,0 +1,6 @@
+hallway clear markers: 5
+living_kitchen clear markers: 10
+Upper routes connected; stair width and inclination checked.
+Lower routes connected: 10 markers; 6065 grid cells
+Resource references: 179 ; scenes: 18 ; all JSON parsed.
+Static checks passed; engine execution, stairs contacts, camera, rendering and FPS remain untested.

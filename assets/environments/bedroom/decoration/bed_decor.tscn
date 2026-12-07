@@ -1,0 +1,28 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/environments/bedroom/meshes_031/bevel_19.obj" id="E30"]
+
+[sub_resource type="StandardMaterial3D" id="N235"]
+albedo_color = Color(0.952941, 0.894118, 0.835294, 1)
+roughness = 0.84
+
+[sub_resource type="StandardMaterial3D" id="N240"]
+albedo_color = Color(0.788235, 0.52549, 0.607843, 1)
+roughness = 0.84
+
+[sub_resource type="BoxMesh" id="N251"]
+size = Vector3(0.194, 0.034, 0.296)
+
+[node name="Decor" type="Node3D"]
+
+[node name="Book" type="MeshInstance3D" parent="."]
+position = Vector3(0.14, 0.82, 0.52)
+mesh = ExtResource("E30")
+material_override = SubResource("N240")
+cast_shadow = 0
+
+[node name="Pages" type="MeshInstance3D" parent="."]
+position = Vector3(0.14, 0.82, 0.52)
+mesh = SubResource("N251")
+material_override = SubResource("N235")
+cast_shadow = 0

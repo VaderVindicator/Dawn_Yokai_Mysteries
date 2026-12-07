@@ -1,0 +1,8 @@
+Versão 0.4.2 — validação estática
+Quarto - Dawn: 1001 amostras no eixo do vão; distância planar mínima 0.650, envelope 0.600.
+Quarto - Makoto: 1001 amostras no eixo do vão; distância planar mínima 0.650, envelope 0.636.
+Corredor - Dawn: 1001 amostras no eixo do vão; distância planar mínima 0.750, envelope 0.600.
+Espera no corredor: distância ao eixo da porta superior ao raio de giro mais 0,60.
+93 referências res:// verificadas; 15 cenas com referências e hierarquia estáticas conferidas; JSON válidos.
+Dados narrativos, controlador, modelo, câmera, HUD de diálogos e GameState idênticos a 0.4.1.
+Amostragem planar conservadora do vão, não simulação física nem prova de ausência de clipping em todas as poses. Godot não executada neste ambiente.

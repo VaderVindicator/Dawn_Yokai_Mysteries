@@ -1,0 +1,29 @@
+{
+  "items": [
+    {
+      "id": "backpack",
+      "name": "Mochila escolar",
+      "required": true,
+      "required_for": [
+        "leave_room",
+        "leave_house"
+      ]
+    },
+    {
+      "id": "phone",
+      "name": "Celular",
+      "required": true,
+      "required_for": [
+        "leave_house"
+      ]
+    },
+    {
+      "id": "keys",
+      "name": "Chaves de casa",
+      "required": true,
+      "required_for": [
+        "leave_house"
+      ]
+    }
+  ]
+}

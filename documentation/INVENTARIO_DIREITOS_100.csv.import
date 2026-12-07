@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://buitusnvd1knw"
+
+[deps]
+
+files=["res://documentation/INVENTARIO_DIREITOS_100.bytes.translation", "res://documentation/INVENTARIO_DIREITOS_100.sha256.translation", "res://documentation/INVENTARIO_DIREITOS_100.procedencia.translation", "res://documentation/INVENTARIO_DIREITOS_100.status.translation"]
+
+source_file="res://documentation/INVENTARIO_DIREITOS_100.csv"
+dest_files=["res://documentation/INVENTARIO_DIREITOS_100.bytes.translation", "res://documentation/INVENTARIO_DIREITOS_100.sha256.translation", "res://documentation/INVENTARIO_DIREITOS_100.procedencia.translation", "res://documentation/INVENTARIO_DIREITOS_100.status.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

@@ -1,0 +1,206 @@
+[gd_scene load_steps=18 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/textures/bedroom/poster_frame_go.png" id="E1"]
+
+[ext_resource type="Texture2D" path="res://assets/textures/bedroom/poster_swim.png" id="E2"]
+
+[sub_resource type="StandardMaterial3D" id="R003"]
+albedo_color = Color(0.439216, 0.294118, 0.223529, 1)
+roughness = 0.87
+
+[sub_resource type="StandardMaterial3D" id="R004"]
+albedo_color = Color(0.596078, 0.364706, 0.231373, 1)
+roughness = 0.87
+
+[sub_resource type="StandardMaterial3D" id="R007"]
+albedo_color = Color(0.972549, 0.905882, 0.843137, 1)
+roughness = 0.87
+
+[sub_resource type="StandardMaterial3D" id="R014"]
+albedo_color = Color(0.27059, 0.27843, 0.32157, 1)
+roughness = 0.87
+
+[sub_resource type="StandardMaterial3D" id="R026"]
+albedo_texture = ExtResource("E1")
+roughness = 0.82
+metallic = 0.0
+
+[sub_resource type="StandardMaterial3D" id="R027"]
+albedo_texture = ExtResource("E2")
+roughness = 0.82
+metallic = 0.0
+
+[sub_resource type="BoxMesh" id="R218"]
+size = Vector3(1.02, 1.27, 0.033)
+
+[sub_resource type="QuadMesh" id="R219"]
+size = Vector2(0.93, 1.18)
+
+[sub_resource type="BoxMesh" id="R220"]
+size = Vector3(0.035, 1.08, 0.86)
+
+[sub_resource type="QuadMesh" id="R221"]
+size = Vector2(0.79, 1)
+
+[sub_resource type="CylinderMesh" id="R222"]
+top_radius = 0.19
+bottom_radius = 0.19
+height = 0.07
+radial_segments = 16
+rings = 1
+
+[sub_resource type="CylinderMesh" id="R223"]
+top_radius = 0.158
+bottom_radius = 0.158
+height = 0.025
+radial_segments = 16
+rings = 1
+
+[sub_resource type="BoxMesh" id="R224"]
+size = Vector3(0.013, 0.028, 0.008)
+
+[sub_resource type="BoxMesh" id="R225"]
+size = Vector3(0.018, 0.09, 0.01)
+
+[sub_resource type="BoxMesh" id="R226"]
+size = Vector3(0.1, 0.015, 0.01)
+
+[node name="WallDecor" type="Node3D"]
+position = Vector3(0, 0, 0)
+
+[node name="FrameGoBacking" type="MeshInstance3D" parent="."]
+position = Vector3(-3.91, 2.3, 1.08)
+mesh = SubResource("R218")
+material_override = SubResource("R003")
+rotation_degrees = Vector3(0, 90, 0)
+scale = Vector3(0.72, 0.72, 1)
+
+[node name="FrameGoPoster" type="MeshInstance3D" parent="."]
+position = Vector3(-3.887, 2.3, 1.08)
+mesh = SubResource("R219")
+material_override = SubResource("R026")
+cast_shadow = 0
+rotation_degrees = Vector3(0, 90, 0)
+scale = Vector3(0.72, 0.72, 1)
+
+[node name="SwimBacking" type="MeshInstance3D" parent="."]
+position = Vector3(-1.03, 2.16, -3.39)
+mesh = SubResource("R220")
+material_override = SubResource("R003")
+rotation_degrees = Vector3(0, 90, 0)
+scale = Vector3(0.82, 0.82, 0.82)
+
+[node name="SwimPoster" type="MeshInstance3D" parent="."]
+position = Vector3(-1.03, 2.16, -3.365)
+mesh = SubResource("R221")
+material_override = SubResource("R027")
+rotation_degrees = Vector3(0, 0, 0)
+cast_shadow = 0
+scale = Vector3(0.82, 0.82, 0.82)
+
+[node name="ClockFrame" type="MeshInstance3D" parent="."]
+position = Vector3(-2.21, 2.66, -3.39)
+mesh = SubResource("R222")
+material_override = SubResource("R004")
+rotation_degrees = Vector3(90, 0, 0)
+
+[node name="ClockFace" type="MeshInstance3D" parent="."]
+position = Vector3(-2.21, 2.66, -3.345)
+mesh = SubResource("R223")
+material_override = SubResource("R007")
+rotation_degrees = Vector3(90, 0, 0)
+
+[node name="ClockTick0" type="MeshInstance3D" parent="."]
+position = Vector3(-2.21, 2.793, -3.325)
+mesh = SubResource("R224")
+material_override = SubResource("R014")
+rotation_degrees = Vector3(0, 0, 0)
+cast_shadow = 0
+
+[node name="ClockTick1" type="MeshInstance3D" parent="."]
+position = Vector3(-2.1435, 2.77518, -3.325)
+mesh = SubResource("R224")
+material_override = SubResource("R014")
+rotation_degrees = Vector3(0, 0, -30)
+cast_shadow = 0
+
+[node name="ClockTick2" type="MeshInstance3D" parent="."]
+position = Vector3(-2.09482, 2.7265, -3.325)
+mesh = SubResource("R224")
+material_override = SubResource("R014")
+rotation_degrees = Vector3(0, 0, -60)
+cast_shadow = 0
+
+[node name="ClockTick3" type="MeshInstance3D" parent="."]
+position = Vector3(-2.077, 2.66, -3.325)
+mesh = SubResource("R224")
+material_override = SubResource("R014")
+rotation_degrees = Vector3(0, 0, -90)
+cast_shadow = 0
+
+[node name="ClockTick4" type="MeshInstance3D" parent="."]
+position = Vector3(-2.09482, 2.5935, -3.325)
+mesh = SubResource("R224")
+material_override = SubResource("R014")
+rotation_degrees = Vector3(0, 0, -120)
+cast_shadow = 0
+
+[node name="ClockTick5" type="MeshInstance3D" parent="."]
+position = Vector3(-2.1435, 2.54482, -3.325)
+mesh = SubResource("R224")
+material_override = SubResource("R014")
+rotation_degrees = Vector3(0, 0, -150)
+cast_shadow = 0
+
+[node name="ClockTick6" type="MeshInstance3D" parent="."]
+position = Vector3(-2.21, 2.527, -3.325)
+mesh = SubResource("R224")
+material_override = SubResource("R014")
+rotation_degrees = Vector3(0, 0, -180)
+cast_shadow = 0
+
+[node name="ClockTick7" type="MeshInstance3D" parent="."]
+position = Vector3(-2.2765, 2.54482, -3.325)
+mesh = SubResource("R224")
+material_override = SubResource("R014")
+rotation_degrees = Vector3(0, 0, -210)
+cast_shadow = 0
+
+[node name="ClockTick8" type="MeshInstance3D" parent="."]
+position = Vector3(-2.32518, 2.5935, -3.325)
+mesh = SubResource("R224")
+material_override = SubResource("R014")
+rotation_degrees = Vector3(0, 0, -240)
+cast_shadow = 0
+
+[node name="ClockTick9" type="MeshInstance3D" parent="."]
+position = Vector3(-2.343, 2.66, -3.325)
+mesh = SubResource("R224")
+material_override = SubResource("R014")
+rotation_degrees = Vector3(0, 0, -270)
+cast_shadow = 0
+
+[node name="ClockTick10" type="MeshInstance3D" parent="."]
+position = Vector3(-2.32518, 2.7265, -3.325)
+mesh = SubResource("R224")
+material_override = SubResource("R014")
+rotation_degrees = Vector3(0, 0, -300)
+cast_shadow = 0
+
+[node name="ClockTick11" type="MeshInstance3D" parent="."]
+position = Vector3(-2.2765, 2.77518, -3.325)
+mesh = SubResource("R224")
+material_override = SubResource("R014")
+rotation_degrees = Vector3(0, 0, -330)
+cast_shadow = 0
+
+[node name="ClockHour" type="MeshInstance3D" parent="."]
+position = Vector3(-2.24, 2.69, -3.321)
+mesh = SubResource("R225")
+material_override = SubResource("R014")
+rotation_degrees = Vector3(0, 0, 45)
+
+[node name="ClockMinute" type="MeshInstance3D" parent="."]
+position = Vector3(-2.16, 2.66, -3.32)
+mesh = SubResource("R226")
+material_override = SubResource("R014")

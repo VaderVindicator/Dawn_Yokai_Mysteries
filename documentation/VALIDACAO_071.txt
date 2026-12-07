@@ -1,0 +1,9 @@
+Dawn: Yokai Mysteries — 0.7.1 / Etapa 8.3
+Base: 0.7.0. Modelos aprovados preservados.
+- Skeleton3D e Skin com 15 ossos por personagem.
+- Ciclos procedurais de repouso, caminhada, corrida e gesto de conversa; IK planar das pernas e tornozelos independentes.
+- F3: inspeção; seletores de animação, velocidade, pausa e quadro.
+- Pose neutra usa os mesmos vértices e transformações em coordenadas do modelo.
+Verificação estática: 262 referências concretas, 43200 soluções individuais dos pés, erro máximo matemático 1.88e-15.
+Arquivos da base preservados: 264/272.
+Limitações: sem execução da Godot neste ambiente. Skinning, visual e FPS dependem de teste no motor. Ciclos em posição fixa; ainda não há deslocamento na história nem animações de sentar/comer. Avental sem simulação física; passada reduzida nesse traje. Cabelo e barba seguem rigidamente o osso da cabeça.

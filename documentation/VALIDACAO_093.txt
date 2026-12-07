@@ -1,0 +1,21 @@
+483/498 arquivos anteriores idênticos; 15 modificados; 4 novos; zero excluídos; 344 recursos protegidos idênticos.
+8 pontos de espera por quadro protegidos; 2 temporizadores pausáveis; 3 cenários residenciais ligados à pausa.
+Área 1280x720: conteúdo teórico 1280.0x720.0 (aspecto preservado).
+Área 1908x968: conteúdo teórico 1720.9x968.0 (aspecto preservado).
+Área 1920x1080: conteúdo teórico 1920.0x1080.0 (aspecto preservado).
+Área 1366x768: conteúdo teórico 1365.3x768.0 (aspecto preservado).
+Área 2560x1440: conteúdo teórico 2560.0x1440.0 (aspecto preservado).
+Área 1024x768: conteúdo teórico 1024.0x576.0 (aspecto preservado).
+36 combinações do modelo lógico de pausa (não execução do motor).
+24 combinações do modelo lógico de rotas (não execução da Godot).
+3961 instantes nos 12 planos de 66 s, sem intervalos na linha do tempo.
+Ganho da história -4.0 a -1.0 dB; pico analítico -15.05 dBFS, sem saturação digital.
+354 referências de arquivos; 29 tabelas de recursos de cenas. 483/498 arquivos anteriores intactos; 15 alterados; 0 excluídos.
+PASS docs/tools/validate_house_exit_077.py
+PASS docs/tools/validate_departure_075.py
+PASS docs/tools/validate_revision_074.py
+PASS docs/tools/validate_breakfast_072.py
+PASS documentation/tools/validate_gait_053.py
+PASS documentation/tools/validate_skirt_054.py
+6/6 regressões offline; a checagem histórica da rota de reinício foi adaptada. Godot não executada; não mede renderização, FPS, uso de memória, sincronismo real nem tempo de carregamento.
+Auditoria 10.3 concluída; não valida input, renderização, FPS ou pausa real na Godot.

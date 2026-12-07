@@ -1,0 +1,18 @@
+531/556 arquivos anteriores idênticos; 25 modificados; 4 acrescentados; 382 protegidos; 0 excluídos.
+21 passos de preparação (4+9+5+3); amostradores da cinemática e duração originais preservados.
+4 rigs: 32 expressões de índices/pesos conferidas; fórmulas de influência e morph preservadas.
+Grade: 11481 células iguais; 5379 bloqueadas; 315,797 → 12,429 comparações de obstáculo (96.06% a menos no modelo Python); busca seguinte reutiliza a grade. Compressão do caminho idêntica.
+376 referências internas; 29 tabelas de recursos; formato dos saves, CSVs e estatísticas preservado.
+docs/tools/validate_house_exit_077.py FAIL
+Traceback (most recent call last):
+  File "/mnt/data/work111/Dawn_Yokai_Mysteries/docs/tools/validate_house_exit_077.py", line 41, in <module>
+    assert math.dist(wait,(-2.45-.79,5))>1.20
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+
+docs/tools/validate_departure_075.py PASS
+docs/tools/validate_revision_074.py PASS
+docs/tools/validate_breakfast_072.py PASS
+documentation/tools/validate_gait_053.py PASS
+documentation/tools/validate_skirt_054.py PASS
+Godot não executada; compilação, aparência, memória e tempos reais exigem validação local.

@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dc1h6k2laxl4x"
+path="res://.godot/imported/makoto_tail.obj-0eda3c11ff2e58b287b53107a7f9c498.mesh"
+
+[deps]
+
+files=["res://.godot/imported/makoto_tail.obj-0eda3c11ff2e58b287b53107a7f9c498.mesh"]
+
+source_file="res://assets/characters/family/meshes/makoto_tail.obj"
+dest_files=["res://.godot/imported/makoto_tail.obj-0eda3c11ff2e58b287b53107a7f9c498.mesh", "res://.godot/imported/makoto_tail.obj-0eda3c11ff2e58b287b53107a7f9c498.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

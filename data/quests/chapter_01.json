@@ -1,0 +1,73 @@
+{
+  "objectives": [
+    {
+      "id": "dress",
+      "text": "Trocar de roupa",
+      "flag": "dressed",
+      "required": true
+    },
+    {
+      "id": "backpack",
+      "text": "Pegar a mochila",
+      "flag": "backpack_collected",
+      "required": true
+    },
+    {
+      "id": "phone",
+      "text": "Pegar o celular",
+      "flag": "phone_collected",
+      "required": true,
+      "required_for": [
+        "leave_house"
+      ]
+    },
+    {
+      "id": "keys",
+      "text": "Pegar as chaves",
+      "flag": "keys_collected",
+      "required": true,
+      "required_for": [
+        "leave_house"
+      ]
+    },
+    {
+      "id": "leave_room",
+      "text": "Sair do quarto",
+      "required": true,
+      "depends_on": [
+        "dress",
+        "backpack"
+      ]
+    },
+    {
+      "id": "stairs",
+      "text": "Descer as escadas",
+      "required": true,
+      "depends_on": [
+        "leave_room"
+      ]
+    },
+    {
+      "id": "breakfast",
+      "text": "Sentar, comer e conversar com os pais",
+      "flag": "breakfast_completed",
+      "required": true,
+      "depends_on": [
+        "stairs"
+      ]
+    },
+    {
+      "id": "leave_house",
+      "text": "Sair de casa",
+      "flag": "leave_house",
+      "required": true,
+      "depends_on": [
+        "dress",
+        "backpack",
+        "breakfast",
+        "phone",
+        "keys"
+      ]
+    }
+  ]
+}

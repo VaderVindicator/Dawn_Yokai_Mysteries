@@ -1,0 +1,5 @@
+60 OBJ; 47340 vértices; 94348 triângulos; pesos analíticos normalizados; altura 2.861 unidades.
+1001 poses analíticas de flexão; tornozelos no mesmo ponto e orientação neutra.
+346 referências internas existentes; hierarquias das novas cenas conferidas.
+387/398 arquivos anteriores intactos; 11 modificados; 0 excluídos.
+6/6 rotinas anteriores de regressão concluídas; Godot não executada.

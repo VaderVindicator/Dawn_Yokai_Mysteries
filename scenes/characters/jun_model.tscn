@@ -1,0 +1,596 @@
+[gd_scene load_steps=76 format=3]
+
+[ext_resource type="Script" path="res://scripts/player/jun_model.gd" id="ModelScript"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/jun/meshes/face.obj" id="jun_face"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/jun/meshes/hair_cap.obj" id="jun_hair_cap"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/jun/meshes/hair_back.obj" id="jun_hair_back"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/jun/meshes/fringe0.obj" id="jun_fringe0"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/jun/meshes/fringe1.obj" id="jun_fringe1"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/jun/meshes/fringe2.obj" id="jun_fringe2"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/jun/meshes/fringe3.obj" id="jun_fringe3"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/jun/meshes/fringe4.obj" id="jun_fringe4"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/jun/meshes/fringe5.obj" id="jun_fringe5"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/jun/meshes/back_lock0.obj" id="jun_back_lock0"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/jun/meshes/back_lock1.obj" id="jun_back_lock1"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/jun/meshes/back_lock2.obj" id="jun_back_lock2"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/jun/meshes/back_lock3.obj" id="jun_back_lock3"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/jun/meshes/back_lock4.obj" id="jun_back_lock4"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/jun/meshes/side_-1_0.obj" id="jun_side_-1_0"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/jun/meshes/side_-1_1.obj" id="jun_side_-1_1"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/jun/meshes/side_-1_2.obj" id="jun_side_-1_2"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/jun/meshes/Leftwhite.obj" id="jun_Leftwhite"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/jun/meshes/Leftiris.obj" id="jun_Leftiris"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/jun/meshes/Leftpupil.obj" id="jun_Leftpupil"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/jun/meshes/Leftspark.obj" id="jun_Leftspark"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/jun/meshes/Leftspark2.obj" id="jun_Leftspark2"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/jun/meshes/Leftlash.obj" id="jun_Leftlash"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/jun/meshes/Leftbrow.obj" id="jun_Leftbrow"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/jun/meshes/side_1_0.obj" id="jun_side_1_0"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/jun/meshes/side_1_1.obj" id="jun_side_1_1"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/jun/meshes/side_1_2.obj" id="jun_side_1_2"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/jun/meshes/Rightwhite.obj" id="jun_Rightwhite"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/jun/meshes/Rightiris.obj" id="jun_Rightiris"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/jun/meshes/Rightpupil.obj" id="jun_Rightpupil"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/jun/meshes/Rightspark.obj" id="jun_Rightspark"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/jun/meshes/Rightspark2.obj" id="jun_Rightspark2"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/jun/meshes/Rightlash.obj" id="jun_Rightlash"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/jun/meshes/Rightbrow.obj" id="jun_Rightbrow"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/jun/meshes/smile.obj" id="jun_smile"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/jun/meshes/forearm_-1.obj" id="jun_forearm_-1"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/jun/meshes/forearm_1.obj" id="jun_forearm_1"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/jun/meshes/shirt.obj" id="jun_shirt"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/jun/meshes/hip.obj" id="jun_hip"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/jun/meshes/overshirt.obj" id="jun_overshirt"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/jun/meshes/collar_-1.obj" id="jun_collar_-1"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/jun/meshes/sleeve_-1.obj" id="jun_sleeve_-1"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/jun/meshes/cuff_-1.obj" id="jun_cuff_-1"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/jun/meshes/leg_-1.obj" id="jun_leg_-1"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/jun/meshes/shoe_-1.obj" id="jun_shoe_-1"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/jun/meshes/sole_-1.obj" id="jun_sole_-1"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/jun/meshes/collar_1.obj" id="jun_collar_1"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/jun/meshes/sleeve_1.obj" id="jun_sleeve_1"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/jun/meshes/cuff_1.obj" id="jun_cuff_1"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/jun/meshes/leg_1.obj" id="jun_leg_1"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/jun/meshes/shoe_1.obj" id="jun_shoe_1"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/jun/meshes/sole_1.obj" id="jun_sole_1"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/jun/meshes/school_shirt.obj" id="jun_school_shirt"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/jun/meshes/belt.obj" id="jun_belt"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/jun/meshes/tie.obj" id="jun_tie"]
+
+[sub_resource type="StandardMaterial3D" id="Mat_skin"]
+albedo_color = Color(0.929412, 0.772549, 0.650980, 1)
+roughness = 0.82
+
+[sub_resource type="StandardMaterial3D" id="Mat_white"]
+albedo_color = Color(0.941176, 0.933333, 0.901961, 1)
+roughness = 0.82
+
+[sub_resource type="StandardMaterial3D" id="Mat_iris"]
+albedo_color = Color(0.337255, 0.235294, 0.180392, 1)
+roughness = 0.82
+
+[sub_resource type="StandardMaterial3D" id="Mat_pupil"]
+albedo_color = Color(0.149020, 0.113725, 0.129412, 1)
+roughness = 0.82
+
+[sub_resource type="StandardMaterial3D" id="Mat_spark"]
+albedo_color = Color(1.000000, 0.972549, 0.921569, 1)
+roughness = 0.82
+
+[sub_resource type="StandardMaterial3D" id="Mat_mouth"]
+albedo_color = Color(0.635294, 0.388235, 0.337255, 1)
+roughness = 0.82
+
+[sub_resource type="StandardMaterial3D" id="Mat_hair"]
+albedo_color = Color(0.149020, 0.145098, 0.176471, 1)
+roughness = 0.82
+
+[sub_resource type="StandardMaterial3D" id="Mat_hairlight"]
+albedo_color = Color(0.188235, 0.184314, 0.223529, 1)
+roughness = 0.82
+
+[sub_resource type="StandardMaterial3D" id="Mat_blue"]
+albedo_color = Color(0.552941, 0.682353, 0.772549, 1)
+roughness = 0.82
+
+[sub_resource type="StandardMaterial3D" id="Mat_bluedark"]
+albedo_color = Color(0.450980, 0.584314, 0.709804, 1)
+roughness = 0.82
+
+[sub_resource type="StandardMaterial3D" id="Mat_gray"]
+albedo_color = Color(0.333333, 0.341176, 0.368627, 1)
+roughness = 0.82
+
+[sub_resource type="StandardMaterial3D" id="Mat_navy"]
+albedo_color = Color(0.188235, 0.243137, 0.349020, 1)
+roughness = 0.82
+
+[sub_resource type="StandardMaterial3D" id="Mat_shoe"]
+albedo_color = Color(0.152941, 0.152941, 0.176471, 1)
+roughness = 0.82
+
+[sub_resource type="StandardMaterial3D" id="Mat_sole"]
+albedo_color = Color(0.898039, 0.878431, 0.847059, 1)
+roughness = 0.82
+
+[sub_resource type="StandardMaterial3D" id="Mat_belt"]
+albedo_color = Color(0.156863, 0.145098, 0.164706, 1)
+roughness = 0.82
+
+[sub_resource type="StandardMaterial3D" id="Mat_metal"]
+albedo_color = Color(0.650980, 0.631373, 0.643137, 1)
+roughness = 0.82
+
+[sub_resource type="StandardMaterial3D" id="Mat_violet"]
+albedo_color = Color(0.658824, 0.301961, 0.960784, 1)
+roughness = 0.82
+emission_enabled = true
+emission = Color(0.62, 0.15, 1, 1)
+emission_energy_multiplier = 1.1
+
+[sub_resource type="SphereMesh" id="Sphere"]
+radius = 0.5
+height = 1.0
+radial_segments = 40
+rings = 24
+
+[sub_resource type="BoxMesh" id="Box"]
+size = Vector3(1, 1, 1)
+
+[node name="Jun" type="Node3D"]
+script = ExtResource("ModelScript")
+
+[node name="Head" type="Node3D" parent="."]
+position = Vector3(0, 1.43, 0)
+scale = Vector3(0.92, 0.88, 0.94)
+
+[node name="Face" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("jun_face")
+material_override = SubResource("Mat_skin")
+
+[node name="HairCap" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("jun_hair_cap")
+material_override = SubResource("Mat_hair")
+
+[node name="BackHair" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("jun_hair_back")
+material_override = SubResource("Mat_hair")
+
+[node name="Fringe0" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("jun_fringe0")
+material_override = SubResource("Mat_hair")
+
+[node name="Fringe1" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("jun_fringe1")
+material_override = SubResource("Mat_hairlight")
+
+[node name="Fringe2" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("jun_fringe2")
+material_override = SubResource("Mat_hair")
+
+[node name="Fringe3" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("jun_fringe3")
+material_override = SubResource("Mat_hair")
+
+[node name="Fringe4" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("jun_fringe4")
+material_override = SubResource("Mat_hairlight")
+
+[node name="Fringe5" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("jun_fringe5")
+material_override = SubResource("Mat_hair")
+
+[node name="BackLock0" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("jun_back_lock0")
+material_override = SubResource("Mat_hair")
+
+[node name="BackLock1" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("jun_back_lock1")
+material_override = SubResource("Mat_hairlight")
+
+[node name="BackLock2" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("jun_back_lock2")
+material_override = SubResource("Mat_hair")
+
+[node name="BackLock3" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("jun_back_lock3")
+material_override = SubResource("Mat_hairlight")
+
+[node name="BackLock4" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("jun_back_lock4")
+material_override = SubResource("Mat_hair")
+
+[node name="LeftHair0" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("jun_side_-1_0")
+material_override = SubResource("Mat_hair")
+
+[node name="LeftHair1" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("jun_side_-1_1")
+material_override = SubResource("Mat_hair")
+
+[node name="LeftHair2" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("jun_side_-1_2")
+material_override = SubResource("Mat_hair")
+
+[node name="Leftwhite" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("jun_Leftwhite")
+material_override = SubResource("Mat_white")
+
+[node name="Leftiris" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("jun_Leftiris")
+material_override = SubResource("Mat_iris")
+
+[node name="Leftpupil" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("jun_Leftpupil")
+material_override = SubResource("Mat_pupil")
+
+[node name="Leftspark" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("jun_Leftspark")
+material_override = SubResource("Mat_spark")
+
+[node name="Leftspark2" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("jun_Leftspark2")
+material_override = SubResource("Mat_spark")
+
+[node name="Leftlash" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("jun_Leftlash")
+material_override = SubResource("Mat_hair")
+
+[node name="Leftbrow" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("jun_Leftbrow")
+material_override = SubResource("Mat_hair")
+
+[node name="LeftEar" type="MeshInstance3D" parent="Head"]
+position = Vector3(-0.305, -0.066, 0.008)
+scale = Vector3(0.13, 0.19, 0.12)
+mesh = SubResource("Sphere")
+material_override = SubResource("Mat_skin")
+
+[node name="RightHair0" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("jun_side_1_0")
+material_override = SubResource("Mat_hair")
+
+[node name="RightHair1" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("jun_side_1_1")
+material_override = SubResource("Mat_hair")
+
+[node name="RightHair2" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("jun_side_1_2")
+material_override = SubResource("Mat_hair")
+
+[node name="Rightwhite" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("jun_Rightwhite")
+material_override = SubResource("Mat_white")
+
+[node name="Rightiris" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("jun_Rightiris")
+material_override = SubResource("Mat_iris")
+
+[node name="Rightpupil" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("jun_Rightpupil")
+material_override = SubResource("Mat_pupil")
+
+[node name="Rightspark" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("jun_Rightspark")
+material_override = SubResource("Mat_spark")
+
+[node name="Rightspark2" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("jun_Rightspark2")
+material_override = SubResource("Mat_spark")
+
+[node name="Rightlash" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("jun_Rightlash")
+material_override = SubResource("Mat_hair")
+
+[node name="Rightbrow" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("jun_Rightbrow")
+material_override = SubResource("Mat_hair")
+
+[node name="RightEar" type="MeshInstance3D" parent="Head"]
+position = Vector3(0.305, -0.066, 0.008)
+scale = Vector3(0.13, 0.19, 0.12)
+mesh = SubResource("Sphere")
+material_override = SubResource("Mat_skin")
+
+[node name="Nose" type="MeshInstance3D" parent="Head"]
+position = Vector3(0, -0.079, 0.325)
+scale = Vector3(0.064, 0.063, 0.059)
+mesh = SubResource("Sphere")
+material_override = SubResource("Mat_skin")
+
+[node name="Smile" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("jun_smile")
+material_override = SubResource("Mat_mouth")
+
+[node name="Neck" type="MeshInstance3D" parent="."]
+position = Vector3(0, 1.2, 0)
+scale = Vector3(0.16, 0.24, 0.17)
+mesh = SubResource("Sphere")
+material_override = SubResource("Mat_skin")
+
+[node name="ForearmL" type="MeshInstance3D" parent="."]
+mesh = ExtResource("jun_forearm_-1")
+material_override = SubResource("Mat_skin")
+
+[node name="HandL" type="MeshInstance3D" parent="."]
+position = Vector3(-0.325, 0.673, 0.015)
+scale = Vector3(0.12, 0.155, 0.11)
+mesh = SubResource("Sphere")
+material_override = SubResource("Mat_skin")
+
+[node name="ForearmR" type="MeshInstance3D" parent="."]
+mesh = ExtResource("jun_forearm_1")
+material_override = SubResource("Mat_skin")
+
+[node name="HandR" type="MeshInstance3D" parent="."]
+position = Vector3(0.325, 0.673, 0.015)
+scale = Vector3(0.12, 0.155, 0.11)
+mesh = SubResource("Sphere")
+material_override = SubResource("Mat_skin")
+
+[node name="Casual" type="Node3D" parent="."]
+
+[node name="Shirt" type="MeshInstance3D" parent="Casual"]
+mesh = ExtResource("jun_shirt")
+material_override = SubResource("Mat_white")
+
+[node name="Hip" type="MeshInstance3D" parent="Casual"]
+mesh = ExtResource("jun_hip")
+material_override = SubResource("Mat_gray")
+
+[node name="Overshirt" type="MeshInstance3D" parent="Casual"]
+mesh = ExtResource("jun_overshirt")
+material_override = SubResource("Mat_blue")
+
+[node name="CollarL" type="MeshInstance3D" parent="Casual"]
+mesh = ExtResource("jun_collar_-1")
+material_override = SubResource("Mat_blue")
+
+[node name="SleeveL" type="MeshInstance3D" parent="Casual"]
+mesh = ExtResource("jun_sleeve_-1")
+material_override = SubResource("Mat_blue")
+
+[node name="CuffL" type="MeshInstance3D" parent="Casual"]
+mesh = ExtResource("jun_cuff_-1")
+material_override = SubResource("Mat_bluedark")
+
+[node name="LegL" type="MeshInstance3D" parent="Casual"]
+mesh = ExtResource("jun_leg_-1")
+material_override = SubResource("Mat_gray")
+
+[node name="ShoeL" type="MeshInstance3D" parent="Casual"]
+mesh = ExtResource("jun_shoe_-1")
+material_override = SubResource("Mat_shoe")
+
+[node name="SoleL" type="MeshInstance3D" parent="Casual"]
+mesh = ExtResource("jun_sole_-1")
+material_override = SubResource("Mat_sole")
+
+[node name="LaceL0" type="MeshInstance3D" parent="Casual"]
+position = Vector3(-0.103, 0.119, 0.07)
+scale = Vector3(0.075, 0.009, 0.014)
+mesh = SubResource("Box")
+material_override = SubResource("Mat_white")
+
+[node name="LaceL1" type="MeshInstance3D" parent="Casual"]
+position = Vector3(-0.103, 0.107, 0.095)
+scale = Vector3(0.075, 0.009, 0.014)
+mesh = SubResource("Box")
+material_override = SubResource("Mat_white")
+
+[node name="LaceL2" type="MeshInstance3D" parent="Casual"]
+position = Vector3(-0.103, 0.095, 0.12)
+scale = Vector3(0.075, 0.009, 0.014)
+mesh = SubResource("Box")
+material_override = SubResource("Mat_white")
+
+[node name="CollarR" type="MeshInstance3D" parent="Casual"]
+mesh = ExtResource("jun_collar_1")
+material_override = SubResource("Mat_blue")
+
+[node name="SleeveR" type="MeshInstance3D" parent="Casual"]
+mesh = ExtResource("jun_sleeve_1")
+material_override = SubResource("Mat_blue")
+
+[node name="CuffR" type="MeshInstance3D" parent="Casual"]
+mesh = ExtResource("jun_cuff_1")
+material_override = SubResource("Mat_bluedark")
+
+[node name="LegR" type="MeshInstance3D" parent="Casual"]
+mesh = ExtResource("jun_leg_1")
+material_override = SubResource("Mat_gray")
+
+[node name="ShoeR" type="MeshInstance3D" parent="Casual"]
+mesh = ExtResource("jun_shoe_1")
+material_override = SubResource("Mat_shoe")
+
+[node name="SoleR" type="MeshInstance3D" parent="Casual"]
+mesh = ExtResource("jun_sole_1")
+material_override = SubResource("Mat_sole")
+
+[node name="LaceR0" type="MeshInstance3D" parent="Casual"]
+position = Vector3(0.103, 0.119, 0.07)
+scale = Vector3(0.075, 0.009, 0.014)
+mesh = SubResource("Box")
+material_override = SubResource("Mat_white")
+
+[node name="LaceR1" type="MeshInstance3D" parent="Casual"]
+position = Vector3(0.103, 0.107, 0.095)
+scale = Vector3(0.075, 0.009, 0.014)
+mesh = SubResource("Box")
+material_override = SubResource("Mat_white")
+
+[node name="LaceR2" type="MeshInstance3D" parent="Casual"]
+position = Vector3(0.103, 0.095, 0.12)
+scale = Vector3(0.075, 0.009, 0.014)
+mesh = SubResource("Box")
+material_override = SubResource("Mat_white")
+
+[node name="Button0" type="MeshInstance3D" parent="Casual"]
+position = Vector3(-0.11, 0.78, 0.163)
+scale = Vector3(0.026, 0.026, 0.015)
+mesh = SubResource("Sphere")
+material_override = SubResource("Mat_white")
+
+[node name="Button1" type="MeshInstance3D" parent="Casual"]
+position = Vector3(-0.11, 0.86, 0.163)
+scale = Vector3(0.026, 0.026, 0.015)
+mesh = SubResource("Sphere")
+material_override = SubResource("Mat_white")
+
+[node name="Button2" type="MeshInstance3D" parent="Casual"]
+position = Vector3(-0.11, 0.94, 0.15)
+scale = Vector3(0.026, 0.026, 0.015)
+mesh = SubResource("Sphere")
+material_override = SubResource("Mat_white")
+
+[node name="Button3" type="MeshInstance3D" parent="Casual"]
+position = Vector3(-0.11, 1.02, 0.15)
+scale = Vector3(0.026, 0.026, 0.015)
+mesh = SubResource("Sphere")
+material_override = SubResource("Mat_white")
+
+[node name="School" type="Node3D" parent="."]
+visible = false
+
+[node name="Shirt" type="MeshInstance3D" parent="School"]
+mesh = ExtResource("jun_school_shirt")
+material_override = SubResource("Mat_white")
+
+[node name="Hip" type="MeshInstance3D" parent="School"]
+mesh = ExtResource("jun_hip")
+material_override = SubResource("Mat_navy")
+
+[node name="Belt" type="MeshInstance3D" parent="School"]
+mesh = ExtResource("jun_belt")
+material_override = SubResource("Mat_belt")
+
+[node name="Buckle" type="MeshInstance3D" parent="School"]
+position = Vector3(0, 0.797, 0.151)
+scale = Vector3(0.067, 0.033, 0.012)
+mesh = SubResource("Box")
+material_override = SubResource("Mat_metal")
+
+[node name="BuckleInset" type="MeshInstance3D" parent="School"]
+position = Vector3(0, 0.797, 0.159)
+scale = Vector3(0.047, 0.02, 0.006)
+mesh = SubResource("Box")
+material_override = SubResource("Mat_belt")
+
+[node name="Tie" type="MeshInstance3D" parent="School"]
+mesh = ExtResource("jun_tie")
+material_override = SubResource("Mat_navy")
+
+[node name="CollarL" type="MeshInstance3D" parent="School"]
+mesh = ExtResource("jun_collar_-1")
+material_override = SubResource("Mat_white")
+
+[node name="SleeveL" type="MeshInstance3D" parent="School"]
+mesh = ExtResource("jun_sleeve_-1")
+material_override = SubResource("Mat_white")
+
+[node name="CuffL" type="MeshInstance3D" parent="School"]
+mesh = ExtResource("jun_cuff_-1")
+material_override = SubResource("Mat_white")
+
+[node name="LegL" type="MeshInstance3D" parent="School"]
+mesh = ExtResource("jun_leg_-1")
+material_override = SubResource("Mat_navy")
+
+[node name="ShoeL" type="MeshInstance3D" parent="School"]
+mesh = ExtResource("jun_shoe_-1")
+material_override = SubResource("Mat_shoe")
+
+[node name="SoleL" type="MeshInstance3D" parent="School"]
+mesh = ExtResource("jun_sole_-1")
+material_override = SubResource("Mat_shoe")
+
+[node name="CollarR" type="MeshInstance3D" parent="School"]
+mesh = ExtResource("jun_collar_1")
+material_override = SubResource("Mat_white")
+
+[node name="SleeveR" type="MeshInstance3D" parent="School"]
+mesh = ExtResource("jun_sleeve_1")
+material_override = SubResource("Mat_white")
+
+[node name="CuffR" type="MeshInstance3D" parent="School"]
+mesh = ExtResource("jun_cuff_1")
+material_override = SubResource("Mat_white")
+
+[node name="LegR" type="MeshInstance3D" parent="School"]
+mesh = ExtResource("jun_leg_1")
+material_override = SubResource("Mat_navy")
+
+[node name="ShoeR" type="MeshInstance3D" parent="School"]
+mesh = ExtResource("jun_shoe_1")
+material_override = SubResource("Mat_shoe")
+
+[node name="SoleR" type="MeshInstance3D" parent="School"]
+mesh = ExtResource("jun_sole_1")
+material_override = SubResource("Mat_shoe")
+
+[node name="NightmareEyes" type="Node3D" parent="Head"]
+visible = false
+
+[node name="LeftVioletIris" type="MeshInstance3D" parent="Head/NightmareEyes"]
+mesh = ExtResource("jun_Leftiris")
+material_override = SubResource("Mat_violet")
+
+[node name="RightVioletIris" type="MeshInstance3D" parent="Head/NightmareEyes"]
+mesh = ExtResource("jun_Rightiris")
+material_override = SubResource("Mat_violet")

@@ -1,0 +1,13 @@
+4004 amostras analíticas de poses; 8008 tornozelos calculados, apoio constante.
+721 instantes da transição; valores finitos, evolução monotônica de brilho/crescimento e busca determinística.
+347 referências internas existentes.
+457/469 arquivos anteriores intactos; 12 modificados; nenhum excluído. Malhas, áudio, cinemática e rig de Jun idênticos.
+PASS docs/tools/validate_house_exit_077.py
+PASS docs/tools/validate_departure_075.py
+PASS docs/tools/validate_revision_074.py
+PASS docs/tools/validate_breakfast_072.py
+PASS documentation/tools/validate_gait_053.py
+PASS documentation/tools/validate_skirt_054.py
+6/6 rotinas anteriores de regressão concluídas; Godot não executada.
+
+Validação offline: não compila GDScript, não renderiza e não mede FPS. Transparência gradual de malhas independentes; não é morph de vértices.

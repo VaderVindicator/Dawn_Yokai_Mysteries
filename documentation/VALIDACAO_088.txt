@@ -1,0 +1,9 @@
+3001 instantes da linha do tempo; 721 estados analíticos da transformação/recuo; 394 amostras conservadoras de enquadramento amplo; WAV 50 s com PCM dos 38 s iniciais idêntico.
+348 referências existentes; 460/473 arquivos anteriores intactos; 13 modificados; 5 novos (antes do relatório); 0 excluídos.
+PASS docs/tools/validate_house_exit_077.py
+PASS docs/tools/validate_departure_075.py
+PASS docs/tools/validate_revision_074.py
+PASS docs/tools/validate_breakfast_072.py
+PASS documentation/tools/validate_gait_053.py
+PASS documentation/tools/validate_skirt_054.py
+6/6 regressões offline. Não testa compilação, oclusão, contato visual, renderização, som percebido nem FPS na Godot.

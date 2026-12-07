@@ -1,0 +1,56 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://scripts/player/creature_model_preview.gd" id="Script"]
+[ext_resource type="PackedScene" path="res://scenes/characters/creature_model.tscn" id="Creature"]
+[ext_resource type="PackedScene" path="res://scenes/characters/jun_model.tscn" id="Jun"]
+
+[sub_resource type="Environment" id="Env"]
+background_mode = 1
+background_color = Color(0.17, 0.14, 0.22, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.86, 0.82, 1, 1)
+ambient_light_energy = 0.85
+glow_enabled = true
+glow_intensity = 0.35
+
+[sub_resource type="StandardMaterial3D" id="FloorMat"]
+albedo_color = Color(0.28, 0.23, 0.32, 1)
+roughness = 0.95
+
+[sub_resource type="BoxMesh" id="Floor"]
+material = SubResource("FloorMat")
+size = Vector3(10, 0.04, 10)
+
+[node name="CreaturePreview" type="Node3D"]
+script = ExtResource("Script")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Env")
+
+[node name="Creature" parent="." instance=ExtResource("Creature")]
+
+[node name="Jun" parent="." instance=ExtResource("Jun")]
+visible = false
+
+[node name="Camera3D" type="Camera3D" parent="."]
+projection = 1
+size = 3.65
+position = Vector3(0, 1.48, 6)
+current = true
+
+[node name="Floor" type="MeshInstance3D" parent="."]
+position = Vector3(0, -0.02, 0)
+mesh = SubResource("Floor")
+
+[node name="KeyLight" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-30, -30, 0)
+light_color = Color(0.95, 0.90, 1, 1)
+light_energy = 1.5
+shadow_enabled = true
+
+[node name="RimLight" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-35, 150, 0)
+light_color = Color(0.7, 0.43, 1, 1)
+light_energy = 1.1
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]

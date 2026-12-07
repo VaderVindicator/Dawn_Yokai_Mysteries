@@ -1,0 +1,26 @@
+AUDITORIA ESTATICA / MODELO INDEPENDENTE (Python) - 0.11.2
+544/560 arquivos originais idênticos; 16 modificados; 4 acrescentados; 392 protegidos; 0 excluídos.
+456,344 comparações de ramificações/pesos (modelo Python, sem divergências); 32 atribuições de índices/pesos preservadas; fórmulas faciais preservadas.
+Grade, obstáculos, seleção e compressão das rotas idênticos; apenas propriedade do cache mudou.
+13 políticas de cache conferidas, sem descartar famílias necessárias à cena atual; lotes de até 16 referências.
+Modelo sessão longa 30 FPS: 12 partes, 108000 intervalos (sem lacunas de exportação).
+Modelo sessão longa 60 FPS: 12 partes, 216000 intervalos (sem lacunas de exportação).
+Modelo sessão longa 144 FPS: 12 partes, 518400 intervalos (sem lacunas de exportação).
+Modelo sessão longa 240 FPS: 12 partes, 864000 intervalos (sem lacunas de exportação).
+Modelo sessão longa 1000 FPS: 30 partes, 3600000 intervalos (sem lacunas de exportação).
+377 referências internas, 29 tabelas de recursos; CSV de quadros compatível, 13 colunas novas no monitor.
+docs/tools/validate_house_exit_077.py FAIL
+Traceback (most recent call last):
+  File "/mnt/data/work112/Dawn_Yokai_Mysteries/docs/tools/validate_house_exit_077.py", line 41, in <module>
+    assert math.dist(wait,(-2.45-.79,5))>1.20
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+
+docs/tools/validate_departure_075.py PASS
+docs/tools/validate_revision_074.py PASS
+docs/tools/validate_breakfast_072.py PASS
+documentation/tools/validate_gait_053.py PASS
+documentation/tools/validate_skirt_054.py PASS
+
+Analisador: sessão anterior real e duas partes sintéticas validadas.
+Godot não instalada; compilação, desempenho e memória não medidos nesta versão.

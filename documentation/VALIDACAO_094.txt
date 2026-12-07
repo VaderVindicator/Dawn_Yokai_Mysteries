@@ -1,0 +1,15 @@
+490/503 arquivos anteriores idênticos; 13 modificados; 353 recursos/sistemas protegidos idênticos; 0 excluídos.
+256 combinações dos oito indicadores, 768 apresentações lógicas em três ambientes; 3 SVG válidos. Modelo analítico, não execução do motor.
+Construção da caixa de diálogo anterior idêntica; pausa, F11 e GameState idênticos.
+24 combinações do modelo lógico de rotas (não execução da Godot).
+3961 instantes nos 12 planos de 66 s, sem intervalos na linha do tempo.
+Ganho da história -4.0 a -1.0 dB; pico analítico -15.05 dBFS, sem saturação digital.
+357 referências de arquivos; 29 tabelas de recursos de cenas. 490/503 arquivos anteriores intactos; 13 alterados; 0 excluídos.
+PASS docs/tools/validate_house_exit_077.py
+PASS docs/tools/validate_departure_075.py
+PASS docs/tools/validate_revision_074.py
+PASS docs/tools/validate_breakfast_072.py
+PASS documentation/tools/validate_gait_053.py
+PASS documentation/tools/validate_skirt_054.py
+6/6 regressões offline; a checagem histórica da rota de reinício foi adaptada. Godot não executada; não mede renderização, FPS, uso de memória, sincronismo real nem tempo de carregamento.
+Auditoria 10.4 concluída. Godot não executada; sem medição de layout, input ou FPS real.

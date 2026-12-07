@@ -1,0 +1,404 @@
+[gd_scene load_steps=70 format=3]
+
+[ext_resource type="Script" path="res://scripts/player/creature_model.gd" id="Rig"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/creature/meshes/torso.obj" id="torso"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/creature/meshes/neck.obj" id="neck"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/creature/meshes/face.obj" id="face"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/creature/meshes/hair_cap.obj" id="hair_cap"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/creature/meshes/fringe_0.obj" id="fringe_0"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/creature/meshes/fringe_1.obj" id="fringe_1"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/creature/meshes/fringe_2.obj" id="fringe_2"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/creature/meshes/fringe_3.obj" id="fringe_3"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/creature/meshes/fringe_4.obj" id="fringe_4"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/creature/meshes/fringe_5.obj" id="fringe_5"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/creature/meshes/back_lock_0.obj" id="back_lock_0"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/creature/meshes/back_lock_1.obj" id="back_lock_1"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/creature/meshes/back_lock_2.obj" id="back_lock_2"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/creature/meshes/back_lock_3.obj" id="back_lock_3"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/creature/meshes/back_lock_4.obj" id="back_lock_4"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/creature/meshes/back_lock_5.obj" id="back_lock_5"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/creature/meshes/back_lock_6.obj" id="back_lock_6"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/creature/meshes/side_L0.obj" id="side_L0"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/creature/meshes/side_L1.obj" id="side_L1"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/creature/meshes/side_L2.obj" id="side_L2"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/creature/meshes/horn_L.obj" id="horn_L"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/creature/meshes/eye_L.obj" id="eye_L"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/creature/meshes/arm_L.obj" id="arm_L"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/creature/meshes/palm_L.obj" id="palm_L"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/creature/meshes/finger_L0.obj" id="finger_L0"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/creature/meshes/finger_L1.obj" id="finger_L1"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/creature/meshes/finger_L2.obj" id="finger_L2"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/creature/meshes/finger_L3.obj" id="finger_L3"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/creature/meshes/thumb_L.obj" id="thumb_L"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/creature/meshes/leg_L.obj" id="leg_L"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/creature/meshes/foot_L.obj" id="foot_L"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/creature/meshes/toe_L0.obj" id="toe_L0"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/creature/meshes/toe_L1.obj" id="toe_L1"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/creature/meshes/toe_L2.obj" id="toe_L2"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/creature/meshes/arm_vein_L.obj" id="arm_vein_L"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/creature/meshes/leg_vein_L.obj" id="leg_vein_L"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/creature/meshes/torso_vein_L.obj" id="torso_vein_L"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/creature/meshes/torso_vein_L_back.obj" id="torso_vein_L_back"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/creature/meshes/side_R0.obj" id="side_R0"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/creature/meshes/side_R1.obj" id="side_R1"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/creature/meshes/side_R2.obj" id="side_R2"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/creature/meshes/horn_R.obj" id="horn_R"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/creature/meshes/eye_R.obj" id="eye_R"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/creature/meshes/arm_R.obj" id="arm_R"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/creature/meshes/palm_R.obj" id="palm_R"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/creature/meshes/finger_R0.obj" id="finger_R0"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/creature/meshes/finger_R1.obj" id="finger_R1"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/creature/meshes/finger_R2.obj" id="finger_R2"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/creature/meshes/finger_R3.obj" id="finger_R3"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/creature/meshes/thumb_R.obj" id="thumb_R"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/creature/meshes/leg_R.obj" id="leg_R"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/creature/meshes/foot_R.obj" id="foot_R"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/creature/meshes/toe_R0.obj" id="toe_R0"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/creature/meshes/toe_R1.obj" id="toe_R1"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/creature/meshes/toe_R2.obj" id="toe_R2"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/creature/meshes/arm_vein_R.obj" id="arm_vein_R"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/creature/meshes/leg_vein_R.obj" id="leg_vein_R"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/creature/meshes/torso_vein_R.obj" id="torso_vein_R"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/creature/meshes/torso_vein_R_back.obj" id="torso_vein_R_back"]
+
+[ext_resource type="ArrayMesh" path="res://assets/characters/creature/meshes/torso_vein_center.obj" id="torso_vein_center"]
+
+[sub_resource type="StandardMaterial3D" id="Shell"]
+albedo_color = Color(0.13, 0.095, 0.19, 1)
+roughness = 0.62
+
+[sub_resource type="StandardMaterial3D" id="Torso"]
+albedo_color = Color(0.19, 0.135, 0.27, 1)
+roughness = 0.62
+
+[sub_resource type="StandardMaterial3D" id="Hair"]
+albedo_color = Color(0.105, 0.068, 0.16, 1)
+roughness = 0.62
+
+[sub_resource type="StandardMaterial3D" id="HairLight"]
+albedo_color = Color(0.2, 0.12, 0.31, 1)
+roughness = 0.62
+
+[sub_resource type="StandardMaterial3D" id="Horn"]
+albedo_color = Color(0.23, 0.105, 0.34, 1)
+roughness = 0.62
+
+[sub_resource type="StandardMaterial3D" id="Claw"]
+albedo_color = Color(0.1, 0.065, 0.15, 1)
+roughness = 0.62
+
+[sub_resource type="StandardMaterial3D" id="Eye"]
+albedo_color = Color(0.9, 0.46, 1, 1)
+roughness = 0.62
+emission_enabled = true
+emission = Color(0.9, 0.46, 1, 1)
+emission_energy_multiplier = 2.8
+
+[sub_resource type="StandardMaterial3D" id="Vein"]
+albedo_color = Color(0.57, 0.14, 0.95, 1)
+roughness = 0.62
+emission_enabled = true
+emission = Color(0.57, 0.14, 0.95, 1)
+emission_energy_multiplier = 1.4
+
+[node name="UnknownCreature" type="Node3D"]
+script = ExtResource("Rig")
+
+[node name="torso" type="MeshInstance3D" parent="." groups=["Torso"]]
+mesh = ExtResource("torso")
+material_override = SubResource("Torso")
+
+[node name="neck" type="MeshInstance3D" parent="." groups=["Neck"]]
+mesh = ExtResource("neck")
+material_override = SubResource("Shell")
+
+[node name="face" type="MeshInstance3D" parent="." groups=["Head"]]
+mesh = ExtResource("face")
+material_override = SubResource("Shell")
+
+[node name="hair_cap" type="MeshInstance3D" parent="." groups=["Head"]]
+mesh = ExtResource("hair_cap")
+material_override = SubResource("Hair")
+
+[node name="fringe_0" type="MeshInstance3D" parent="." groups=["Head"]]
+mesh = ExtResource("fringe_0")
+material_override = SubResource("Hair")
+
+[node name="fringe_1" type="MeshInstance3D" parent="." groups=["Head"]]
+mesh = ExtResource("fringe_1")
+material_override = SubResource("HairLight")
+
+[node name="fringe_2" type="MeshInstance3D" parent="." groups=["Head"]]
+mesh = ExtResource("fringe_2")
+material_override = SubResource("Hair")
+
+[node name="fringe_3" type="MeshInstance3D" parent="." groups=["Head"]]
+mesh = ExtResource("fringe_3")
+material_override = SubResource("Hair")
+
+[node name="fringe_4" type="MeshInstance3D" parent="." groups=["Head"]]
+mesh = ExtResource("fringe_4")
+material_override = SubResource("HairLight")
+
+[node name="fringe_5" type="MeshInstance3D" parent="." groups=["Head"]]
+mesh = ExtResource("fringe_5")
+material_override = SubResource("Hair")
+
+[node name="back_lock_0" type="MeshInstance3D" parent="." groups=["Head"]]
+mesh = ExtResource("back_lock_0")
+material_override = SubResource("HairLight")
+
+[node name="back_lock_1" type="MeshInstance3D" parent="." groups=["Head"]]
+mesh = ExtResource("back_lock_1")
+material_override = SubResource("Hair")
+
+[node name="back_lock_2" type="MeshInstance3D" parent="." groups=["Head"]]
+mesh = ExtResource("back_lock_2")
+material_override = SubResource("Hair")
+
+[node name="back_lock_3" type="MeshInstance3D" parent="." groups=["Head"]]
+mesh = ExtResource("back_lock_3")
+material_override = SubResource("HairLight")
+
+[node name="back_lock_4" type="MeshInstance3D" parent="." groups=["Head"]]
+mesh = ExtResource("back_lock_4")
+material_override = SubResource("Hair")
+
+[node name="back_lock_5" type="MeshInstance3D" parent="." groups=["Head"]]
+mesh = ExtResource("back_lock_5")
+material_override = SubResource("Hair")
+
+[node name="back_lock_6" type="MeshInstance3D" parent="." groups=["Head"]]
+mesh = ExtResource("back_lock_6")
+material_override = SubResource("HairLight")
+
+[node name="side_L0" type="MeshInstance3D" parent="." groups=["Head"]]
+mesh = ExtResource("side_L0")
+material_override = SubResource("Hair")
+
+[node name="side_L1" type="MeshInstance3D" parent="." groups=["Head"]]
+mesh = ExtResource("side_L1")
+material_override = SubResource("Hair")
+
+[node name="side_L2" type="MeshInstance3D" parent="." groups=["Head"]]
+mesh = ExtResource("side_L2")
+material_override = SubResource("Hair")
+
+[node name="horn_L" type="MeshInstance3D" parent="." groups=["Head"]]
+mesh = ExtResource("horn_L")
+material_override = SubResource("Horn")
+
+[node name="eye_L" type="MeshInstance3D" parent="." groups=["Head"]]
+mesh = ExtResource("eye_L")
+material_override = SubResource("Eye")
+
+[node name="arm_L" type="MeshInstance3D" parent="." groups=["ArmL"]]
+mesh = ExtResource("arm_L")
+material_override = SubResource("Shell")
+
+[node name="palm_L" type="MeshInstance3D" parent="." groups=["HandL"]]
+mesh = ExtResource("palm_L")
+material_override = SubResource("Shell")
+
+[node name="finger_L0" type="MeshInstance3D" parent="." groups=["HandL"]]
+mesh = ExtResource("finger_L0")
+material_override = SubResource("Claw")
+
+[node name="finger_L1" type="MeshInstance3D" parent="." groups=["HandL"]]
+mesh = ExtResource("finger_L1")
+material_override = SubResource("Claw")
+
+[node name="finger_L2" type="MeshInstance3D" parent="." groups=["HandL"]]
+mesh = ExtResource("finger_L2")
+material_override = SubResource("Claw")
+
+[node name="finger_L3" type="MeshInstance3D" parent="." groups=["HandL"]]
+mesh = ExtResource("finger_L3")
+material_override = SubResource("Claw")
+
+[node name="thumb_L" type="MeshInstance3D" parent="." groups=["HandL"]]
+mesh = ExtResource("thumb_L")
+material_override = SubResource("Claw")
+
+[node name="leg_L" type="MeshInstance3D" parent="." groups=["LegL"]]
+mesh = ExtResource("leg_L")
+material_override = SubResource("Shell")
+
+[node name="foot_L" type="MeshInstance3D" parent="." groups=["FootL"]]
+mesh = ExtResource("foot_L")
+material_override = SubResource("Shell")
+
+[node name="toe_L0" type="MeshInstance3D" parent="." groups=["FootL"]]
+mesh = ExtResource("toe_L0")
+material_override = SubResource("Claw")
+
+[node name="toe_L1" type="MeshInstance3D" parent="." groups=["FootL"]]
+mesh = ExtResource("toe_L1")
+material_override = SubResource("Claw")
+
+[node name="toe_L2" type="MeshInstance3D" parent="." groups=["FootL"]]
+mesh = ExtResource("toe_L2")
+material_override = SubResource("Claw")
+
+[node name="arm_vein_L" type="MeshInstance3D" parent="." groups=["ArmL"]]
+mesh = ExtResource("arm_vein_L")
+material_override = SubResource("Vein")
+
+[node name="leg_vein_L" type="MeshInstance3D" parent="." groups=["LegL"]]
+mesh = ExtResource("leg_vein_L")
+material_override = SubResource("Vein")
+
+[node name="torso_vein_L" type="MeshInstance3D" parent="." groups=["Torso"]]
+mesh = ExtResource("torso_vein_L")
+material_override = SubResource("Vein")
+
+[node name="torso_vein_L_back" type="MeshInstance3D" parent="." groups=["Torso"]]
+mesh = ExtResource("torso_vein_L_back")
+material_override = SubResource("Vein")
+
+[node name="side_R0" type="MeshInstance3D" parent="." groups=["Head"]]
+mesh = ExtResource("side_R0")
+material_override = SubResource("Hair")
+
+[node name="side_R1" type="MeshInstance3D" parent="." groups=["Head"]]
+mesh = ExtResource("side_R1")
+material_override = SubResource("Hair")
+
+[node name="side_R2" type="MeshInstance3D" parent="." groups=["Head"]]
+mesh = ExtResource("side_R2")
+material_override = SubResource("Hair")
+
+[node name="horn_R" type="MeshInstance3D" parent="." groups=["Head"]]
+mesh = ExtResource("horn_R")
+material_override = SubResource("Horn")
+
+[node name="eye_R" type="MeshInstance3D" parent="." groups=["Head"]]
+mesh = ExtResource("eye_R")
+material_override = SubResource("Eye")
+
+[node name="arm_R" type="MeshInstance3D" parent="." groups=["ArmR"]]
+mesh = ExtResource("arm_R")
+material_override = SubResource("Shell")
+
+[node name="palm_R" type="MeshInstance3D" parent="." groups=["HandR"]]
+mesh = ExtResource("palm_R")
+material_override = SubResource("Shell")
+
+[node name="finger_R0" type="MeshInstance3D" parent="." groups=["HandR"]]
+mesh = ExtResource("finger_R0")
+material_override = SubResource("Claw")
+
+[node name="finger_R1" type="MeshInstance3D" parent="." groups=["HandR"]]
+mesh = ExtResource("finger_R1")
+material_override = SubResource("Claw")
+
+[node name="finger_R2" type="MeshInstance3D" parent="." groups=["HandR"]]
+mesh = ExtResource("finger_R2")
+material_override = SubResource("Claw")
+
+[node name="finger_R3" type="MeshInstance3D" parent="." groups=["HandR"]]
+mesh = ExtResource("finger_R3")
+material_override = SubResource("Claw")
+
+[node name="thumb_R" type="MeshInstance3D" parent="." groups=["HandR"]]
+mesh = ExtResource("thumb_R")
+material_override = SubResource("Claw")
+
+[node name="leg_R" type="MeshInstance3D" parent="." groups=["LegR"]]
+mesh = ExtResource("leg_R")
+material_override = SubResource("Shell")
+
+[node name="foot_R" type="MeshInstance3D" parent="." groups=["FootR"]]
+mesh = ExtResource("foot_R")
+material_override = SubResource("Shell")
+
+[node name="toe_R0" type="MeshInstance3D" parent="." groups=["FootR"]]
+mesh = ExtResource("toe_R0")
+material_override = SubResource("Claw")
+
+[node name="toe_R1" type="MeshInstance3D" parent="." groups=["FootR"]]
+mesh = ExtResource("toe_R1")
+material_override = SubResource("Claw")
+
+[node name="toe_R2" type="MeshInstance3D" parent="." groups=["FootR"]]
+mesh = ExtResource("toe_R2")
+material_override = SubResource("Claw")
+
+[node name="arm_vein_R" type="MeshInstance3D" parent="." groups=["ArmR"]]
+mesh = ExtResource("arm_vein_R")
+material_override = SubResource("Vein")
+
+[node name="leg_vein_R" type="MeshInstance3D" parent="." groups=["LegR"]]
+mesh = ExtResource("leg_vein_R")
+material_override = SubResource("Vein")
+
+[node name="torso_vein_R" type="MeshInstance3D" parent="." groups=["Torso"]]
+mesh = ExtResource("torso_vein_R")
+material_override = SubResource("Vein")
+
+[node name="torso_vein_R_back" type="MeshInstance3D" parent="." groups=["Torso"]]
+mesh = ExtResource("torso_vein_R_back")
+material_override = SubResource("Vein")
+
+[node name="torso_vein_center" type="MeshInstance3D" parent="." groups=["Torso"]]
+mesh = ExtResource("torso_vein_center")
+material_override = SubResource("Vein")

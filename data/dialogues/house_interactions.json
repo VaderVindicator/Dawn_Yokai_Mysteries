@@ -1,0 +1,13 @@
+{
+  "parents": "Não posso entrar no quarto dos meus pais agora. Estou atrasada para a escola.",
+  "sofa": "Não posso perder tempo no sofá agora.",
+  "tv": "Posso assistir televisão mais tarde, quando voltar da escola.",
+  "fridge": "O café da manhã já está servido na mesa.",
+  "stove": "O café já foi preparado.",
+  "sink": "Preciso tomar café antes de sair.",
+  "table": "O café da manhã está servido. Preciso conversar com meus pais antes de sair.",
+  "service": "Vou terminar o café da manhã primeiro.",
+  "exit": "Ainda não posso sair. Preciso cumprir os objetivos da manhã.",
+  "exit_forgotten": "Hmm... Acho que estou esquecendo algo.",
+  "exit_return_room": "Vou voltar ao quarto."
+}

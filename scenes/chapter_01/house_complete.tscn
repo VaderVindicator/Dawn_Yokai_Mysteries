@@ -1,0 +1,92 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/house_complete.gd" id="1"]
+
+[node name="HouseComplete" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+color = Color(0.075, 0.06, 0.12, 1)
+
+[node name="Accent" type="ColorRect" parent="."]
+layout_mode = 1
+anchor_right = 1.0
+offset_bottom = 10.0
+mouse_filter = 2
+color = Color(0.64, 0.49, 0.83, 1)
+
+[node name="Center" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="Content" type="VBoxContainer" parent="Center"]
+custom_minimum_size = Vector2(960, 0)
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="Eyebrow" type="Label" parent="Center/Content"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.73, 0.61, 0.9, 1)
+theme_override_font_sizes/font_size = 27
+text = "FASE 1  •  FÉRIAS DE VERÃO"
+horizontal_alignment = 1
+
+[node name="Title" type="Label" parent="Center/Content"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.96, 0.89, 0.73, 1)
+theme_override_font_sizes/font_size = 60
+text = "A caminho da escola"
+horizontal_alignment = 1
+
+[node name="Description" type="Label" parent="Center/Content"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 29
+text = "Dawn saiu de casa. A sequência residencial foi concluída.\nO percurso até a escola ainda não está disponível nesta versão."
+horizontal_alignment = 1
+
+[node name="Summary" type="Label" parent="Center/Content"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 27
+text = ""
+horizontal_alignment = 1
+
+[node name="Menu" type="Button" parent="Center/Content"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 64)
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "Voltar ao menu principal"
+
+[node name="Replay" type="Button" parent="Center/Content"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 64)
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+text = "Iniciar nova partida"
+
+[node name="Feedback" type="Label" parent="Center/Content"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 23
+horizontal_alignment = 1
+
+[node name="Version" type="Label" parent="Center/Content"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.73, 0.61, 0.9, 1)
+theme_override_font_sizes/font_size = 22
+text = "Demo  •  Versão 1.0.0"
+horizontal_alignment = 1

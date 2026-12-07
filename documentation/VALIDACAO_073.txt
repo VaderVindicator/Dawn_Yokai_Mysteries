@@ -1,0 +1,9 @@
+Dawn: Yokai Mysteries — 0.7.3 / Etapa 8.5
+Base: 0.7.2 aprovada (23/23; 144 FPS informados pelo jogador).
+- Makoto e Steve definitivos sentados no térreo; Steve em traje de trabalho.
+- E na mesa: rota dirigida até o lado sul, alinhamento com a cadeira sob breve fade, sentar, dez falas originais, comer/beber, levantar; restauração dos controles e da câmera.
+- Diálogo inferior avança por E, Espaço ou botão. Animações intermediárias bloqueiam o avanço até completar.
+- Steve se despede, levanta e é posicionado sob fade perto da entrada; saída efetiva reservada à etapa 8.6. A porta principal permanece bloqueada nesta etapa.
+- Flag breakfast_completed impede repetição durante a mesma sessão, inclusive retorno ao térreo. Novo jogo reinicia a sessão.
+- Geometria da casa, modelos, rigs, adaptador de poses, laboratório (exceto etiqueta da versão) e despertar provisório preservados. Sem salvamento em disco.
+Validação estática: 273 referências, 22 cenas, JSON válido; 222 células acessíveis da área de interação da mesa conectadas ao ponto de aproximação; 10 marcadores conectados após adicionar colisão de Steve. Arquivo de diálogo original idêntico à base. Não executado na Godot; compilação, enquadramento, animações, clipping e FPS dependem de testes locais. A rota usa uma malha de ocupação estática da planta; o alinhamento final à cadeira é dirigido e não é uma travessia física contínua. A Makoto provisória do despertar não foi substituída para preservar a cena aprovada.

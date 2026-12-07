@@ -1,0 +1,6 @@
+55 OBJ; 62314 vértices; 123488 triângulos; índices e normais finitos.
+280 referências internas existentes; hierarquias e recursos de Jun conferidos.
+307/319 arquivos anteriores intactos; 12 modificados; 65 novos; 0 excluídos (contagem antes do relatório final).
+6/6 rotinas de regressão anteriores concluídas. Godot não executada.
+
+Prévia externa rasterizada a partir do TSCN/OBJ; não é captura da Godot. A versão adulta, rigging e animações de Jun não estão implementados.

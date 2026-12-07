@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://2q7hv4kt3olv"
+path="res://.godot/imported/lower_trouser.obj-6b589d56f0c0e27b1cab7abbf82152ba.mesh"
+
+[deps]
+
+files=["res://.godot/imported/lower_trouser.obj-6b589d56f0c0e27b1cab7abbf82152ba.mesh"]
+
+source_file="res://assets/characters/dawn/meshes/lower_trouser.obj"
+dest_files=["res://.godot/imported/lower_trouser.obj-6b589d56f0c0e27b1cab7abbf82152ba.mesh", "res://.godot/imported/lower_trouser.obj-6b589d56f0c0e27b1cab7abbf82152ba.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

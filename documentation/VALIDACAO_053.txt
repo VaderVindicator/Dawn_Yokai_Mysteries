@@ -1,0 +1,6 @@
+Revisão 0.5.3 — verificação estática e matemática (não executada na Godot)
+- 15.120 soluções de perna: 21 pesos intermediários caminhada/corrida, 360 fases e 2 pernas, com intensidade plena. Reconstrução por cinemática direta dos alvos locais de tornozelo: erro numérico máximo < 1.1e-15 unidade; erro vertical no apoio < 5.2e-16 unidade. Flexão máxima calculada do joelho: 100,36 graus.
+- Estes números verificam as equações de IK, não a qualidade visual, o contato real das malhas, a colisão, o FPS ou o funcionamento do motor.
+- Todas as 154 referências res:// encontradas nos scripts, cenas, configuração e shaders foram verificadas no disco. Nenhuma ausente.
+- Arquivos de malha OBJ, texturas, cena original de Dawn, cenas do quarto/corredor e controlador físico não foram modificados. O rig é montado em runtime para evitar modificar os recursos visuais já aprovados.
+- Limitações: Godot indisponível no ambiente. Necessários testes de compilação, importação de recursos, skinning, roupas, transições e entradas no PC do jogador. Não há IK de terreno nem simulação de cabelo.

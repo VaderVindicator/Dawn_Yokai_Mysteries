@@ -1,0 +1,81 @@
+{
+  "versao_base": "0.11.4",
+  "partes": [
+    {
+      "parte": 1,
+      "quadros": 43066,
+      "fps": 143.55174278002332,
+      "max_ms": 183.242,
+      "amostras": 593,
+      "offset_inicio_ms": 0.113,
+      "offset_fim_ms": 300004.062
+    },
+    {
+      "parte": 2,
+      "quadros": 43204,
+      "fps": 144.0134600651782,
+      "max_ms": 8.689,
+      "amostras": 593,
+      "offset_inicio_ms": 300227.198,
+      "offset_fim_ms": 600231.374
+    },
+    {
+      "parte": 3,
+      "quadros": 43204,
+      "fps": 144.01327908833153,
+      "max_ms": 11.359,
+      "amostras": 593,
+      "offset_inicio_ms": 600451.846,
+      "offset_fim_ms": 900456.795
+    },
+    {
+      "parte": 4,
+      "quadros": 43204,
+      "fps": 144.01348886790132,
+      "max_ms": 10.987,
+      "amostras": 593,
+      "offset_inicio_ms": 900679.411,
+      "offset_fim_ms": 1200683.606
+    },
+    {
+      "parte": 5,
+      "quadros": 43204,
+      "fps": 144.01344518377576,
+      "max_ms": 10.58,
+      "amostras": 593,
+      "offset_inicio_ms": 1200896.2,
+      "offset_fim_ms": 1500900.209
+    },
+    {
+      "parte": 6,
+      "quadros": 43204,
+      "fps": 144.01340149967672,
+      "max_ms": 11.24,
+      "amostras": 593,
+      "offset_inicio_ms": 1501131.685,
+      "offset_fim_ms": 1801135.993
+    }
+  ],
+  "quadros": 259086,
+  "amostras": 3558,
+  "duracao_parede_s": 1801.135993,
+  "fps_medio": 143.93646883398674,
+  "p95_ms": 7.279,
+  "p99_ms": 7.359,
+  "max_ms": 183.242,
+  "acima_100_ms": 3,
+  "acima_33_33_ms": 11,
+  "acima_16_67_ms": 20,
+  "pico_static_mib": 106.304102897644,
+  "pico_video_mib": 412.167694091797,
+  "orfaos_final": 0,
+  "cache_final": {
+    "dawn": 40,
+    "face": 0,
+    "family": 115,
+    "jun": 0,
+    "released": 50,
+    "route": 1
+  },
+  "nota": "Dados da versão anterior, não medição da 1.0.0. Predomina permanência no quarto após 200,5 s; pausas de exportação excluídas dos intervalos."
+}

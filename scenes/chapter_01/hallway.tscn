@@ -1,0 +1,1361 @@
+[gd_scene load_steps=83 format=3]
+
+[ext_resource type="Script" path="res://scripts/interaction/hallway_preview.gd" id="Script"]
+[ext_resource type="PackedScene" path="res://scenes/characters/dawn_prototype.tscn" id="Player"]
+[ext_resource type="Script" path="res://scripts/camera/follow_camera.gd" id="Camera"]
+[ext_resource type="PackedScene" path="res://scenes/interaction/bedroom_door_visual.tscn" id="Door"]
+[ext_resource type="ArrayMesh" path="res://assets/environments/house/rounded_unit.obj" id="Round"]
+[ext_resource type="Texture2D" path="res://assets/textures/bedroom/floor_planks.png" id="FloorTex"]
+[ext_resource type="Texture2D" path="res://assets/textures/bedroom/window_view.png" id="WindowTex"]
+
+[sub_resource type="StandardMaterial3D" id="Mat_cream"]
+albedo_color = Color(0.94510, 0.87451, 0.76471, 1)
+roughness = 0.86
+
+[sub_resource type="StandardMaterial3D" id="Mat_trim"]
+albedo_color = Color(0.67843, 0.47451, 0.29804, 1)
+roughness = 0.86
+
+[sub_resource type="StandardMaterial3D" id="Mat_wood"]
+albedo_color = Color(0.77255, 0.54510, 0.34118, 1)
+roughness = 0.86
+
+[sub_resource type="StandardMaterial3D" id="Mat_darkwood"]
+albedo_color = Color(0.50196, 0.32157, 0.21961, 1)
+roughness = 0.86
+
+[sub_resource type="StandardMaterial3D" id="Mat_oak"]
+albedo_color = Color(0.72549, 0.50980, 0.33333, 1)
+roughness = 0.86
+
+[sub_resource type="StandardMaterial3D" id="Mat_floor"]
+albedo_color = Color(1.00000, 1.00000, 1.00000, 1)
+roughness = 0.86
+albedo_texture = ExtResource("FloorTex")
+uv1_scale = Vector3(3, 3, 3)
+
+[sub_resource type="StandardMaterial3D" id="Mat_tile"]
+albedo_color = Color(0.89804, 0.85098, 0.78039, 1)
+roughness = 0.86
+
+[sub_resource type="StandardMaterial3D" id="Mat_grout"]
+albedo_color = Color(0.74118, 0.67843, 0.60000, 1)
+roughness = 0.86
+
+[sub_resource type="StandardMaterial3D" id="Mat_sage"]
+albedo_color = Color(0.56863, 0.64706, 0.54118, 1)
+roughness = 0.86
+
+[sub_resource type="StandardMaterial3D" id="Mat_sageDark"]
+albedo_color = Color(0.40784, 0.49804, 0.41569, 1)
+roughness = 0.86
+
+[sub_resource type="StandardMaterial3D" id="Mat_sofa"]
+albedo_color = Color(0.65098, 0.71373, 0.63137, 1)
+roughness = 0.86
+
+[sub_resource type="StandardMaterial3D" id="Mat_pillow"]
+albedo_color = Color(0.90588, 0.78039, 0.64706, 1)
+roughness = 0.86
+
+[sub_resource type="StandardMaterial3D" id="Mat_rose"]
+albedo_color = Color(0.85098, 0.63137, 0.62745, 1)
+roughness = 0.86
+
+[sub_resource type="StandardMaterial3D" id="Mat_rug"]
+albedo_color = Color(0.72549, 0.78039, 0.67451, 1)
+roughness = 0.86
+
+[sub_resource type="StandardMaterial3D" id="Mat_rugtrim"]
+albedo_color = Color(0.90980, 0.86667, 0.78039, 1)
+roughness = 0.86
+
+[sub_resource type="StandardMaterial3D" id="Mat_ivory"]
+albedo_color = Color(0.91373, 0.90196, 0.87451, 1)
+roughness = 0.86
+
+[sub_resource type="StandardMaterial3D" id="Mat_metal"]
+albedo_color = Color(0.64706, 0.66275, 0.65882, 1)
+roughness = 0.86
+metallic = 0.35
+
+[sub_resource type="StandardMaterial3D" id="Mat_black"]
+albedo_color = Color(0.18824, 0.19608, 0.22353, 1)
+roughness = 0.86
+
+[sub_resource type="StandardMaterial3D" id="Mat_screen"]
+albedo_color = Color(0.25882, 0.30980, 0.37647, 1)
+roughness = 0.86
+
+[sub_resource type="StandardMaterial3D" id="Mat_glass"]
+albedo_color = Color(0.65882, 0.80392, 0.85098, 1)
+roughness = 0.86
+
+[sub_resource type="StandardMaterial3D" id="Mat_curtain"]
+albedo_color = Color(0.83922, 0.74902, 0.63137, 1)
+roughness = 0.86
+
+[sub_resource type="StandardMaterial3D" id="Mat_leaf"]
+albedo_color = Color(0.38824, 0.54510, 0.34118, 1)
+roughness = 0.86
+
+[sub_resource type="StandardMaterial3D" id="Mat_soil"]
+albedo_color = Color(0.41176, 0.32157, 0.25882, 1)
+roughness = 0.86
+
+[sub_resource type="StandardMaterial3D" id="Mat_clay"]
+albedo_color = Color(0.75686, 0.54902, 0.41176, 1)
+roughness = 0.86
+
+[sub_resource type="StandardMaterial3D" id="Mat_brass"]
+albedo_color = Color(0.87059, 0.75686, 0.51765, 1)
+roughness = 0.86
+
+[sub_resource type="StandardMaterial3D" id="Mat_white"]
+albedo_color = Color(0.98039, 0.94118, 0.85882, 1)
+roughness = 0.86
+
+[sub_resource type="StandardMaterial3D" id="Mat_food"]
+albedo_color = Color(0.74510, 0.58824, 0.37647, 1)
+roughness = 0.86
+
+[sub_resource type="StandardMaterial3D" id="Mat_toast"]
+albedo_color = Color(0.70980, 0.48235, 0.26667, 1)
+roughness = 0.86
+
+[sub_resource type="StandardMaterial3D" id="Mat_egg"]
+albedo_color = Color(0.95294, 0.81569, 0.40392, 1)
+roughness = 0.86
+
+[sub_resource type="StandardMaterial3D" id="Mat_red"]
+albedo_color = Color(0.69412, 0.35294, 0.30980, 1)
+roughness = 0.86
+
+[sub_resource type="StandardMaterial3D" id="Mat_blue"]
+albedo_color = Color(0.44314, 0.58824, 0.65490, 1)
+roughness = 0.86
+
+[sub_resource type="StandardMaterial3D" id="Mat_green"]
+albedo_color = Color(0.52941, 0.63922, 0.43137, 1)
+roughness = 0.86
+
+[sub_resource type="StandardMaterial3D" id="Mat_paper"]
+albedo_color = Color(0.88627, 0.82353, 0.72549, 1)
+roughness = 0.86
+
+[sub_resource type="StandardMaterial3D" id="Mat_dark"]
+albedo_color = Color(0.33333, 0.25098, 0.20392, 1)
+roughness = 0.86
+
+[sub_resource type="StandardMaterial3D" id="WindowMat"]
+albedo_texture = ExtResource("WindowTex")
+roughness = 0.8
+shading_mode = 0
+
+[sub_resource type="Environment" id="Env"]
+background_mode = 1
+background_color = Color(0.16, 0.17, 0.21, 1)
+ambient_light_source = 2
+ambient_light_color = Color(1, 0.93, 0.84, 1)
+ambient_light_energy = 0.82
+
+[sub_resource type="BoxShape3D" id="R36"]
+size = Vector3(8.2, 0.2, 3.8)
+
+[sub_resource type="BoxMesh" id="R37"]
+size = Vector3(8.2, 0.2, 3.8)
+
+[sub_resource type="BoxShape3D" id="R38"]
+size = Vector3(1.3, 2.6, 0.18)
+
+[sub_resource type="BoxMesh" id="R39"]
+size = Vector3(1.3, 2.6, 0.18)
+
+[sub_resource type="BoxMesh" id="R40"]
+size = Vector3(1.3, 0.16, 0.09)
+
+[sub_resource type="BoxShape3D" id="R41"]
+size = Vector3(2.4, 2.6, 0.18)
+
+[sub_resource type="BoxMesh" id="R42"]
+size = Vector3(2.4, 2.6, 0.18)
+
+[sub_resource type="BoxMesh" id="R43"]
+size = Vector3(2.4, 0.16, 0.09)
+
+[sub_resource type="BoxShape3D" id="R44"]
+size = Vector3(1.6, 0.22, 0.18)
+
+[sub_resource type="BoxMesh" id="R45"]
+size = Vector3(1.6, 0.22, 0.18)
+
+[sub_resource type="BoxShape3D" id="R46"]
+size = Vector3(1.76, 2.38, 0.22)
+
+[sub_resource type="BoxShape3D" id="R47"]
+size = Vector3(0.18, 2.6, 3.8)
+
+[sub_resource type="BoxMesh" id="R48"]
+size = Vector3(0.18, 2.6, 3.8)
+
+[sub_resource type="BoxMesh" id="R49"]
+size = Vector3(0.1, 0.16, 3.8)
+
+[sub_resource type="BoxMesh" id="R50"]
+size = Vector3(0.18, 0.24, 3.8)
+
+[sub_resource type="BoxShape3D" id="R51"]
+size = Vector3(5.25, 2.6, 0.15)
+
+[sub_resource type="BoxMesh" id="R52"]
+size = Vector3(5.25, 0.24, 0.13)
+
+[sub_resource type="BoxShape3D" id="R53"]
+size = Vector3(0.45, 2.6, 0.15)
+
+[sub_resource type="BoxMesh" id="R54"]
+size = Vector3(0.45, 0.24, 0.13)
+
+[sub_resource type="BoxShape3D" id="R55"]
+size = Vector3(2.5, 0.2, 6.03738)
+
+[sub_resource type="BoxMesh" id="R56"]
+size = Vector3(2.5, 0.15, 0.302)
+
+[sub_resource type="BoxMesh" id="R57"]
+size = Vector3(0.14, 0.46, 0.3)
+
+[sub_resource type="BoxShape3D" id="R58"]
+size = Vector3(0.12, 2.2, 6.03738)
+
+[sub_resource type="BoxShape3D" id="R59"]
+size = Vector3(2.5, 0.2, 1.6)
+
+[sub_resource type="BoxMesh" id="R60"]
+size = Vector3(2.5, 0.2, 1.6)
+
+[sub_resource type="BoxShape3D" id="R61"]
+size = Vector3(0.15, 2.6, 1.6)
+
+[sub_resource type="BoxMesh" id="R62"]
+size = Vector3(0.15, 0.24, 1.6)
+
+[sub_resource type="BoxShape3D" id="R63"]
+size = Vector3(2.5, 2.6, 0.15)
+
+[sub_resource type="BoxMesh" id="R64"]
+size = Vector3(2.5, 0.24, 0.15)
+
+[sub_resource type="BoxShape3D" id="R65"]
+size = Vector3(0.6, 0.66, 1)
+
+[sub_resource type="CylinderMesh" id="R66"]
+top_radius = 0.21
+bottom_radius = 0.15
+height = 0.3
+radial_segments = 20
+rings = 1
+
+[sub_resource type="CylinderMesh" id="R67"]
+top_radius = 0.18
+bottom_radius = 0.18
+height = 0.025
+radial_segments = 20
+rings = 1
+
+[sub_resource type="SphereMesh" id="R68"]
+radius = 0.5
+height = 1.0
+radial_segments = 16
+rings = 8
+
+[sub_resource type="BoxMesh" id="R69"]
+size = Vector3(0.63, 0.46, 0.012)
+
+[sub_resource type="BoxMesh" id="R70"]
+size = Vector3(0.58, 0.2255, 0.009)
+
+[sub_resource type="BoxMesh" id="R71"]
+size = Vector3(0.58, 0.154, 0.009)
+
+[sub_resource type="BoxMesh" id="R72"]
+size = Vector3(0.76, 0.56, 0.012)
+
+[sub_resource type="BoxMesh" id="R73"]
+size = Vector3(0.71, 0.2665, 0.009)
+
+[sub_resource type="BoxMesh" id="R74"]
+size = Vector3(0.71, 0.182, 0.009)
+
+[node name="Hallway" type="Node3D"]
+script = ExtResource("Script")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Env")
+
+[node name="Sun" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-58, 35, 0)
+light_energy = 0.95
+shadow_enabled = true
+
+[node name="Geometry" type="Node3D" parent="."]
+
+
+[node name="Interactables" type="Node3D" parent="."]
+
+
+[node name="Characters" type="Node3D" parent="."]
+
+
+[node name="Dawn" parent="Characters" instance=ExtResource("Player")]
+
+
+[node name="Camera3D" type="Camera3D" parent="."]
+projection = 1
+size = 15.4
+current = true
+script = ExtResource("Camera")
+target_path = NodePath("../Characters/Dawn")
+room_center = Vector3(0.45, -0.15, 2.85)
+camera_offset = Vector3(8, 10, 12)
+follow_amount = 0.28
+max_shift = Vector2(1.15, 1.5)
+
+[node name="UpperFloor1" type="StaticBody3D" parent="Geometry"]
+position = Vector3(0.5, -0.1, 0.25)
+rotation_degrees = Vector3(0, 0, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Collision" type="CollisionShape3D" parent="Geometry/UpperFloor1"]
+shape = SubResource("R36")
+
+[node name="Visual" type="MeshInstance3D" parent="Geometry/UpperFloor1"]
+
+mesh = SubResource("R37")
+material_override = SubResource("Mat_floor")
+
+[node name="BackWall2" type="StaticBody3D" parent="Geometry"]
+position = Vector3(-2.95, 1.3, -1.65)
+rotation_degrees = Vector3(0, 0, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Collision" type="CollisionShape3D" parent="Geometry/BackWall2"]
+shape = SubResource("R38")
+
+[node name="Visual" type="MeshInstance3D" parent="Geometry/BackWall2"]
+
+mesh = SubResource("R39")
+material_override = SubResource("Mat_cream")
+
+[node name="Baseboard3" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(-2.95, 0.08, -1.52)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R40")
+material_override = SubResource("Mat_trim")
+
+[node name="BackWall4" type="StaticBody3D" parent="Geometry"]
+position = Vector3(-0.05, 1.3, -1.65)
+rotation_degrees = Vector3(0, 0, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Collision" type="CollisionShape3D" parent="Geometry/BackWall4"]
+shape = SubResource("R38")
+
+[node name="Visual" type="MeshInstance3D" parent="Geometry/BackWall4"]
+
+mesh = SubResource("R39")
+material_override = SubResource("Mat_cream")
+
+[node name="Baseboard5" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(-0.05, 0.08, -1.52)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R40")
+material_override = SubResource("Mat_trim")
+
+[node name="BackWall6" type="StaticBody3D" parent="Geometry"]
+position = Vector3(3.4, 1.3, -1.65)
+rotation_degrees = Vector3(0, 0, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Collision" type="CollisionShape3D" parent="Geometry/BackWall6"]
+shape = SubResource("R41")
+
+[node name="Visual" type="MeshInstance3D" parent="Geometry/BackWall6"]
+
+mesh = SubResource("R42")
+material_override = SubResource("Mat_cream")
+
+[node name="Baseboard7" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(3.4, 0.08, -1.52)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R43")
+material_override = SubResource("Mat_trim")
+
+[node name="Lintel8" type="StaticBody3D" parent="Geometry"]
+position = Vector3(-1.5, 2.49, -1.65)
+rotation_degrees = Vector3(0, 0, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Collision" type="CollisionShape3D" parent="Geometry/Lintel8"]
+shape = SubResource("R44")
+
+[node name="Visual" type="MeshInstance3D" parent="Geometry/Lintel8"]
+
+mesh = SubResource("R45")
+material_override = SubResource("Mat_cream")
+
+[node name="Lintel9" type="StaticBody3D" parent="Geometry"]
+position = Vector3(1.4, 2.49, -1.65)
+rotation_degrees = Vector3(0, 0, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Collision" type="CollisionShape3D" parent="Geometry/Lintel9"]
+shape = SubResource("R44")
+
+[node name="Visual" type="MeshInstance3D" parent="Geometry/Lintel9"]
+
+mesh = SubResource("R45")
+material_override = SubResource("Mat_cream")
+
+[node name="BedroomDoor" type="StaticBody3D" parent="Geometry"]
+position = Vector3(-1.5, 0, -1.65)
+rotation_degrees = Vector3(0, 180, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Collision" type="CollisionShape3D" parent="Geometry/BedroomDoor"]
+position = Vector3(0, 1.19, 0)
+shape = SubResource("R46")
+
+[node name="BedroomDoorVisual" parent="Geometry/BedroomDoor" instance=ExtResource("Door")]
+
+
+[node name="ParentsDoor" type="StaticBody3D" parent="Geometry"]
+position = Vector3(1.4, 0, -1.65)
+rotation_degrees = Vector3(0, 180, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Collision" type="CollisionShape3D" parent="Geometry/ParentsDoor"]
+position = Vector3(0, 1.19, 0)
+shape = SubResource("R46")
+
+[node name="BedroomDoorVisual" parent="Geometry/ParentsDoor" instance=ExtResource("Door")]
+
+
+[node name="LeftWall10" type="StaticBody3D" parent="Geometry"]
+position = Vector3(-3.6, 1.3, 0.25)
+rotation_degrees = Vector3(0, 0, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Collision" type="CollisionShape3D" parent="Geometry/LeftWall10"]
+shape = SubResource("R47")
+
+[node name="Visual" type="MeshInstance3D" parent="Geometry/LeftWall10"]
+
+mesh = SubResource("R48")
+material_override = SubResource("Mat_cream")
+
+[node name="LeftTrim11" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(-3.46, 0.08, 0.25)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R49")
+material_override = SubResource("Mat_trim")
+
+[node name="UpperRightGuard12" type="StaticBody3D" parent="Geometry"]
+position = Vector3(4.6, 1.3, 0.25)
+rotation_degrees = Vector3(0, 0, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Collision" type="CollisionShape3D" parent="Geometry/UpperRightGuard12"]
+shape = SubResource("R47")
+
+[node name="UpperRightEdge13" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(4.6, 0.12, 0.25)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R50")
+material_override = SubResource("Mat_trim")
+
+[node name="FrontGuard14" type="StaticBody3D" parent="Geometry"]
+position = Vector3(-0.975, 1.3, 2.15)
+rotation_degrees = Vector3(0, 0, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Collision" type="CollisionShape3D" parent="Geometry/FrontGuard14"]
+shape = SubResource("R51")
+
+[node name="LowRailing15" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(-0.975, 0.12, 2.1)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R52")
+material_override = SubResource("Mat_darkwood")
+
+[node name="FrontGuard16" type="StaticBody3D" parent="Geometry"]
+position = Vector3(4.375, 1.3, 2.15)
+rotation_degrees = Vector3(0, 0, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Collision" type="CollisionShape3D" parent="Geometry/FrontGuard16"]
+shape = SubResource("R53")
+
+[node name="LowRailing17" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(4.375, 0.12, 2.1)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R54")
+material_override = SubResource("Mat_darkwood")
+
+[node name="StairRamp18" type="StaticBody3D" parent="Geometry"]
+position = Vector3(2.9, -1.43944, 4.80528)
+rotation_degrees = Vector3(26.5651, 0, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Collision" type="CollisionShape3D" parent="Geometry/StairRamp18"]
+shape = SubResource("R55")
+
+[node name="Tread19" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(2.9, -0.15, 2.3)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R56")
+material_override = SubResource("Mat_wood")
+
+[node name="Nosing20" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(2.9, -0.093, 2.43)
+rotation_degrees = Vector3(0, 0, 0)
+scale = Vector3(2.525, 0.036, 0.05)
+mesh = ExtResource("Round")
+material_override = SubResource("Mat_darkwood")
+
+[node name="Stringer21" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(1.68, -0.355, 2.3)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R57")
+material_override = SubResource("Mat_darkwood")
+
+[node name="Stringer22" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(4.12, -0.355, 2.3)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R57")
+material_override = SubResource("Mat_darkwood")
+
+[node name="Tread23" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(2.9, -0.3, 2.6)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R56")
+material_override = SubResource("Mat_wood")
+
+[node name="Nosing24" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(2.9, -0.243, 2.73)
+rotation_degrees = Vector3(0, 0, 0)
+scale = Vector3(2.525, 0.036, 0.05)
+mesh = ExtResource("Round")
+material_override = SubResource("Mat_darkwood")
+
+[node name="Stringer25" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(1.68, -0.505, 2.6)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R57")
+material_override = SubResource("Mat_darkwood")
+
+[node name="Stringer26" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(4.12, -0.505, 2.6)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R57")
+material_override = SubResource("Mat_darkwood")
+
+[node name="Tread27" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(2.9, -0.45, 2.9)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R56")
+material_override = SubResource("Mat_wood")
+
+[node name="Nosing28" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(2.9, -0.393, 3.03)
+rotation_degrees = Vector3(0, 0, 0)
+scale = Vector3(2.525, 0.036, 0.05)
+mesh = ExtResource("Round")
+material_override = SubResource("Mat_darkwood")
+
+[node name="Stringer29" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(1.68, -0.655, 2.9)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R57")
+material_override = SubResource("Mat_darkwood")
+
+[node name="Stringer30" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(4.12, -0.655, 2.9)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R57")
+material_override = SubResource("Mat_darkwood")
+
+[node name="Tread31" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(2.9, -0.6, 3.2)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R56")
+material_override = SubResource("Mat_wood")
+
+[node name="Nosing32" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(2.9, -0.543, 3.33)
+rotation_degrees = Vector3(0, 0, 0)
+scale = Vector3(2.525, 0.036, 0.05)
+mesh = ExtResource("Round")
+material_override = SubResource("Mat_darkwood")
+
+[node name="Stringer33" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(1.68, -0.805, 3.2)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R57")
+material_override = SubResource("Mat_darkwood")
+
+[node name="Stringer34" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(4.12, -0.805, 3.2)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R57")
+material_override = SubResource("Mat_darkwood")
+
+[node name="Tread35" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(2.9, -0.75, 3.5)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R56")
+material_override = SubResource("Mat_wood")
+
+[node name="Nosing36" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(2.9, -0.693, 3.63)
+rotation_degrees = Vector3(0, 0, 0)
+scale = Vector3(2.525, 0.036, 0.05)
+mesh = ExtResource("Round")
+material_override = SubResource("Mat_darkwood")
+
+[node name="Stringer37" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(1.68, -0.955, 3.5)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R57")
+material_override = SubResource("Mat_darkwood")
+
+[node name="Stringer38" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(4.12, -0.955, 3.5)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R57")
+material_override = SubResource("Mat_darkwood")
+
+[node name="Tread39" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(2.9, -0.9, 3.8)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R56")
+material_override = SubResource("Mat_wood")
+
+[node name="Nosing40" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(2.9, -0.843, 3.93)
+rotation_degrees = Vector3(0, 0, 0)
+scale = Vector3(2.525, 0.036, 0.05)
+mesh = ExtResource("Round")
+material_override = SubResource("Mat_darkwood")
+
+[node name="Stringer41" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(1.68, -1.105, 3.8)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R57")
+material_override = SubResource("Mat_darkwood")
+
+[node name="Stringer42" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(4.12, -1.105, 3.8)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R57")
+material_override = SubResource("Mat_darkwood")
+
+[node name="Tread43" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(2.9, -1.05, 4.1)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R56")
+material_override = SubResource("Mat_wood")
+
+[node name="Nosing44" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(2.9, -0.993, 4.23)
+rotation_degrees = Vector3(0, 0, 0)
+scale = Vector3(2.525, 0.036, 0.05)
+mesh = ExtResource("Round")
+material_override = SubResource("Mat_darkwood")
+
+[node name="Stringer45" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(1.68, -1.255, 4.1)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R57")
+material_override = SubResource("Mat_darkwood")
+
+[node name="Stringer46" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(4.12, -1.255, 4.1)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R57")
+material_override = SubResource("Mat_darkwood")
+
+[node name="Tread47" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(2.9, -1.2, 4.4)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R56")
+material_override = SubResource("Mat_wood")
+
+[node name="Nosing48" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(2.9, -1.143, 4.53)
+rotation_degrees = Vector3(0, 0, 0)
+scale = Vector3(2.525, 0.036, 0.05)
+mesh = ExtResource("Round")
+material_override = SubResource("Mat_darkwood")
+
+[node name="Stringer49" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(1.68, -1.405, 4.4)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R57")
+material_override = SubResource("Mat_darkwood")
+
+[node name="Stringer50" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(4.12, -1.405, 4.4)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R57")
+material_override = SubResource("Mat_darkwood")
+
+[node name="Tread51" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(2.9, -1.35, 4.7)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R56")
+material_override = SubResource("Mat_wood")
+
+[node name="Nosing52" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(2.9, -1.293, 4.83)
+rotation_degrees = Vector3(0, 0, 0)
+scale = Vector3(2.525, 0.036, 0.05)
+mesh = ExtResource("Round")
+material_override = SubResource("Mat_darkwood")
+
+[node name="Stringer53" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(1.68, -1.555, 4.7)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R57")
+material_override = SubResource("Mat_darkwood")
+
+[node name="Stringer54" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(4.12, -1.555, 4.7)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R57")
+material_override = SubResource("Mat_darkwood")
+
+[node name="Tread55" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(2.9, -1.5, 5)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R56")
+material_override = SubResource("Mat_wood")
+
+[node name="Nosing56" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(2.9, -1.443, 5.13)
+rotation_degrees = Vector3(0, 0, 0)
+scale = Vector3(2.525, 0.036, 0.05)
+mesh = ExtResource("Round")
+material_override = SubResource("Mat_darkwood")
+
+[node name="Stringer57" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(1.68, -1.705, 5)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R57")
+material_override = SubResource("Mat_darkwood")
+
+[node name="Stringer58" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(4.12, -1.705, 5)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R57")
+material_override = SubResource("Mat_darkwood")
+
+[node name="Tread59" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(2.9, -1.65, 5.3)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R56")
+material_override = SubResource("Mat_wood")
+
+[node name="Nosing60" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(2.9, -1.593, 5.43)
+rotation_degrees = Vector3(0, 0, 0)
+scale = Vector3(2.525, 0.036, 0.05)
+mesh = ExtResource("Round")
+material_override = SubResource("Mat_darkwood")
+
+[node name="Stringer61" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(1.68, -1.855, 5.3)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R57")
+material_override = SubResource("Mat_darkwood")
+
+[node name="Stringer62" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(4.12, -1.855, 5.3)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R57")
+material_override = SubResource("Mat_darkwood")
+
+[node name="Tread63" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(2.9, -1.8, 5.6)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R56")
+material_override = SubResource("Mat_wood")
+
+[node name="Nosing64" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(2.9, -1.743, 5.73)
+rotation_degrees = Vector3(0, 0, 0)
+scale = Vector3(2.525, 0.036, 0.05)
+mesh = ExtResource("Round")
+material_override = SubResource("Mat_darkwood")
+
+[node name="Stringer65" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(1.68, -2.005, 5.6)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R57")
+material_override = SubResource("Mat_darkwood")
+
+[node name="Stringer66" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(4.12, -2.005, 5.6)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R57")
+material_override = SubResource("Mat_darkwood")
+
+[node name="Tread67" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(2.9, -1.95, 5.9)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R56")
+material_override = SubResource("Mat_wood")
+
+[node name="Nosing68" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(2.9, -1.893, 6.03)
+rotation_degrees = Vector3(0, 0, 0)
+scale = Vector3(2.525, 0.036, 0.05)
+mesh = ExtResource("Round")
+material_override = SubResource("Mat_darkwood")
+
+[node name="Stringer69" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(1.68, -2.155, 5.9)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R57")
+material_override = SubResource("Mat_darkwood")
+
+[node name="Stringer70" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(4.12, -2.155, 5.9)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R57")
+material_override = SubResource("Mat_darkwood")
+
+[node name="Tread71" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(2.9, -2.1, 6.2)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R56")
+material_override = SubResource("Mat_wood")
+
+[node name="Nosing72" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(2.9, -2.043, 6.33)
+rotation_degrees = Vector3(0, 0, 0)
+scale = Vector3(2.525, 0.036, 0.05)
+mesh = ExtResource("Round")
+material_override = SubResource("Mat_darkwood")
+
+[node name="Stringer73" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(1.68, -2.305, 6.2)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R57")
+material_override = SubResource("Mat_darkwood")
+
+[node name="Stringer74" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(4.12, -2.305, 6.2)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R57")
+material_override = SubResource("Mat_darkwood")
+
+[node name="Tread75" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(2.9, -2.25, 6.5)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R56")
+material_override = SubResource("Mat_wood")
+
+[node name="Nosing76" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(2.9, -2.193, 6.63)
+rotation_degrees = Vector3(0, 0, 0)
+scale = Vector3(2.525, 0.036, 0.05)
+mesh = ExtResource("Round")
+material_override = SubResource("Mat_darkwood")
+
+[node name="Stringer77" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(1.68, -2.455, 6.5)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R57")
+material_override = SubResource("Mat_darkwood")
+
+[node name="Stringer78" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(4.12, -2.455, 6.5)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R57")
+material_override = SubResource("Mat_darkwood")
+
+[node name="Tread79" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(2.9, -2.4, 6.8)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R56")
+material_override = SubResource("Mat_wood")
+
+[node name="Nosing80" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(2.9, -2.343, 6.93)
+rotation_degrees = Vector3(0, 0, 0)
+scale = Vector3(2.525, 0.036, 0.05)
+mesh = ExtResource("Round")
+material_override = SubResource("Mat_darkwood")
+
+[node name="Stringer81" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(1.68, -2.605, 6.8)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R57")
+material_override = SubResource("Mat_darkwood")
+
+[node name="Stringer82" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(4.12, -2.605, 6.8)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R57")
+material_override = SubResource("Mat_darkwood")
+
+[node name="Tread83" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(2.9, -2.55, 7.1)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R56")
+material_override = SubResource("Mat_wood")
+
+[node name="Nosing84" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(2.9, -2.493, 7.23)
+rotation_degrees = Vector3(0, 0, 0)
+scale = Vector3(2.525, 0.036, 0.05)
+mesh = ExtResource("Round")
+material_override = SubResource("Mat_darkwood")
+
+[node name="Stringer85" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(1.68, -2.755, 7.1)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R57")
+material_override = SubResource("Mat_darkwood")
+
+[node name="Stringer86" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(4.12, -2.755, 7.1)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R57")
+material_override = SubResource("Mat_darkwood")
+
+[node name="Tread87" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(2.9, -2.7, 7.4)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R56")
+material_override = SubResource("Mat_wood")
+
+[node name="Nosing88" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(2.9, -2.643, 7.53)
+rotation_degrees = Vector3(0, 0, 0)
+scale = Vector3(2.525, 0.036, 0.05)
+mesh = ExtResource("Round")
+material_override = SubResource("Mat_darkwood")
+
+[node name="Stringer89" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(1.68, -2.905, 7.4)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R57")
+material_override = SubResource("Mat_darkwood")
+
+[node name="Stringer90" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(4.12, -2.905, 7.4)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R57")
+material_override = SubResource("Mat_darkwood")
+
+[node name="StairGuard91" type="StaticBody3D" parent="Geometry"]
+position = Vector3(1.65, -0.4, 4.85)
+rotation_degrees = Vector3(26.5651, 0, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Collision" type="CollisionShape3D" parent="Geometry/StairGuard91"]
+shape = SubResource("R58")
+
+[node name="Handrail92" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(1.65, -0.35, 4.85)
+rotation_degrees = Vector3(26.5651, 0, 0)
+scale = Vector3(0.12, 0.13, 6.03738)
+mesh = ExtResource("Round")
+material_override = SubResource("Mat_darkwood")
+
+[node name="Baluster93" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(1.65, 0.5, 2.15)
+rotation_degrees = Vector3(0, 0, 0)
+scale = Vector3(0.085, 1, 0.085)
+mesh = ExtResource("Round")
+material_override = SubResource("Mat_trim")
+
+[node name="Baluster94" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(1.65, 0.2, 2.75)
+rotation_degrees = Vector3(0, 0, 0)
+scale = Vector3(0.085, 1, 0.085)
+mesh = ExtResource("Round")
+material_override = SubResource("Mat_trim")
+
+[node name="Baluster95" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(1.65, -0.1, 3.35)
+rotation_degrees = Vector3(0, 0, 0)
+scale = Vector3(0.085, 1, 0.085)
+mesh = ExtResource("Round")
+material_override = SubResource("Mat_trim")
+
+[node name="Baluster96" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(1.65, -0.4, 3.95)
+rotation_degrees = Vector3(0, 0, 0)
+scale = Vector3(0.085, 1, 0.085)
+mesh = ExtResource("Round")
+material_override = SubResource("Mat_trim")
+
+[node name="Baluster97" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(1.65, -0.7, 4.55)
+rotation_degrees = Vector3(0, 0, 0)
+scale = Vector3(0.085, 1, 0.085)
+mesh = ExtResource("Round")
+material_override = SubResource("Mat_trim")
+
+[node name="Baluster98" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(1.65, -1, 5.15)
+rotation_degrees = Vector3(0, 0, 0)
+scale = Vector3(0.085, 1, 0.085)
+mesh = ExtResource("Round")
+material_override = SubResource("Mat_trim")
+
+[node name="Baluster99" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(1.65, -1.3, 5.75)
+rotation_degrees = Vector3(0, 0, 0)
+scale = Vector3(0.085, 1, 0.085)
+mesh = ExtResource("Round")
+material_override = SubResource("Mat_trim")
+
+[node name="Baluster100" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(1.65, -1.6, 6.35)
+rotation_degrees = Vector3(0, 0, 0)
+scale = Vector3(0.085, 1, 0.085)
+mesh = ExtResource("Round")
+material_override = SubResource("Mat_trim")
+
+[node name="Baluster101" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(1.65, -1.9, 6.95)
+rotation_degrees = Vector3(0, 0, 0)
+scale = Vector3(0.085, 1, 0.085)
+mesh = ExtResource("Round")
+material_override = SubResource("Mat_trim")
+
+[node name="Baluster102" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(1.65, -2.2, 7.55)
+rotation_degrees = Vector3(0, 0, 0)
+scale = Vector3(0.085, 1, 0.085)
+mesh = ExtResource("Round")
+material_override = SubResource("Mat_trim")
+
+[node name="StairGuard103" type="StaticBody3D" parent="Geometry"]
+position = Vector3(4.15, -0.4, 4.85)
+rotation_degrees = Vector3(26.5651, 0, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Collision" type="CollisionShape3D" parent="Geometry/StairGuard103"]
+shape = SubResource("R58")
+
+[node name="Handrail104" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(4.15, -0.35, 4.85)
+rotation_degrees = Vector3(26.5651, 0, 0)
+scale = Vector3(0.12, 0.13, 6.03738)
+mesh = ExtResource("Round")
+material_override = SubResource("Mat_darkwood")
+
+[node name="Baluster105" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(4.15, 0.5, 2.15)
+rotation_degrees = Vector3(0, 0, 0)
+scale = Vector3(0.085, 1, 0.085)
+mesh = ExtResource("Round")
+material_override = SubResource("Mat_trim")
+
+[node name="Baluster106" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(4.15, 0.2, 2.75)
+rotation_degrees = Vector3(0, 0, 0)
+scale = Vector3(0.085, 1, 0.085)
+mesh = ExtResource("Round")
+material_override = SubResource("Mat_trim")
+
+[node name="Baluster107" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(4.15, -0.1, 3.35)
+rotation_degrees = Vector3(0, 0, 0)
+scale = Vector3(0.085, 1, 0.085)
+mesh = ExtResource("Round")
+material_override = SubResource("Mat_trim")
+
+[node name="Baluster108" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(4.15, -0.4, 3.95)
+rotation_degrees = Vector3(0, 0, 0)
+scale = Vector3(0.085, 1, 0.085)
+mesh = ExtResource("Round")
+material_override = SubResource("Mat_trim")
+
+[node name="Baluster109" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(4.15, -0.7, 4.55)
+rotation_degrees = Vector3(0, 0, 0)
+scale = Vector3(0.085, 1, 0.085)
+mesh = ExtResource("Round")
+material_override = SubResource("Mat_trim")
+
+[node name="Baluster110" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(4.15, -1, 5.15)
+rotation_degrees = Vector3(0, 0, 0)
+scale = Vector3(0.085, 1, 0.085)
+mesh = ExtResource("Round")
+material_override = SubResource("Mat_trim")
+
+[node name="Baluster111" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(4.15, -1.3, 5.75)
+rotation_degrees = Vector3(0, 0, 0)
+scale = Vector3(0.085, 1, 0.085)
+mesh = ExtResource("Round")
+material_override = SubResource("Mat_trim")
+
+[node name="Baluster112" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(4.15, -1.6, 6.35)
+rotation_degrees = Vector3(0, 0, 0)
+scale = Vector3(0.085, 1, 0.085)
+mesh = ExtResource("Round")
+material_override = SubResource("Mat_trim")
+
+[node name="Baluster113" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(4.15, -1.9, 6.95)
+rotation_degrees = Vector3(0, 0, 0)
+scale = Vector3(0.085, 1, 0.085)
+mesh = ExtResource("Round")
+material_override = SubResource("Mat_trim")
+
+[node name="Baluster114" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(4.15, -2.2, 7.55)
+rotation_degrees = Vector3(0, 0, 0)
+scale = Vector3(0.085, 1, 0.085)
+mesh = ExtResource("Round")
+material_override = SubResource("Mat_trim")
+
+[node name="LowerLanding115" type="StaticBody3D" parent="Geometry"]
+position = Vector3(2.9, -2.8, 8.35)
+rotation_degrees = Vector3(0, 0, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Collision" type="CollisionShape3D" parent="Geometry/LowerLanding115"]
+shape = SubResource("R59")
+
+[node name="Visual" type="MeshInstance3D" parent="Geometry/LowerLanding115"]
+
+mesh = SubResource("R60")
+material_override = SubResource("Mat_wood")
+
+[node name="LandingGuard116" type="StaticBody3D" parent="Geometry"]
+position = Vector3(1.65, -1.4, 8.35)
+rotation_degrees = Vector3(0, 0, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Collision" type="CollisionShape3D" parent="Geometry/LandingGuard116"]
+shape = SubResource("R61")
+
+[node name="LandingEdge117" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(1.65, -2.58, 8.35)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R62")
+material_override = SubResource("Mat_trim")
+
+[node name="LandingGuard118" type="StaticBody3D" parent="Geometry"]
+position = Vector3(4.15, -1.4, 8.35)
+rotation_degrees = Vector3(0, 0, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Collision" type="CollisionShape3D" parent="Geometry/LandingGuard118"]
+shape = SubResource("R61")
+
+[node name="LandingEdge119" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(4.15, -2.58, 8.35)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R62")
+material_override = SubResource("Mat_trim")
+
+[node name="EndGuard120" type="StaticBody3D" parent="Geometry"]
+position = Vector3(2.9, -1.4, 9.15)
+rotation_degrees = Vector3(0, 0, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Collision" type="CollisionShape3D" parent="Geometry/EndGuard120"]
+shape = SubResource("R63")
+
+[node name="EndEdge121" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(2.9, -2.58, 9.15)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R64")
+material_override = SubResource("Mat_trim")
+
+[node name="HallConsole122" type="StaticBody3D" parent="Geometry"]
+position = Vector3(-3.05, 0.33, 1.12)
+rotation_degrees = Vector3(0, 0, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Collision" type="CollisionShape3D" parent="Geometry/HallConsole122"]
+shape = SubResource("R65")
+
+[node name="Visual" type="MeshInstance3D" parent="Geometry/HallConsole122"]
+
+scale = Vector3(0.6, 0.66, 1)
+mesh = ExtResource("Round")
+material_override = SubResource("Mat_wood")
+
+[node name="ConsoleTop123" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(-3.05, 0.69, 1.12)
+rotation_degrees = Vector3(0, 0, 0)
+scale = Vector3(0.66, 0.08, 1.07)
+mesh = ExtResource("Round")
+material_override = SubResource("Mat_darkwood")
+
+[node name="Pot124" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(-3.05, 0.88, 1.35)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R66")
+material_override = SubResource("Mat_clay")
+
+[node name="Soil125" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(-3.05, 1.03, 1.35)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R67")
+material_override = SubResource("Mat_soil")
+
+[node name="Leaves126" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(-2.9, 1.16, 1.35)
+scale = Vector3(0.24, 0.3, 0.24)
+mesh = SubResource("R68")
+material_override = SubResource("Mat_leaf")
+
+[node name="Leaves127" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(-2.975, 1.23, 1.4799)
+scale = Vector3(0.24, 0.3, 0.24)
+mesh = SubResource("R68")
+material_override = SubResource("Mat_leaf")
+
+[node name="Leaves128" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(-3.125, 1.3, 1.4799)
+scale = Vector3(0.24, 0.3, 0.24)
+mesh = SubResource("R68")
+material_override = SubResource("Mat_leaf")
+
+[node name="Leaves129" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(-3.2, 1.16, 1.35)
+scale = Vector3(0.24, 0.3, 0.24)
+mesh = SubResource("R68")
+material_override = SubResource("Mat_leaf")
+
+[node name="Leaves130" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(-3.125, 1.23, 1.2201)
+scale = Vector3(0.24, 0.3, 0.24)
+mesh = SubResource("R68")
+material_override = SubResource("Mat_leaf")
+
+[node name="Leaves131" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(-2.975, 1.3, 1.2201)
+scale = Vector3(0.24, 0.3, 0.24)
+mesh = SubResource("R68")
+material_override = SubResource("Mat_leaf")
+
+[node name="PictureFrame132" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(-0.05, 1.78, -1.53)
+rotation_degrees = Vector3(0, 0, 0)
+scale = Vector3(0.72, 0.55, 0.045)
+mesh = ExtResource("Round")
+material_override = SubResource("Mat_darkwood")
+
+[node name="PicturePaper133" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(-0.05, 1.78, -1.503)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R69")
+material_override = SubResource("Mat_paper")
+
+[node name="PictureSky134" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(-0.05, 1.815, -1.494)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R70")
+material_override = SubResource("Mat_blue")
+
+[node name="PictureHill135" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(-0.05, 1.71, -1.492)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R71")
+material_override = SubResource("Mat_green")
+
+[node name="PictureFrame136" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(3.35, 1.77, -1.53)
+rotation_degrees = Vector3(0, 0, 0)
+scale = Vector3(0.85, 0.65, 0.045)
+mesh = ExtResource("Round")
+material_override = SubResource("Mat_darkwood")
+
+[node name="PicturePaper137" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(3.35, 1.77, -1.503)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R72")
+material_override = SubResource("Mat_paper")
+
+[node name="PictureSky138" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(3.35, 1.805, -1.494)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R73")
+material_override = SubResource("Mat_blue")
+
+[node name="PictureHill139" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(3.35, 1.7, -1.492)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("R74")
+material_override = SubResource("Mat_green")
+
+[node name="HallRunner140" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(0, 0.012, 1.08)
+rotation_degrees = Vector3(0, 0, 0)
+scale = Vector3(3.4, 0.024, 0.88)
+mesh = ExtResource("Round")
+material_override = SubResource("Mat_rug")
+
+[node name="RunnerInset141" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(0, 0.028, 1.08)
+rotation_degrees = Vector3(0, 0, 0)
+scale = Vector3(3.24, 0.012, 0.72)
+mesh = ExtResource("Round")
+material_override = SubResource("Mat_rugtrim")
+
+[node name="RunnerCenter142" type="MeshInstance3D" parent="Geometry"]
+position = Vector3(0, 0.038, 1.08)
+rotation_degrees = Vector3(0, 0, 0)
+scale = Vector3(3.1, 0.012, 0.58)
+mesh = ExtResource("Round")
+material_override = SubResource("Mat_rug")
+
+[node name="Bedroom" type="Marker3D" parent="Interactables"]
+position = Vector3(-1.5, 0, -0.72)
+
+[node name="Parents" type="Marker3D" parent="Interactables"]
+position = Vector3(1.4, 0, -0.58)
+
+[node name="Downstairs" type="Marker3D" parent="Interactables"]
+position = Vector3(2.9, -2.7, 8.38)
+
+[node name="Spawn" type="Marker3D" parent="Interactables"]
+position = Vector3(-1.5, 0, 0.35)
+
+[node name="ReturnFromDownstairs" type="Marker3D" parent="Interactables"]
+position = Vector3(2.9, -2.7, 8.3)

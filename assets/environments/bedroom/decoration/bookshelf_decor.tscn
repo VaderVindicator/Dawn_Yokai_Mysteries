@@ -1,0 +1,78 @@
+[gd_scene load_steps=5 format=3]
+
+[sub_resource type="StandardMaterial3D" id="N228"]
+albedo_color = Color(0.811765, 0.584314, 0.403922, 1)
+roughness = 0.84
+
+[sub_resource type="StandardMaterial3D" id="N237"]
+albedo_color = Color(0.34902, 0.52549, 0.360784, 1)
+roughness = 0.84
+
+[sub_resource type="SphereMesh" id="N241"]
+radius = 0.5
+height = 1.0
+radial_segments = 20
+rings = 10
+
+[sub_resource type="CylinderMesh" id="N273"]
+top_radius = 0.12
+bottom_radius = 0.09
+height = 0.19
+radial_segments = 16
+rings = 1
+
+[node name="Decor" type="Node3D"]
+
+[node name="Pot" type="MeshInstance3D" parent="."]
+position = Vector3(0.36, 1.95, -0.12)
+mesh = SubResource("N273")
+material_override = SubResource("N228")
+
+[node name="Leaf0" type="MeshInstance3D" parent="."]
+position = Vector3(0.465, 2.12, -0.12)
+scale = Vector3(0.12, 0.22, 0.085)
+mesh = SubResource("N241")
+material_override = SubResource("N237")
+rotation_degrees = Vector3(0, 0, 25)
+
+[node name="Leaf1" type="MeshInstance3D" parent="."]
+position = Vector3(0.425466, 2.15, -0.037908)
+scale = Vector3(0.12, 0.22, 0.085)
+mesh = SubResource("N241")
+material_override = SubResource("N237")
+rotation_degrees = Vector3(19.545787, 51, 15.587245)
+
+[node name="Leaf2" type="MeshInstance3D" parent="."]
+position = Vector3(0.336635, 2.12, -0.017633)
+scale = Vector3(0.12, 0.22, 0.085)
+mesh = SubResource("N241")
+material_override = SubResource("N237")
+rotation_degrees = Vector3(24.373198, 102, -5.563023)
+
+[node name="Leaf3" type="MeshInstance3D" parent="."]
+position = Vector3(0.265398, 2.15, -0.074442)
+scale = Vector3(0.12, 0.22, 0.085)
+mesh = SubResource("N241")
+material_override = SubResource("N237")
+rotation_degrees = Vector3(10.847093, 153, -22.524222)
+
+[node name="Leaf4" type="MeshInstance3D" parent="."]
+position = Vector3(0.265398, 2.12, -0.165558)
+scale = Vector3(0.12, 0.22, 0.085)
+mesh = SubResource("N241")
+material_override = SubResource("N237")
+rotation_degrees = Vector3(-10.847093, 204, -22.524222)
+
+[node name="Leaf5" type="MeshInstance3D" parent="."]
+position = Vector3(0.336635, 2.15, -0.222367)
+scale = Vector3(0.12, 0.22, 0.085)
+mesh = SubResource("N241")
+material_override = SubResource("N237")
+rotation_degrees = Vector3(-24.373198, 255, -5.563023)
+
+[node name="Leaf6" type="MeshInstance3D" parent="."]
+position = Vector3(0.425466, 2.12, -0.202092)
+scale = Vector3(0.12, 0.22, 0.085)
+mesh = SubResource("N241")
+material_override = SubResource("N237")
+rotation_degrees = Vector3(-19.545787, 306, 15.587245)

@@ -1,0 +1,20 @@
+Dawn: Yokai Mysteries — revisão corretiva 0.6.3 / Etapa 7
+Base: 0.6.0. As revisões 0.6.1 e 0.6.2 foram substituídas por reconstrução dos dois cenários via gerador generate_house_063.py.
+- Porta principal restaurada; porta de serviço com vão na parede, moldura e acabamento compartilhados.
+- Sofá e mesa/cadeiras com dimensões diretas e colisores correspondentes, sem multiplicação de escala.
+- Aparador decorativo preservado; sapateira ao lado da entrada removida.
+- Meia parede verde junto à cozinha, curta, com passagem livre pelo lado da escada.
+- Piso cerâmico regular até os limites; patamares em madeira sem textura repetida; degraus do térreo com acabamento e colisão.
+- Bordas visíveis nos recortes da câmera, sem esconder o cenário com paredes completas.
+- Lixeira maior com colisão; console superior reduzido; interação de voltar ao quarto com alcance de 0,55.
+- Identificação da versão corrigida no projeto, HUD e menu.
+
+Verificações estáticas:
+hallway clear markers: 5
+living_kitchen clear markers: 10
+Upper routes connected; stair width and inclination checked.
+Lower routes connected: 10 markers; 6411 grid cells
+Resource references: 179 ; scenes: 18 ; all JSON parsed.
+Static checks passed; engine execution, stairs contacts, camera, rendering and FPS remain untested.
+Hierarquia das duas cenas, recursos, ausência de escala duplicada em corpos estáticos e presença das duas portas verificadas.
+Limitações: Godot indisponível no ambiente; validação visual, física em movimento, shaders e FPS pendentes.

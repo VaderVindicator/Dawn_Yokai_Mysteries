@@ -1,0 +1,32 @@
+Dawn: Yokai Mysteries — 0.7.7 / Revisão da Etapa 8.7
+Base: 0.7.6, aprovada pelo usuário em 23/23 testes, 144 FPS.
+
+Alteração: celular e chaves opcionais exclusivamente para sair do quarto;
+obrigatórios para sair de casa, juntamente com uniforme, mochila e café.
+Pensamento de Dawn na porta principal quando faltar um ou ambos os itens.
+A lista de pendências e a autorização de saída usam a mesma fonte de estado.
+Diário, HUD, dados de objetivos e tela de conclusão atualizados.
+
+Validação offline realizada:
+- 32 combinações de cinco requisitos verificadas a partir das condições do script;
+  8 permitem sair do quarto, 1 permite sair da residência.
+- 203 posições de interação conectadas; 134 amostras da travessia;
+  folga mínima do vão aberto 0,650; 10 regiões de interação conectadas.
+- 216 referências de recursos e 23 tabelas de recursos de cenas verificadas.
+- Testes estáticos 075, 074 e 072 executados novamente com sucesso.
+- Modelos, geometria, animações e diálogos familiares idênticos à base.
+
+Testes locais (Godot, F5, nova pasta):
+1. Sair do quarto com uniforme e mochila, mas sem celular e chaves.
+2. Antes do café, tentar sair de casa: porta permanece fechada e lista pendências.
+3. Após o café, tentar sair sem os dois itens: pensamento informa ambos.
+4. Voltar ao quarto e pegar somente o celular: saída da casa continua bloqueada
+   e pensamento informa somente as chaves.
+5. Repetir em nova partida pegando somente as chaves: falta somente o celular.
+6. Pegar os dois itens e voltar à sala: café não se repete e Steve não reaparece.
+7. Sair da casa: animação da porta e tela de conclusão funcionam, com todos os itens.
+8. Conferir diário/HUD, inventário e reset em nova partida.
+9. Conferir ausência de erros e FPS na mesma resolução.
+
+Limitações: Godot não disponível neste ambiente; não houve execução de GDScript,
+renderização ou medição de FPS. A validação offline não substitui testes locais.

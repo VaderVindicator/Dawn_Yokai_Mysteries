@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://cetbg548csutd"
+path="res://.godot/imported/eye_L.obj-452649d9e45b0fa7fcf26a54e252e2dd.mesh"
+
+[deps]
+
+files=["res://.godot/imported/eye_L.obj-452649d9e45b0fa7fcf26a54e252e2dd.mesh"]
+
+source_file="res://assets/characters/creature/meshes/eye_L.obj"
+dest_files=["res://.godot/imported/eye_L.obj-452649d9e45b0fa7fcf26a54e252e2dd.mesh", "res://.godot/imported/eye_L.obj-452649d9e45b0fa7fcf26a54e252e2dd.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

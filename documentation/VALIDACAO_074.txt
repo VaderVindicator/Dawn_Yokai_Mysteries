@@ -1,0 +1,20 @@
+Dawn: Yokai Mysteries — revisão 0.7.4 / Etapa 8.5
+Base: versão 0.7.3 (21/23 testes, 144 FPS informados pelo jogador); revisão aprovada a partir da gravação 10-27-42.mp4.
+
+Alterações:
+- Cabeça Makoto: (0.78,0.81,0.80) -> (1.00,1.03,1.00); centro Y 1.57 -> 1.62.
+- Cabeça Steve: (0.87,0.81,0.88) -> (1.04,0.98,1.04); centro Y 1.53 -> 1.57.
+- Quadris sentados: .56 -> .60 Makoto e .59 Steve. Mantido o tamanho global dos corpos e dos móveis, e recalculado o alvo de boca a partir da transformação efetiva da cabeça. Colisão de Steve em espera ajustada a altura 1.98 e raio .42.
+- Oito malhas de roupa revisadas, sem apagar as originais: cintos com +7% de folga horizontal, quatro antebraços com contração localizada na união com a manga, frente de camisa e gravata conformadas à superfície do paletó com afastamentos .010 e .023. Detalhes de trabalho ocultos sob a roupa para evitar sobreposição; pesos do tronco deslocados acima da cintura.
+- Dawn: mesmo modelo do jogador, mesma roupa da partida, sem duplicação/ocultação/fade na entrada e saída da cadeira. A rota geral usa atalhos amostrados em planta e direção interpolada. Depois chega ao lado da cadeira, que é afastada .62 unidade; entra pela lateral, gira, senta e desliza com a cadeira. A sequência inversa restaura a cadeira e as camadas/máscaras de colisão antes de liberar a física do jogador. A câmera interpola tamanho e centro.
+- F4 mantém as animações de inspeção já aprovadas e oferece seleção de avental de Makoto e traje de trabalho de Steve para testar deformações sentadas. A coreografia de aproximação e retorno de Dawn é exclusiva da história.
+- Diálogo, estado do jogo, objetivos, inventário, modelo e controlador de Dawn, cenários e planta da casa preservados. O fade para posicionar Steve em espera continua; a saída dele será tratada na Etapa 8.6.
+
+Verificações executadas offline:
+- docs/tools/validate_revision_074.py: 213 referências únicas de recursos, 22 tabelas de cenas, 222 amostras de aproximação conectadas em planta, 10 regiões de interação conectadas e 3003 amostras de poses; OK.
+- docs/tools/validate_breakfast_072.py: 213 referências, 21 recursos da cena do laboratório, 5005 amostras analíticas; OK.
+- Verificação ZIP e comparação binária com a base: 268 de 281 arquivos anteriores intactos; 13 modificados; nenhum removido.
+
+Limitações: Godot não está instalada neste ambiente. Não houve compilação, renderização em tempo real nem teste de FPS. Os ajustes de vestimenta visam eliminar interseções previsíveis, sem garantir a ausência de clipping/artefatos em todas as poses. A animação de sentar usa coreografia dirigida, com colisão do jogador suspensa apenas no trecho restrito; o teste em planta desse trecho usa um envelope simplificado de tronco .28, não simulação física da malha. Pés de Dawn podem ficar suspensos, conforme a altura da cadeira. As proporções novas são uma adaptação chibi, não a conversão exata das alturas humanas do roteiro. O acabamento e a naturalidade devem ser avaliados na história e no F4.
+
+Teste local: extraia em pasta nova, importe project.godot, F5. Jogue até o café, observe o deslocamento ao lado da cadeira, o giro, a postura e o retorno à jogabilidade; repita com uniforme e cardigan. Compare os pais sentados, incluindo paletó/gravata e mangas. No F4, alterne os trajes dos pais, teste comer/beber/conversar, pause e inspecione em perfil. Confirme o depurador, o FPS, as 10 falas, o objetivo final e a não repetição ao retornar ao térreo.

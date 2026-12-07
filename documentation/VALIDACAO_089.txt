@@ -1,0 +1,10 @@
+3961 instantes da linha do tempo; 963 estados analíticos dos três planos; 181 amostras do alcance máximo do braço: 0.3382 <= 0.3619 m. Sem teste de clipping ou contato real.
+WAV 66 s: PCM inicial de 50 s idêntico; novos 16 s sem saturação digital.
+349 referências existentes; 466/479 arquivos anteriores intactos; 13 modificados; 6 novos (antes do relatório); 0 excluídos.
+PASS docs/tools/validate_house_exit_077.py
+PASS docs/tools/validate_departure_075.py
+PASS docs/tools/validate_revision_074.py
+PASS docs/tools/validate_breakfast_072.py
+PASS documentation/tools/validate_gait_053.py
+PASS documentation/tools/validate_skirt_054.py
+6/6 regressões offline. Não testa compilação, skinning, contato, oclusão, som percebido ou FPS na Godot.

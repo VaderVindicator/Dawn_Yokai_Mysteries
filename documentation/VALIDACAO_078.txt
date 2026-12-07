@@ -1,0 +1,6 @@
+VALIDAÇÃO 0.7.8 — Etapa 8.7
+Base: 0.7.7 (301 arquivos).
+Correção: renomeadas as variáveis locais basis (meal_basis) e start (origin_position) e seus usos em breakfast_sequence.gd. A função start() foi preservada. A reversão dos dois identificadores reproduz exatamente os bytes do script anterior.
+10 arquivos modificados: script corrigido, oito arquivos de identificação da versão e README. 291 arquivos anteriores intactos. Este relatório é o único arquivo novo.
+Testes estáticos executados com sucesso: validate_house_exit_077.py (32 combinações de objetivos, 203 posições conectadas, 134 amostras de travessia, 10 regiões, 216 referências, 23 tabelas de recursos); validate_departure_075.py (554 amostras de caminhada, 202 de cadeira); validate_revision_074.py (222 pontos da mesa, 3003 amostras de pose).
+Godot não disponível neste ambiente: compilação, avisos do depurador e FPS precisam de validação local. Nenhum aviso foi desativado.

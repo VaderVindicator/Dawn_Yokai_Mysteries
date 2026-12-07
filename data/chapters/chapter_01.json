@@ -1,0 +1,97 @@
+{
+  "id": "chapter_01",
+  "title": "Férias de verão",
+  "status": "roteiro aprovado; implementação pendente",
+  "opening": [
+    "Dawn sonha com férias: passeios, videogames no PC e celular, pódio de natação.",
+    "Imagina uma vida com Jun Song, casamento e família. Ao beijá-lo, os olhos dele ficam roxos e ele se transforma em uma criatura desconhecida.",
+    "Dawn acorda assustada, volta a dormir e horas depois desliga o despertador. Makoto entra no quarto e a chama para a escola.",
+    "Dawn levanta e começa a jogabilidade."
+  ],
+  "dialogues": "res://data/dialogues/chapter_01.json",
+  "maps": [
+    {
+      "id": "dawn_bedroom",
+      "scene": "res://scenes/chapter_01/dawn_bedroom.tscn",
+      "objects": [
+        "cama",
+        "guarda-roupa com espelho",
+        "mochila",
+        "estante de livros e mangás",
+        "tapete",
+        "escrivaninha com computador e material escolar",
+        "criado-mudo com luminária de estrela, celular e chaves",
+        "janela com cortinas",
+        "porta do corredor"
+      ],
+      "interactions": {
+        "cama": "comenta o sonho, sem voltar a dormir",
+        "guarda-roupa": "trocar roupas e pegar mochila",
+        "estante": "comenta leitura para a noite",
+        "computador": "comenta sobre jogar Frame Go mais tarde",
+        "criado-mudo": "pegar celular e chaves, opcionais para sair do quarto e obrigatórios para sair de casa; recuperáveis posteriormente",
+        "porta": "sair após trocar de roupa e pegar mochila"
+      },
+      "required_flags": [
+        "dressed",
+        "backpack_collected"
+      ],
+      "optional_flags": [
+        "phone_collected",
+        "keys_collected"
+      ],
+      "next": "hallway"
+    },
+    {
+      "id": "hallway",
+      "scene": "res://scenes/chapter_01/hallway.tscn",
+      "objects": [
+        "porta do quarto dos pais",
+        "escadas",
+        "corrimão"
+      ],
+      "interactions": {
+        "porta dos pais": "Dawn não entra por estar atrasada",
+        "escadas": "descida livre"
+      },
+      "next": "living_kitchen"
+    },
+    {
+      "id": "living_kitchen",
+      "scene": "res://scenes/chapter_01/living_kitchen.tscn",
+      "layout": "porta principal à frente da escada; sala à esquerda; cozinha à direita",
+      "objects": [
+        "sofá",
+        "móvel de TV",
+        "TV de tela plana",
+        "mesa de centro",
+        "porta-retratos",
+        "vasos",
+        "janela com cortinas",
+        "geladeira",
+        "fogão",
+        "pia e armários",
+        "mesa de jantar com café da manhã",
+        "porta da área de serviço",
+        "porta principal"
+      ],
+      "interactions": {
+        "sofá": "comenta que não pode perder tempo",
+        "TV": "comenta sobre assistir mais tarde",
+        "geladeira": "Makoto lembra do café servido",
+        "fogão": "café já preparado",
+        "mesa": "sentar, comer e conversar com os pais",
+        "área de serviço": "Makoto chama Dawn para terminar o café",
+        "porta principal": "sair após vestir uniforme, pegar mochila, celular e chaves e concluir o café da manhã"
+      },
+      "required_flags": [
+        "dressed",
+        "backpack_collected",
+        "breakfast_completed",
+        "phone_collected",
+        "keys_collected"
+      ],
+      "next": null
+    }
+  ]
+}

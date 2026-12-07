@@ -1,0 +1,17 @@
+532/546 arquivos anteriores idênticos; 14 modificados; 3 novos; 388 protegidos; nenhum excluído.
+2 rotas de escada verificadas: pré-carga, espera pausável, troca sem fade, recuperação de erro; portas e checkpoints preservados.
+2 caches limitados: loops originais de vértices/pesos idênticos, instâncias, materiais e Skin individuais preservados.
+375 referências internas; 29 tabelas de recursos de cena.
+docs/tools/validate_house_exit_077.py FAIL
+Traceback (most recent call last):
+  File "/tmp/dawn100/Dawn_Yokai_Mysteries/docs/tools/validate_house_exit_077.py", line 41, in <module>
+    assert math.dist(wait,(-2.45-.79,5))>1.20
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+
+docs/tools/validate_departure_075.py PASS
+docs/tools/validate_revision_074.py PASS
+docs/tools/validate_breakfast_072.py PASS
+documentation/tools/validate_gait_053.py PASS
+documentation/tools/validate_skirt_054.py PASS
+Godot não executada; FPS, tempo de quadro, GPU e comportamento visual exigem validação local.
